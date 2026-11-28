@@ -70606,6 +70606,14 @@
 - :id:
     _type: pubid:itu:report
     sector: R
+    series: BS
+    number: '2384'
+    parts:
+    - '3'
+  :file: data/report-itu-r-bs-2384-3.yaml
+- :id:
+    _type: pubid:itu:report
+    sector: R
     series: BT
     number: '2384'
     parts:
@@ -70619,14 +70627,6 @@
     parts:
     - '2'
   :file: data/report-itu-r-bt-2384-2.yaml
-- :id:
-    _type: pubid:itu:report
-    sector: R
-    series: BS
-    number: '2384'
-    parts:
-    - '3'
-  :file: data/report-itu-r-bs-2384-3.yaml
 - :id:
     _type: pubid:itu:report
     sector: R
