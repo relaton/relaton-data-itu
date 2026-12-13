@@ -51,6 +51,7 @@ script:
 abstract:
 - language: en
   script: Latn
+  content: "Recommendation ITU-T P.835 specifies a subjective test methodology for evaluating the quality of speech communication systems that include noise suppression algorithms, and more generally for speech-in-noise conditions. The methodology employs separate rating scales to independently assess three perceptual dimensions: the speech signal (SIG), the background noise (BAK) and the overall quality (OVRL). By requiring listeners to attend successively to each dimension, the method reduces response uncertainty and improves rating reliability compared with single-scale approaches such as absolute category rating (ACR). It is applicable to both terminal-based and offline-simulated test configurations.\r\nThis Recommendation includes an electronic attachment with the reference implementation of the musical noise degradation units (MNDU) algorithm.\r\n"
 status:
   stage:
     content: Published

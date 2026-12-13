@@ -51,6 +51,7 @@ script:
 abstract:
 - language: en
   script: Latn
+  content: "Recommendation ITU-T J.344 provides no-reference objective video quality measurement methods for FHD (full high definition, 1920×1080) signals. \r\nAs multimedia signals are increasingly transmitted over networks, there are increasing needs to monitor video quality. Although full-reference or reduced reference (RR) video quality measurement methods can be used to assess coding artefacts, information on reference source signals may not be available for video quality assessment in the real world. \r\nThis Recommendation provides no-reference models that can accurately estimate the objective video quality of FHD signals.\r\n"
 status:
   stage:
     content: Published
