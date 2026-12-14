@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 5
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg5
+        scheme: itu-t-sg
+        notation: SG5
     abbreviation:
       content: ITU-T
 edition:
@@ -53,16 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T K.59 aims to establish minimum requirements, procedures
-    and management rules to be followed to take into account electromagnetic compatibility
-    (EMC), resistibility and safety aspects for connection to unbundled cables. With
-    the liberalization of telecommunications, many services are provided by several
-    operators on the same cable. This means that operators, who are not the owner
-    of the cable, may use several pairs in the cable for various services. In this
-    situation, EMC resistibility and safety problems may occur in the cable. Therefore,
-    it is necessary to establish proper requirements and procedures from an EMC point
-    of view.
-    '
+  content: "Recommendation ITU-T K.59 aims to establish minimum requirements, procedures and management rules to be followed to take into account electromagnetic compatibility (EMC), resistibility and safety aspects for connection to unbundled cables. With the liberalization of telecommunications, many services are provided by several operators on the same cable. This means that operators, who are not the owner of the cable, may use several pairs in the cable for various services. In this situation, EMC resistibility and safety problems may occur in the cable. Therefore, it is necessary to establish proper requirements and procedures from an EMC point of view.\r\n"
 status:
   stage:
     content: Published

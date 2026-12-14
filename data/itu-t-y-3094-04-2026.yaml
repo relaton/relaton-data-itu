@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -53,13 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.3094 defines data model types and functionalities
-    of the digital twin network (DTN) model domain, and specifies the requirements
-    of data models, the requirements of orchestration and management, and the requirements
-    of unified interfaces of the DTN model domain. It supports the industry to have
-    a unified understanding of DTN''s model domain and provides guidance to build
-    various modelling methods for the DTN system.
-    '
+  content: "Recommendation ITU-T Y.3094 defines data model types and functionalities of the digital twin network (DTN) model domain, and specifies the requirements of data models, the requirements of orchestration and management, and the requirements of unified interfaces of the DTN model domain. It supports the industry to have a unified understanding of DTN's model domain and provides guidance to build various modelling methods for the DTN system.\r\n"
 status:
   stage:
     content: Published

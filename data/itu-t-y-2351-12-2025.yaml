@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -52,12 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.2351 specifies the capability exposure enhancement
-    in next generation network evolution(NGNe), such as the exposure of heterogeneous
-    connection control capability, the exposure of resource digital twin capability,
-    the exposure of integrated scheduling capability, and the exposure of intelligent
-    management capability, etc.
-    '
+  content: "Recommendation ITU-T Y.2351 specifies the capability exposure enhancement in next generation network evolution(NGNe), such as the exposure of heterogeneous connection control capability, the exposure of resource digital twin capability, the exposure of integrated scheduling capability, and the exposure of intelligent management capability, etc.\r\n"
 status:
   stage:
     content: Published

@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 12
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg12
+        scheme: itu-t-sg
+        notation: SG12
     abbreviation:
       content: ITU-T
 edition:
@@ -53,18 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T P.1211 describes a derivation procedure for contribution
-    values that provide information about a relationship between quality-influencing
-    factors (e.g., media quality levels and stalling) and the final media session
-    quality score of adaptive audiovisual streaming services. More precisely, contribution
-    values show how much each quality-influencing factor affects (i.e., decreases)
-    the final media session quality score provided by a quality estimation model (e.g.,
-    that of ITUT P.1203 or ITU-T P.1204) using Shapley theory, which is a key concept
-    in cooperative game theory for distributing profits in a game among participants.
-    This derivation procedure can be used to monitor the streaming service since operators
-    can ascertain which quality-influencing factors decrease the final media session
-    quality score.
-    '
+  content: "Recommendation ITU-T P.1211 describes a derivation procedure for contribution values that provide information about a relationship between quality-influencing factors (e.g., media quality levels and stalling) and the final media session quality score of adaptive audiovisual streaming services. More precisely, contribution values show how much each quality-influencing factor affects (i.e., decreases) the final media session quality score provided by a quality estimation model (e.g., that of ITUT P.1203 or ITU-T P.1204) using Shapley theory, which is a key concept in cooperative game theory for distributing profits in a game among participants. This derivation procedure can be used to monitor the streaming service since operators can ascertain which quality-influencing factors decrease the final media session quality score.\r\n"
 status:
   stage:
     content: Published

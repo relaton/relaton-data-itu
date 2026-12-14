@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 20
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg20
+        scheme: itu-t-sg
+        notation: SG20
     abbreviation:
       content: ITU-T
 edition:
@@ -52,11 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.4705 provides a sensing capability metadata model
-    (SCMM) for disaster monitoring system (DMS). It clarifies the basic metadata categories
-    of sensing capability for DMS and describes the structure and contents of sensing
-    capability metadata elements of SCMM for DMS.
-    '
+  content: "Recommendation ITU-T Y.4705 provides a sensing capability metadata model (SCMM) for disaster monitoring system (DMS). It clarifies the basic metadata categories of sensing capability for DMS and describes the structure and contents of sensing capability metadata elements of SCMM for DMS.\r\n"
 status:
   stage:
     content: Published

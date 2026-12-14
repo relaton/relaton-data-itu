@@ -43,6 +43,10 @@ contributor:
       - content: ITU-T Study Group 5
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg5
+        scheme: itu-t-sg
+        notation: SG5
     abbreviation:
       content: ITU-T
 edition:
@@ -54,11 +58,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T L.1080 concerns server and data storage products,
-    it establishes the means for the verification of compliance with the requirements
-    for the availability of firmware and of security updates to the firmware for servers
-    and data storage products.
-    '
+  content: "Recommendation ITU-T L.1080 concerns server and data storage products, it establishes the means for the verification of compliance with the requirements for the availability of firmware and of security updates to the firmware for servers and data storage products.\r\n"
 status:
   stage:
     content: Published

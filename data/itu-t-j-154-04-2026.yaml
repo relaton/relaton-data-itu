@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 21
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg21
+        scheme: itu-t-sg
+        notation: SG21
     abbreviation:
       content: ITU-T
 edition:
@@ -53,13 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T J.154 specifies the functional requirements for Internet
-    protocol (IP) broadcast services in cable television utilising multiple-input
-    multiple-output (MIMO) technology as a feature of the IMT-2020 system. This makes
-    it more realistic to provide cable TV services that offer both broadcasting and
-    data communications over the IMT-2020 system with limited bandwidth of the available
-    frequency spectrum.
-    '
+  content: "Recommendation ITU-T J.154 specifies the functional requirements for Internet protocol (IP) broadcast services in cable television utilising multiple-input multiple-output (MIMO) technology as a feature of the IMT-2020 system. This makes it more realistic to provide cable TV services that offer both broadcasting and data communications over the IMT-2020 system with limited bandwidth of the available frequency spectrum.\r\n"
 status:
   stage:
     content: Published

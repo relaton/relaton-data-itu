@@ -36,6 +36,10 @@ contributor:
       - content: ITU-T Study Group 15
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg15
+        scheme: itu-t-sg
+        notation: SG15
     abbreviation:
       content: ITU-T
 edition:
@@ -47,10 +51,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Amendment 2 adds Appendix IV to illustrate the relationship between the
-    MPLS-TP linear protection state and the current traffic being transported and
-    updates the MPLS-TP shared ring protection (MSRP) UML model and yang model.
-    '
+  content: "Amendment 2 adds Appendix IV to illustrate the relationship between the MPLS-TP linear protection state and the current traffic being transported and updates the MPLS-TP shared ring protection (MSRP) UML model and yang model.\r\n"
 status:
   stage:
     content: Withdrawal

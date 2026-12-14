@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 21
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg21
+        scheme: itu-t-sg
+        notation: SG21
     abbreviation:
       content: ITU-T
 edition:
@@ -52,9 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: Supplement 13 to the ITU-T H-series Recommendations provides a repository
-    for ITU-T H.248 related terms that concern multiple ITU-T H.248.x Recommendations,
-    Supplements or the entire ITUT H.248.x-series. This Supplement is a living document.
+  content: "Supplement 13 to the ITU-T H-series Recommendations provides a repository for ITU-T H.248 related terms that concern multiple ITU-T H.248.x Recommendations, Supplements or the entire ITU\x1eT H.248.x-series. This Supplement is a living document."
 status:
   stage:
     content: Withdrawal

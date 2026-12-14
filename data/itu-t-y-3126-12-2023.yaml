@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -53,16 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Interworking capability is an essential function to support quality of
-    service (QoS)-guaranteed data transmission across heterogeneous networks. The
-    data transmission of deterministic communication services in local networks usually
-    involves multiple technology domains. In order to provide an efficient QoS guarantee
-    for deterministic communication services in heterogeneous technology domains,
-    this Recommendation defines three types of interworking capability and specifies
-    QoS assurance requirements, framework instances and operational procedures of
-    interworking capabilities, based on the models defined in Recommendation ITU-T
-    Y.3121.
-    '
+  content: "Interworking capability is an essential function to support quality of service (QoS)-guaranteed data transmission across heterogeneous networks. The data transmission of deterministic communication services in local networks usually involves multiple technology domains. In order to provide an efficient QoS guarantee for deterministic communication services in heterogeneous technology domains, this Recommendation defines three types of interworking capability and specifies QoS assurance requirements, framework instances and operational procedures of interworking capabilities, based on the models defined in Recommendation ITU-T Y.3121.\r\n"
 status:
   stage:
     content: Published

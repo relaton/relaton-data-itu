@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 20
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg20
+        scheme: itu-t-sg
+        notation: SG20
     abbreviation:
       content: ITU-T
 edition:
@@ -52,14 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'When artificial intelligence (AI) powers the Internet of things (IoT),
-    it is referred to as artificial intelligence of things (AIoT). It is the combination
-    of AI technologies with IoT infrastructure to achieve more efficient IoT operations,
-    improve human–machine interactions and enhance data management and analytics.
-    From a comprehensive review of existing standardization efforts on AI and IoT,
-    Recommendation ITU-T Y.4612 describes the concepts, characteristics, technical
-    features and approaches of AIoT. It also presents a conceptual model for AIoT.
-    '
+  content: "When artificial intelligence (AI) powers the Internet of things (IoT), it is referred to as artificial intelligence of things (AIoT). It is the combination of AI technologies with IoT infrastructure to achieve more efficient IoT operations, improve human–machine interactions and enhance data management and analytics. From a comprehensive review of existing standardization efforts on AI and IoT, Recommendation ITU-T Y.4612 describes the concepts, characteristics, technical features and approaches of AIoT. It also presents a conceptual model for AIoT.\r\n"
 status:
   stage:
     content: Published

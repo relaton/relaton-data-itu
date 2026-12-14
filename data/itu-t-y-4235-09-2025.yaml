@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 20
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg20
+        scheme: itu-t-sg
+        notation: SG20
     abbreviation:
       content: ITU-T
 edition:
@@ -53,14 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.4235 specifies the requirements of the Internet
-    of things (IoT)-based power grid communication network. The IoT-based power grid
-    communication network provides bidirectional data interaction in all phases of
-    power grid operations, including electric power generation, transmission, distribution
-    and consumption. It is an effective means to achieve comprehensive awareness of
-    power grid status and to enable human-computer interaction and ubiquitous access
-    to the IoT devices of the power grid.
-    '
+  content: "Recommendation ITU-T Y.4235 specifies the requirements of the Internet of things (IoT)-based power grid communication network. The IoT-based power grid communication network provides bidirectional data interaction in all phases of power grid operations, including electric power generation, transmission, distribution and consumption. It is an effective means to achieve comprehensive awareness of power grid status and to enable human-computer interaction and ubiquitous access to the IoT devices of the power grid.\r\n"
 status:
   stage:
     content: Published

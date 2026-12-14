@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -52,12 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.2249 specifies a service model for a human-centric
-    touring guide with augmented reality (AR), including the concept, reference architecture,
-    service requirements, and specific application scenarios of the service model.
-    This Recommendation can be used to guide ARbased cultural tourism service providers
-    to develop a service model for a human-centric touring guide with AR.
-    '
+  content: "Recommendation ITU-T Y.2249 specifies a service model for a human-centric touring guide with augmented reality (AR), including the concept, reference architecture, service requirements, and specific application scenarios of the service model. This Recommendation can be used to guide ARbased cultural tourism service providers to develop a service model for a human-centric touring guide with AR.\r\n"
 status:
   stage:
     content: Published

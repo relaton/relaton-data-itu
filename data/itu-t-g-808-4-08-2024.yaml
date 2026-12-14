@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 15
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg15
+        scheme: itu-t-sg
+        notation: SG15
     abbreviation:
       content: ITU-T
 edition:
@@ -53,11 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T G.808.4 defines the operation of linear protection
-    switching schemes for both fine grain metro transport network (fgMTN) layer network
-    and fine grain optical transport network (fgOTN) layer network, including the
-    automatic protection switching (APS) protocol.
-    '
+  content: "Recommendation ITU-T G.808.4 defines the operation of linear protection switching schemes for both fine grain metro transport network (fgMTN) layer network and fine grain optical transport network (fgOTN) layer network, including the automatic protection switching (APS) protocol.\r\n"
 status:
   stage:
     content: Published

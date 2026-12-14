@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 17
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg17
+        scheme: itu-t-sg
+        notation: SG17
     abbreviation:
       content: ITU-T
 edition:
@@ -52,11 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Z.171 specifies the rules to define schemas for JSON
-    data structures in TTCN 3, to enable testing of JSON-based systems, interfaces
-    and protocols, and the conversion rules between TTCN-3 and JSON to enable exchanging
-    TTCN 3 data in JSON format between different systems.
-    '
+  content: "Recommendation ITU-T Z.171 specifies the rules to define schemas for JSON data structures in TTCN 3, to enable testing of JSON-based systems, interfaces and protocols, and the conversion rules between TTCN-3 and JSON to enable exchanging TTCN 3 data in JSON format between different systems.\r\n"
 status:
   stage:
     content: Published

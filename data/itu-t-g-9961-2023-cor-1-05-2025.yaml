@@ -36,6 +36,10 @@ contributor:
       - content: ITU-T Study Group 15
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg15
+        scheme: itu-t-sg
+        notation: SG15
     abbreviation:
       content: ITU-T
 edition:
@@ -47,10 +51,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Corrigendum 1 updates clause 8.3.7 on "Bidirectional transmissions", modifying
-    the example of hierarchical bidirectional transmission by using a tree topology,
-    which represents a more extensive use case for this feature.
-    '
+  content: "Corrigendum 1 updates clause 8.3.7 on \"Bidirectional transmissions\", modifying the example of hierarchical bidirectional transmission by using a tree topology, which represents a more extensive use case for this feature.\r\n"
 status:
   stage:
     content: Published

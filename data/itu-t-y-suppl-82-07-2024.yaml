@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 20
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg20
+        scheme: itu-t-sg
+        notation: SG20
     abbreviation:
       content: ITU-T
 edition:
@@ -53,12 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Supplement 82 to ITU-T Y-series Recommendations analyses and identifies
-    standardization gaps related to artificial intelligence (AI) and Internet of things
-    (IoT) in digital agriculture and develop a future standardization roadmap, taking
-    into consideration the activities currently undertaken by other ITU groups, various
-    standards developing organizations (SDOs) and forums.
-    '
+  content: "Supplement 82 to ITU-T Y-series Recommendations analyses and identifies standardization gaps related to artificial intelligence (AI) and Internet of things (IoT) in digital agriculture and develop a future standardization roadmap, taking into consideration the activities currently undertaken by other ITU groups, various standards developing organizations (SDOs) and forums.\r\n"
 status:
   stage:
     content: Published

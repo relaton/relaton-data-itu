@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 3
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg3
+        scheme: itu-t-sg
+        notation: SG3
     abbreviation:
       content: ITU-T
 edition:
@@ -53,9 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T D.212 defines charging and accounting principles
-    for the use of Signalling System No. 7.
-    '
+  content: "Recommendation ITU-T D.212 defines charging and accounting principles for the use of Signalling System No. 7.\r\n"
 status:
   stage:
     content: Published

@@ -36,6 +36,10 @@ contributor:
       - content: ITU-T Study Group 15
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg15
+        scheme: itu-t-sg
+        notation: SG15
     abbreviation:
       content: ITU-T
 edition:
@@ -47,11 +51,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Amendment 2 updates the UML model to advance the preliminary UML artifacts
-    to maturity, including the measurement jobs. The text of clause 4, clause 7.2.1,
-    clause 7.2.2.1 to clause 7.2.2.4, clause 7.2.3.1 to clause 7.2.3.4 and Appendix
-    II are also updated.
-    '
+  content: "Amendment 2 updates the UML model to advance the preliminary UML artifacts to maturity, including the measurement jobs. The text of clause 4, clause 7.2.1, clause 7.2.2.1 to clause 7.2.2.4, clause 7.2.3.1 to clause 7.2.3.4 and Appendix II are also updated.\r\n"
 status:
   stage:
     content: Published

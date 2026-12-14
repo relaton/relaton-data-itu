@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 3
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg3
+        scheme: itu-t-sg
+        notation: SG3
     abbreviation:
       content: ITU-T
 edition:
@@ -53,10 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'This Recommendation provides the general principles and procedures for
-    the implementation of "one-stop shopping" (OSS) for international private leased
-    telecommunication circuits (IPLC).
-    '
+  content: "This Recommendation provides the general principles and procedures for the implementation of \"one-stop shopping\" (OSS) for international private leased telecommunication circuits (IPLC).\r\n"
 status:
   stage:
     content: Published

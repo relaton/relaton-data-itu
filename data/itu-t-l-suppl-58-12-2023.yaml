@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 15
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg15
+        scheme: itu-t-sg
+        notation: SG15
     abbreviation:
       content: ITU-T
 edition:
@@ -52,10 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Supplement 58 to ITU-T L-series Recommendations presents national experiences
-    on fibre to the x (FTTx) network architectures which could be used for reference
-    during the construction of FTTx networks.
-    '
+  content: "Supplement 58 to ITU-T L-series Recommendations presents national experiences on fibre to the x (FTTx) network architectures which could be used for reference during the construction of FTTx networks.\r\n"
 status:
   stage:
     content: Published

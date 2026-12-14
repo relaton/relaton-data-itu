@@ -36,6 +36,10 @@ contributor:
       - content: ITU-T Study Group 15
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg15
+        scheme: itu-t-sg
+        notation: SG15
     abbreviation:
       content: ITU-T
 edition:
@@ -47,9 +51,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Corrigendum 2 to Recommendation ITU-T G.709/Y.1331 (2003) corrects some
-    editorial mistakes in clauses 17.4.2, 18.2.2 and 18.2.2.1.
-    '
+  content: "Corrigendum 2 to Recommendation ITU-T G.709/Y.1331 (2003) corrects some editorial mistakes in clauses 17.4.2, 18.2.2 and 18.2.2.1.\r\n"
 status:
   stage:
     content: Withdrawal

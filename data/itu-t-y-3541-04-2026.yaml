@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -52,12 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.3541 specifies the functional requirements of edge
-    computing service. To this end, it provides an overview of edge computing services
-    focusing on introduction of internal logical components. This Recommendation also
-    identifies a set of use cases illustrating the utilization of edge computing service
-    from the perspectives of both edge computing provider and edge computing customer.
-    '
+  content: "Recommendation ITU-T Y.3541 specifies the functional requirements of edge computing service. To this end, it provides an overview of edge computing services focusing on introduction of internal logical components. This Recommendation also identifies a set of use cases illustrating the utilization of edge computing service from the perspectives of both edge computing provider and edge computing customer.\r\n"
 status:
   stage:
     content: Published

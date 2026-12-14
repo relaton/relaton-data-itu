@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 5
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg5
+        scheme: itu-t-sg
+        notation: SG5
     abbreviation:
       content: ITU-T
 edition:
@@ -53,13 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T K.61 helps telecommunication operators to verify
-    compliance with radio frequency electromagnetic field exposure standards promulgated
-    by local or national authorities. This Recommendation provides guidance on measurement
-    methods that can be used to achieve a compliance assessment. It also provides
-    guidance on selecting numerical methods suitable for exposure prediction in various
-    situations.
-    '
+  content: "Recommendation ITU-T K.61 helps telecommunication operators to verify compliance with radio frequency electromagnetic field exposure standards promulgated by local or national authorities. This Recommendation provides guidance on measurement methods that can be used to achieve a compliance assessment. It also provides guidance on selecting numerical methods suitable for exposure prediction in various situations.\r\n"
 status:
   stage:
     content: Published

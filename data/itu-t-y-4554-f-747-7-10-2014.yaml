@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 20
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg20
+        scheme: itu-t-sg
+        notation: SG20
     abbreviation:
       content: ITU-T
 edition:
@@ -53,14 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T F.747.7 defines the scenarios and the functional
-    requirements for network based location information conversion (NBLIC) for different
-    applications and services. The NBLIC system provides the translation capability
-    through specific algorithms, which can present location information in different
-    formats to fit in various scenarios. The system also provides diverse functions
-    and capabilities, such as interoperability, security, and privacy protection to
-    the retrieved location data and to the converted information.
-    '
+  content: "Recommendation ITU-T F.747.7 defines the scenarios and the functional requirements for network based location information conversion (NBLIC) for different applications and services. The NBLIC system provides the translation capability through specific algorithms, which can present location information in different formats to fit in various scenarios. The system also provides diverse functions and capabilities, such as interoperability, security, and privacy protection to the retrieved location data and to the converted information.\r\n"
 status:
   stage:
     content: Published

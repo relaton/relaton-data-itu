@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 20
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg20
+        scheme: itu-t-sg
+        notation: SG20
     abbreviation:
       content: ITU-T
 edition:
@@ -52,13 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Artificial intelligence of things (AIoT) is the combination of artificial
-    intelligence (AI) technologies with the Internet of things (IoT) infrastructure
-    to enable more efficient IoT operations, improve human-machine interactions and
-    enhance data management and analytics, among other capabilities. Recommendation
-    ITU-T Y.4618 specifies a reference model and requirements AIoT from a comprehensive
-    review of existing standardization efforts on AI and IoT.
-    '
+  content: "Artificial intelligence of things (AIoT) is the combination of artificial intelligence (AI) technologies with the Internet of things (IoT) infrastructure to enable more efficient IoT operations, improve human-machine interactions and enhance data management and analytics, among other capabilities. Recommendation ITU-T Y.4618 specifies a reference model and requirements AIoT from a comprehensive review of existing standardization efforts on AI and IoT.\r\n"
 status:
   stage:
     content: Published

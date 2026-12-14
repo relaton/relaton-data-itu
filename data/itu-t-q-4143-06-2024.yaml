@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 11
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg11
+        scheme: itu-t-sg
+        notation: SG11
     abbreviation:
       content: ITU-T
 edition:
@@ -53,13 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Q.4143 aims to specify the signalling requirements
-    for cloud-based control plane and pooled user plane of virtualized broadband network
-    gateway (vBNG). Initially, as a basic background, this Recommendation introduces
-    the centralized deployment requirements and architecture of cloud-based control
-    plane (CCP) and pooled user plane (PUP)) of vBNG. Based on the service procedure
-    of vBNG, the signalling requirements for CCP and PUP of vBNG are then introduced.
-    '
+  content: "Recommendation ITU-T Q.4143 aims to specify the signalling requirements for cloud-based control plane and pooled user plane of virtualized broadband network gateway (vBNG). Initially, as a basic background, this Recommendation introduces the centralized deployment requirements and architecture of cloud-based control plane (CCP) and pooled user plane (PUP)) of vBNG. Based on the service procedure of vBNG, the signalling requirements for CCP and PUP of vBNG are then introduced.\r\n"
 status:
   stage:
     content: Published

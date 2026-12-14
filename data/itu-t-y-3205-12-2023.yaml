@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -53,14 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'An integrated user-centric service unit (IUSU) supports end users to define
-    network and service capability profiles according to their own necessities. Fixed,
-    mobile and satellite convergence (FMSC) is the capability of IUSU in supporting
-    multiple access technologies used by various devices. Recommendation ITU-T Y.3205
-    specifies the scenarios, general characteristics, requirements, framework and
-    security considerations of IUSU for FMSC, in the context of IMT-2020 networks
-    and beyond.
-    '
+  content: "An integrated user-centric service unit (IUSU) supports end users to define network and service capability profiles according to their own necessities. Fixed, mobile and satellite convergence (FMSC) is the capability of IUSU in supporting multiple access technologies used by various devices. Recommendation ITU-T Y.3205 specifies the scenarios, general characteristics, requirements, framework and security considerations of IUSU for FMSC, in the context of IMT-2020 networks and beyond.\r\n"
 status:
   stage:
     content: Published

@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -53,14 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Application addressing is the process of discovering the IP address of
-    the server the application is running on when a user equipment intends to access
-    the application. On the basis of Recommendation ITU-T Y.3137, which specifies
-    use cases and requirements of application addressing in multi-access edge computing,
-    Recommendation ITU-T Y.3145 presents the framework and technical solutions of
-    application addressing in multi-access edge computing in IMT-2020 networks and
-    beyond.
-    '
+  content: "Application addressing is the process of discovering the IP address of the server the application is running on when a user equipment intends to access the application. On the basis of Recommendation ITU-T Y.3137, which specifies use cases and requirements of application addressing in multi-access edge computing, Recommendation ITU-T Y.3145 presents the framework and technical solutions of application addressing in multi-access edge computing in IMT-2020 networks and beyond.\r\n"
 status:
   stage:
     content: Published

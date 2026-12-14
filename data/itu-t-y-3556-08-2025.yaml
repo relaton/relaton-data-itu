@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -53,13 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.3556 provides the framework for microservice monitoring
-    and its functional requirements. It describes typical use cases and derives the
-    corresponding functional requirements on several aspects, including the monitored
-    object, monitoring data acquisition, monitoring data visualization, monitoring
-    data processing and analysis, microservice instance discovery, service alerting,
-    and metrics mechanisms.
-    '
+  content: "Recommendation ITU-T Y.3556 provides the framework for microservice monitoring and its functional requirements. It describes typical use cases and derives the corresponding functional requirements on several aspects, including the monitored object, monitoring data acquisition, monitoring data visualization, monitoring data processing and analysis, microservice instance discovery, service alerting, and metrics mechanisms.\r\n"
 status:
   stage:
     content: Published

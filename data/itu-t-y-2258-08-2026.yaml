@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -53,15 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'The intelligent device management service based on augmented reality (AR)
-    in future networks is critical for enhancing the efficiency and accuracy of device
-    operation and maintenance. Recommendation ITU-T Y.2258 specifies a service model
-    that enables device operators to perform inspection, configuration, and troubleshooting,
-    as well as other management tasks with the support of AR and artificial intelligence
-    (AI). This Recommendation includes the overall concept of the service model, service
-    requirements, a reference model, network requirements for supporting the service
-    model, and service workflow.
-    '
+  content: "The intelligent device management service based on augmented reality (AR) in future networks is critical for enhancing the efficiency and accuracy of device operation and maintenance. Recommendation ITU-T Y.2258 specifies a service model that enables device operators to perform inspection, configuration, and troubleshooting, as well as other management tasks with the support of AR and artificial intelligence (AI). This Recommendation includes the overall concept of the service model, service requirements, a reference model, network requirements for supporting the service model, and service workflow.\r\n"
 status:
   stage:
     content: Published

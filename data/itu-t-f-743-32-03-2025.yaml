@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 21
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg21
+        scheme: itu-t-sg
+        notation: SG21
     abbreviation:
       content: ITU-T
 edition:
@@ -52,17 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T F.743.32 specifies a framework for multimedia data
-    asset valuation, which contains valuation preparation, indicator configuration,
-    measurement approach selection, valuation implementation and valuation guarantee.
-    In valuation preparation, the objectives, principles, objects and team of the
-    valuation are clarified. In indicator configuration, indicator dimensions of quality,
-    cost, application and circulation are identified. Measurement approaches include
-    quality assessment approach, cost-based approach, income-based approach, market-based
-    approach and comprehensive approach. In valuation implementation, the minimum
-    level of indicators and weights of indicators are recommended to be defined based
-    on specific scenarios.
-    '
+  content: "Recommendation ITU-T F.743.32 specifies a framework for multimedia data asset valuation, which contains valuation preparation, indicator configuration, measurement approach selection, valuation implementation and valuation guarantee. In valuation preparation, the objectives, principles, objects and team of the valuation are clarified. In indicator configuration, indicator dimensions of quality, cost, application and circulation are identified. Measurement approaches include quality assessment approach, cost-based approach, income-based approach, market-based approach and comprehensive approach. In valuation implementation, the minimum level of indicators and weights of indicators are recommended to be defined based on specific scenarios.\r\n"
 status:
   stage:
     content: Published

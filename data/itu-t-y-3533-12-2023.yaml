@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -52,13 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Robotics as a service (RaaS) is a cloud service category aimed at supporting
-    the development, operation and management of robots in a cloud computing environment.
-    Recommendation ITU-T Y.3533 provides an overview of robotics, robotics as a service,
-    and functional requirements through various use cases of robotics in cloud computing.
-    Also, this Recommendation is aligned with the cloud computing reference architecture
-    of Recommendation ITU-T Y.3502.
-    '
+  content: "Robotics as a service (RaaS) is a cloud service category aimed at supporting the development, operation and management of robots in a cloud computing environment. Recommendation ITU-T Y.3533 provides an overview of robotics, robotics as a service, and functional requirements through various use cases of robotics in cloud computing. Also, this Recommendation is aligned with the cloud computing reference architecture of Recommendation ITU-T Y.3502.\r\n"
 status:
   stage:
     content: Published

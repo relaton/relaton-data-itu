@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -52,12 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'As quantum key distribution networks (QKDNs) are being deployed globally,
-    further need for interoperability and interconnection arises. The starting of
-    federations of QKDNs can facilitate the sharing of their resources and capabilities
-    among them. Recommendation ITU-T Y.3824 specifies the reference models for QKDN
-    federation (QKDNf).
-    '
+  content: "As quantum key distribution networks (QKDNs) are being deployed globally, further need for interoperability and interconnection arises. The starting of federations of QKDNs can facilitate the sharing of their resources and capabilities among them. Recommendation ITU-T Y.3824 specifies the reference models for QKDN federation (QKDNf).\r\n"
 status:
   stage:
     content: Published

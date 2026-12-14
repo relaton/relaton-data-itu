@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 2
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg2
+        scheme: itu-t-sg
+        notation: SG2
     abbreviation:
       content: ITU-T
 edition:
@@ -52,13 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T M.3020 describes the management interface specification
-    methodology (MISM). It describes the process to derive interface specifications
-    based on user requirements, analysis and design (RAD). Guidelines are given on
-    RAD using unified modelling language (UML) notation; however, other interface
-    specification techniques are not precluded. The guidelines for using UML are described
-    at a high level in this ITU-T Recommendation.
-    '
+  content: "Recommendation ITU-T M.3020 describes the management interface specification methodology (MISM). It describes the process to derive interface specifications based on user requirements, analysis and design (RAD). Guidelines are given on RAD using unified modelling language (UML) notation; however, other interface specification techniques are not precluded. The guidelines for using UML are described at a high level in this ITU-T Recommendation.\r\n"
 status:
   stage:
     content: Published

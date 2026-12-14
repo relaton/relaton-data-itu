@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 11
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg11
+        scheme: itu-t-sg
+        notation: SG11
     abbreviation:
       content: ITU-T
 edition:
@@ -53,10 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Supplement 69 to ITU-T Q-series Recommendations specifies the framework
-    for interconnection between VoLTE-based network and other networks supporting
-    emergency call.
-    '
+  content: "Supplement 69 to ITU-T Q-series Recommendations specifies the framework for interconnection between VoLTE-based network and other networks supporting emergency call.\r\n"
 status:
   stage:
     content: Published

@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 11
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg11
+        scheme: itu-t-sg
+        notation: SG11
     abbreviation:
       content: ITU-T
 edition:
@@ -53,12 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Q.4144 provides the signalling procedures and signalling
-    requirements for cross-operator service orchestration in computing power networks
-    (CPNs) based on the CPN functional architecture specified in Recommendation ITU-T
-    Y.2501 and signalling architecture for CPN service orchestration in one operator
-    specified in Recommendation ITU-T Q.4142.
-    '
+  content: "Recommendation ITU-T Q.4144 provides the signalling procedures and signalling requirements for cross-operator service orchestration in computing power networks (CPNs) based on the CPN functional architecture specified in Recommendation ITU-T Y.2501 and signalling architecture for CPN service orchestration in one operator specified in Recommendation ITU-T Q.4142.\r\n"
 status:
   stage:
     content: Published

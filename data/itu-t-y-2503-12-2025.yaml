@@ -43,6 +43,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -54,16 +58,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.2503 provides an overview of next generation network
-    evolution (NGNe) orchestration enhancements for supporting computing power networks,
-    and defines the requirements and framework of NGNe orchestration enhancements
-    for the support of computing power networks in the NGNe environment. The NGNe
-    orchestration enhancements is an evolved version of orchestration in NGNe which
-    has already been standardized by Recommendations ITU-T Y.2323, ITU-T Y.2324 and
-    ITU-T Q.3058 for its requirements, capabilities, functional architectures and
-    signalling architecture. The content of this Recommendation is also aligned with
-    computer power network (CPN) related Recommendations.
-    '
+  content: "Recommendation ITU-T Y.2503 provides an overview of next generation network evolution (NGNe) orchestration enhancements for supporting computing power networks, and defines the requirements and framework of NGNe orchestration enhancements for the support of computing power networks in the NGNe environment. The NGNe orchestration enhancements is an evolved version of orchestration in NGNe which has already been standardized by Recommendations ITU-T Y.2323, ITU-T Y.2324 and ITU-T Q.3058 for its requirements, capabilities, functional architectures and signalling architecture. The content of this Recommendation is also aligned with computer power network (CPN) related Recommendations.\r\n"
 status:
   stage:
     content: Published

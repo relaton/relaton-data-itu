@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 15
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg15
+        scheme: itu-t-sg
+        notation: SG15
     abbreviation:
       content: ITU-T
 edition:
@@ -52,10 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Supplement 55 to ITU-T G-series Recommendations Revision 3 includes new
-    important fundamental technologies and network models, which are unique and useful
-    techniques for radio-over-fibre (RoF) systems.
-    '
+  content: "Supplement 55 to ITU-T G-series Recommendations Revision 3 includes new important fundamental technologies and network models, which are unique and useful techniques for radio-over-fibre (RoF) systems.\r\n"
 status:
   stage:
     content: Published

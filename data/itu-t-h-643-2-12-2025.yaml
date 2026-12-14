@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 21
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg21
+        scheme: itu-t-sg
+        notation: SG21
     abbreviation:
       content: ITU-T
 edition:
@@ -53,15 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Multimedia content is becoming dominant in the Internet, and the significant
-    amount of the traffic in mobile networks is multimedia. Information-centric networking
-    (ICN) offers increased flexibility, higher efficiency and improved user satisfaction
-    in various multimedia services by using the information-centric paradigm, which
-    is focused on the named content, rather than having to reference a specific and
-    physical location of the content. Recommendation ITU-T H.643.2 describes requirements
-    and functional architecture for ICN-based mobile multimedia services to deliver
-    multimedia content in an efficient, scalable, secure and collaborative manner.
-    '
+  content: "Multimedia content is becoming dominant in the Internet, and the significant amount of the traffic in mobile networks is multimedia. Information-centric networking (ICN) offers increased flexibility, higher efficiency and improved user satisfaction in various multimedia services by using the information-centric paradigm, which is focused on the named content, rather than having to reference a specific and physical location of the content. Recommendation ITU-T H.643.2 describes requirements and functional architecture for ICN-based mobile multimedia services to deliver multimedia content in an efficient, scalable, secure and collaborative manner.\r\n"
 status:
   stage:
     content: Published

@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -52,14 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.2071 provides the framework of a micro energy grid
-    for interconnected local generation and distribution. After identifying key features
-    and high-level requirements from the concepts of the micro energy grid, this Recommendation
-    provides an architecture overview including the domain model, as well as the reference
-    architecture, and describes control and management services for a micro energy
-    grid. Finally, this Recommendation shows core systems and components for a micro
-    energy grid.
-    '
+  content: "Recommendation ITU-T Y.2071 provides the framework of a micro energy grid for interconnected local generation and distribution. After identifying key features and high-level requirements from the concepts of the micro energy grid, this Recommendation provides an architecture overview including the domain model, as well as the reference architecture, and describes control and management services for a micro energy grid. Finally, this Recommendation shows core systems and components for a micro energy grid.\r\n"
 status:
   stage:
     content: Published

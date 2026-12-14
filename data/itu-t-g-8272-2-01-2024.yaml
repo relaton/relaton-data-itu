@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 15
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg15
+        scheme: itu-t-sg
+        notation: SG15
     abbreviation:
       content: ITU-T
 edition:
@@ -52,11 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T G.8272.2 specifies requirements for coherent network
-    primary reference time clocks suitable for time, phase and frequency synchronization
-    in networks. These requirements apply under the normal environmental conditions
-    specified for the equipment.
-    '
+  content: "Recommendation ITU-T G.8272.2 specifies requirements for coherent network primary reference time clocks suitable for time, phase and frequency synchronization in networks. These requirements apply under the normal environmental conditions specified for the equipment.\r\n"
 status:
   stage:
     content: Published

@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -53,12 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.3093 describes the data scope and types within
-    the data domain and then specifies the framework and functional requirements of
-    the data domain in the network digital twin layer. Moreover, this Recommendation
-    specifies interface requirements, compatibility requirements, and security considerations
-    for the data domain of the digital twin network.
-    '
+  content: "Recommendation ITU-T Y.3093 describes the data scope and types within the data domain and then specifies the framework and functional requirements of the data domain in the network digital twin layer. Moreover, this Recommendation specifies interface requirements, compatibility requirements, and security considerations for the data domain of the digital twin network.\r\n"
 status:
   stage:
     content: Published

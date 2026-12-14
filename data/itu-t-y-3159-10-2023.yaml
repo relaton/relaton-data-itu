@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -53,11 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'The objective of Recommendation ITU-T Y.3159 is to specify a framework
-    for classifying network slice levels in future networks, including IMT-2020. This
-    framework is guidance for network slice deployment and management. A method for
-    classifying network slice levels of future networks, including IMT-2020, is introduced.
-    '
+  content: "The objective of Recommendation ITU-T Y.3159 is to specify a framework for classifying network slice levels in future networks, including IMT-2020. This framework is guidance for network slice deployment and management. A method for classifying network slice levels of future networks, including IMT-2020, is introduced.\r\n"
 status:
   stage:
     content: Published

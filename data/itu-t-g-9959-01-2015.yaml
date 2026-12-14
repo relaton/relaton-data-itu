@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 15
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg15
+        scheme: itu-t-sg
+        notation: SG15
     abbreviation:
       content: ITU-T
 edition:
@@ -53,13 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T G.9959 specifies the physical (PHY), medium access
-    control (MAC), segmentation and reassembly (SAR), and logical link control (LLC)
-    layers for short range narrow‑band digital radiocommunication transceivers (TRXs).
-    This Recommendation contains the non-radio (frequency) related aspects of the
-    radiocommunication TRX. Sub 1 GHz TRXs claiming compliance with this specification
-    shall also comply with Annex A of this Recommendation.
-    '
+  content: "Recommendation ITU-T G.9959 specifies the physical (PHY), medium access control (MAC), segmentation and reassembly (SAR), and logical link control (LLC) layers for short range narrow‑band digital radiocommunication transceivers (TRXs). This Recommendation contains the non-radio (frequency) related aspects of the radiocommunication TRX. Sub 1 GHz TRXs claiming compliance with this specification shall also comply with Annex A of this Recommendation.\r\n"
 status:
   stage:
     content: Published

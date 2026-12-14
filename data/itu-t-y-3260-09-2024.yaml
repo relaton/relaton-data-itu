@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -52,17 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'To build a trustworthy telecommunication network, it is considered that
-    trust needs to be evaluated across end-devices, access networks, and core networks.
-    As a result, many trust evaluation models have been proposed for telecommunication
-    networks. However, these trust evaluation models are designed using different
-    approaches, making it difficult for network operators to compare and analyse the
-    performance of said trust evaluation models. To solve this issue, Recommendation
-    ITUT Y.3260 provides a comprehensive set of metrics, recommended approaches and
-    procedures for assessing trust evaluation models for telecommunication networks.
-    This Recommendation will serve as a guide for network operators when comparing
-    and selecting suitable trust evaluation models for their networks.
-    '
+  content: "To build a trustworthy telecommunication network, it is considered that trust needs to be evaluated across end-devices, access networks, and core networks. As a result, many trust evaluation models have been proposed for telecommunication networks. However, these trust evaluation models are designed using different approaches, making it difficult for network operators to compare and analyse the performance of said trust evaluation models. To solve this issue, Recommendation ITUT Y.3260 provides a comprehensive set of metrics, recommended approaches and procedures for assessing trust evaluation models for telecommunication networks. This Recommendation will serve as a guide for network operators when comparing and selecting suitable trust evaluation models for their networks.\r\n"
 status:
   stage:
     content: Published

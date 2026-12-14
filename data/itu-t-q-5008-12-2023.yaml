@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 11
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg11
+        scheme: itu-t-sg
+        notation: SG11
     abbreviation:
       content: ITU-T
 edition:
@@ -53,11 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Q.5008 provides the signalling requirements and architecture
-    to support artificial intelligence (AI) based vertical services in future networks
-    including IMT-2020 and beyond. These requirements include the signalling information
-    over each of the reference points and service procedures for a high-level AI platform.
-    '
+  content: "Recommendation ITU-T Q.5008 provides the signalling requirements and architecture to support artificial intelligence (AI) based vertical services in future networks including IMT-2020 and beyond. These requirements include the signalling information over each of the reference points and service procedures for a high-level AI platform.\r\n"
 status:
   stage:
     content: Published

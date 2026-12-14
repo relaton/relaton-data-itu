@@ -36,6 +36,10 @@ contributor:
       - content: ITU-T Study Group 11
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg11
+        scheme: itu-t-sg
+        notation: SG11
     abbreviation:
       content: ITU-T
 edition:
@@ -47,11 +51,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Amendment 1 to Recommendation ITU-T Q.4102 enhances the peer protocol
-    to support various services over hybrid peer-to-peer networks. The updates include
-    a new message format, revised message configurations, and a new feature for establishing
-    vertical candidate paths.
-    '
+  content: "Amendment 1 to Recommendation ITU-T Q.4102 enhances the peer protocol to support various services over hybrid peer-to-peer networks. The updates include a new message format, revised message configurations, and a new feature for establishing vertical candidate paths.\r\n"
 status:
   stage:
     content: Published

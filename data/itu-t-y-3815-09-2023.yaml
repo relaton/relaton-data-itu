@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -52,10 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.3815 gives an overview of resilience and conceptual
-    models of protection and recovery for quantum key distribution networks  for seamless
-    key supply even in the case of network failure.
-    '
+  content: "Recommendation ITU-T Y.3815 gives an overview of resilience and conceptual models of protection and recovery for quantum key distribution networks  for seamless key supply even in the case of network failure.\r\n"
 status:
   stage:
     content: Published

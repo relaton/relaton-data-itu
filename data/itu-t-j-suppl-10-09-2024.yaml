@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 21
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg21
+        scheme: itu-t-sg
+        notation: SG21
     abbreviation:
       content: ITU-T
 edition:
@@ -53,10 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Supplement 10 to ITU-T J-series Recommendations clarifies the relationship
-    between the multiple generations of CableLabs DOCSIS specifications and the ITU-T
-    J-series of DOCSIS-based Recommendations.
-    '
+  content: "Supplement 10 to ITU-T J-series Recommendations clarifies the relationship between the multiple generations of CableLabs DOCSIS specifications and the ITU-T J-series of DOCSIS-based Recommendations.\r\n"
 status:
   stage:
     content: Published

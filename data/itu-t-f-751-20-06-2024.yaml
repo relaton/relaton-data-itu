@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 21
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg21
+        scheme: itu-t-sg
+        notation: SG21
     abbreviation:
       content: ITU-T
 edition:
@@ -53,13 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T F.751.20 specifies the reference architecture for
-    distributed ledger technology (DLT)-based multimedia data delivery management
-    systems including three subsystems and the related high-level requirements to
-    solve the problems of quality assurance and trusted sharing of multimedia data,
-    support the construction of a traceable value and revenue distribution system,
-    and the corresponding multimedia data applications and services.
-    '
+  content: "Recommendation ITU-T F.751.20 specifies the reference architecture for distributed ledger technology (DLT)-based multimedia data delivery management systems including three subsystems and the related high-level requirements to solve the problems of quality assurance and trusted sharing of multimedia data, support the construction of a traceable value and revenue distribution system, and the corresponding multimedia data applications and services.\r\n"
 status:
   stage:
     content: Published

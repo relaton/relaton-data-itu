@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 20
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg20
+        scheme: itu-t-sg
+        notation: SG20
     abbreviation:
       content: ITU-T
 edition:
@@ -53,12 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.4616 aims to define an integrated intelligent Internet
-    of things (IoT) service based on multi-edge computing as a key technology for
-    real-time decision-making and service delivery. This is achieved by collecting,
-    analysing and processing various data generated, and by integrating heterogeneous
-    data, intelligent services, IoT technology and edge computing technology.
-    '
+  content: "Recommendation ITU-T Y.4616 aims to define an integrated intelligent Internet of things (IoT) service based on multi-edge computing as a key technology for real-time decision-making and service delivery. This is achieved by collecting, analysing and processing various data generated, and by integrating heterogeneous data, intelligent services, IoT technology and edge computing technology.\r\n"
 status:
   stage:
     content: Published

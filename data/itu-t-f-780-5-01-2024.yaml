@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 21
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg21
+        scheme: itu-t-sg
+        notation: SG21
     abbreviation:
       content: ITU-T
 edition:
@@ -53,11 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T F.780.5 describes the application scenarios, functional
-    requirements, and reference architecture of telemonitoring systems in rapid deployment
-    hospitals (RDHs) and applies them to planning and designing in RDHs. The appendix
-    to this Recommendation includes use cases of the proposed reference system.
-    '
+  content: "Recommendation ITU-T F.780.5 describes the application scenarios, functional requirements, and reference architecture of telemonitoring systems in rapid deployment hospitals (RDHs) and applies them to planning and designing in RDHs. The appendix to this Recommendation includes use cases of the proposed reference system.\r\n"
 status:
   stage:
     content: Published

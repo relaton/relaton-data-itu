@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -52,16 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Edge cloud is defined in Recommendation ITU-T Y.3508 as cloud computing
-    deployed to the edge of the network accessed by cloud service customers (CSCs)
-    with small capacity resources enabling cloud service. In the edge cloud, the cloud
-    service is provided in the form of lightweight cloud service by the cloud service
-    provider (CSP). Lightweight cloud service refers to a portion of cloud service
-    to reconfigure the functionality of cloud service to fit on edge cloud such as
-    base station and gateway with small capacity resources. Recommendation ITU-T Y.3552
-    provides the overview of edge cloud, logical components, capabilities for lightweight
-    cloud service and functional requirements of edge cloud through various use cases.
-    '
+  content: "Edge cloud is defined in Recommendation ITU-T Y.3508 as cloud computing deployed to the edge of the network accessed by cloud service customers (CSCs) with small capacity resources enabling cloud service. In the edge cloud, the cloud service is provided in the form of lightweight cloud service by the cloud service provider (CSP). Lightweight cloud service refers to a portion of cloud service to reconfigure the functionality of cloud service to fit on edge cloud such as base station and gateway with small capacity resources. Recommendation ITU-T Y.3552 provides the overview of edge cloud, logical components, capabilities for lightweight cloud service and functional requirements of edge cloud through various use cases.\r\n"
 status:
   stage:
     content: Published

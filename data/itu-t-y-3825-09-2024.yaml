@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -53,16 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Time-sensitive networking (TSN) aims to provide a reliable, low-latency,
-    and low-jitter traffic flow service for time-sensitive (i.e., bounded latency)
-    applications such as industrial Internet of things (IIOT) services and factory
-    automation applications. The quantum key distribution network (QKDN) can provide
-    highly secure cryptographic services with low latency for time-sensitive network.
-    Recommendation ITU-T Y.3825 provides a framework for integration of QKDN and time
-    sensitive network, including an overview and scenarios, network capabilities,
-    the conceptual network structure, basic functions and overall operational procedures
-    for integration of QKDN and TSN.
-    '
+  content: "Time-sensitive networking (TSN) aims to provide a reliable, low-latency, and low-jitter traffic flow service for time-sensitive (i.e., bounded latency) applications such as industrial Internet of things (IIOT) services and factory automation applications. The quantum key distribution network (QKDN) can provide highly secure cryptographic services with low latency for time-sensitive network. Recommendation ITU-T Y.3825 provides a framework for integration of QKDN and time sensitive network, including an overview and scenarios, network capabilities, the conceptual network structure, basic functions and overall operational procedures for integration of QKDN and TSN.\r\n"
 status:
   stage:
     content: Published

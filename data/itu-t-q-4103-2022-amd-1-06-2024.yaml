@@ -36,6 +36,10 @@ contributor:
       - content: ITU-T Study Group 11
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg11
+        scheme: itu-t-sg
+        notation: SG11
     abbreviation:
       content: ITU-T
 edition:
@@ -47,10 +51,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Amendment 1 to Recommendation ITU-T Q.4103 enhances the overlay management
-    protocol to support various services over hybrid peer-to-peer networks. The updates
-    include revised resource elements, and revised message configuration.
-    '
+  content: "Amendment 1 to Recommendation ITU-T Q.4103 enhances the overlay management protocol to support various services over hybrid peer-to-peer networks. The updates include revised resource elements, and revised message configuration.\r\n"
 status:
   stage:
     content: Published

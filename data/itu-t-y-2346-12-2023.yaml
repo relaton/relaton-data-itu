@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -53,12 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.2346 provides scenarios, requirements, and framework
-    of service function orchestration based on service function chaining. Based on
-    user requirements, service function orchestration can realize function services
-    deployment and dynamically adjustment on demand, and based on resource situation,
-    it can realize resource optimization and load balance of service functions.
-    '
+  content: "Recommendation ITU-T Y.2346 provides scenarios, requirements, and framework of service function orchestration based on service function chaining. Based on user requirements, service function orchestration can realize function services deployment and dynamically adjustment on demand, and based on resource situation, it can realize resource optimization and load balance of service functions.\r\n"
 status:
   stage:
     content: Published

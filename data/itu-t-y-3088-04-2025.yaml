@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -53,14 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.3088 specifies the requirements and functional
-    framework of information-centric networking (ICN) as the underlying network to
-    support distributed ledger technology (DLT) in networks beyond IMT-2020. It discusses
-    the advantages and describes the requirements of using ICN to support DLT from
-    the aspects of ledger storage and ledger consensus. It also specifies the functional
-    framework, which includes naming and mapping, reliable and scalable multicast,
-    reliable and persistent storage, and security.
-    '
+  content: "Recommendation ITU-T Y.3088 specifies the requirements and functional framework of information-centric networking (ICN) as the underlying network to support distributed ledger technology (DLT) in networks beyond IMT-2020. It discusses the advantages and describes the requirements of using ICN to support DLT from the aspects of ledger storage and ledger consensus. It also specifies the functional framework, which includes naming and mapping, reliable and scalable multicast, reliable and persistent storage, and security.\r\n"
 status:
   stage:
     content: Published

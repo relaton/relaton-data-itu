@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 21
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg21
+        scheme: itu-t-sg
+        notation: SG21
     abbreviation:
       content: ITU-T
 edition:
@@ -53,12 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'In Recommendation ITU-T J.153, four functional components of adaptive
-    multicast-broadcast services (MBS) are described and the system architecture is
-    defined to meet the four system requirements specified in Recommendation ITU-T
-    J.152 Requirements for cable television services to use IMT-2020 radio systems,
-    namely efficiency, reliability, robustness, and latency.
-    '
+  content: "In Recommendation ITU-T J.153, four functional components of adaptive multicast-broadcast services (MBS) are described and the system architecture is defined to meet the four system requirements specified in Recommendation ITU-T J.152 Requirements for cable television services to use IMT-2020 radio systems, namely efficiency, reliability, robustness, and latency.\r\n"
 status:
   stage:
     content: Published

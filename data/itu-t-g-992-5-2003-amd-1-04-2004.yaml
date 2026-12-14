@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 15
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg15
+        scheme: itu-t-sg
+        notation: SG15
     abbreviation:
       content: ITU-T
 edition:
@@ -52,13 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'This amendment contains the new Annexes J and M to ITU-T Rec. G.992.5
-    as follows:     • a new Annex J - All Digital Mode ADSL with improved spectral
-    compatibility with ADSL over ISDN (this was "for further study" in ITU-T Rec.
-    G.992.5);    • an Annex L intentionally left blank;    • a new Annex M - Specific
-    requirements for an ADSL system with extended upstream bandwidth operating in
-    the frequency band above POTS (this was "for further study" in ITU-T Rec. G.992.5
-    as Annex L).'
+  content: "This amendment contains the new Annexes J and M to ITU-T Rec. G.992.5 as follows: \r• a new Annex J - All Digital Mode ADSL with improved spectral compatibility with ADSL over ISDN (this was \"for further study\" in ITU-T Rec. G.992.5);\r• an Annex L intentionally left blank;\r• a new Annex M - Specific requirements for an ADSL system with extended upstream bandwidth operating in the frequency band above POTS (this was \"for further study\" in ITU-T Rec. G.992.5 as Annex L)."
 status:
   stage:
     content: Withdrawal

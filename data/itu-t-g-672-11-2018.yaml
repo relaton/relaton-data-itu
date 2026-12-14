@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 15
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg15
+        scheme: itu-t-sg
+        notation: SG15
     abbreviation:
       content: ITU-T
 edition:
@@ -52,16 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T G.672 provides a description of the relevant characteristics
-    of multi-degree reconfigurable optical add/drop multiplexer (MD-ROADM) network
-    elements. The MD-ROADM is intended to be used in optical networks based on dense
-    wavelength division multiplexing (DWDM), to enhance network scalability and to
-    support enhanced service provisioning and resilience features. This Recommendation
-    also provides classification criteria and a list of optical transfer parameters
-    for MD-ROADMs. In this version of this Recommendation, characteristics, classification
-    criteria and optical transfer parameters are applied to MD-ROADMs appropriate
-    for both fixed and flexible DWDM grid applications.
-    '
+  content: "Recommendation ITU-T G.672 provides a description of the relevant characteristics of multi-degree reconfigurable optical add/drop multiplexer (MD-ROADM) network elements. The MD-ROADM is intended to be used in optical networks based on dense wavelength division multiplexing (DWDM), to enhance network scalability and to support enhanced service provisioning and resilience features. This Recommendation also provides classification criteria and a list of optical transfer parameters for MD-ROADMs. In this version of this Recommendation, characteristics, classification criteria and optical transfer parameters are applied to MD-ROADMs appropriate for both fixed and flexible DWDM grid applications.\r\n"
 status:
   stage:
     content: Withdrawal

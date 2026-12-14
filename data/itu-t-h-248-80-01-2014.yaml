@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 21
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg21
+        scheme: itu-t-sg
+        notation: SG21
     abbreviation:
       content: ITU-T
 edition:
@@ -53,10 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: Recommendation ITU-T H.248.80 describes the interworking of the session
-    description protocol (SDP) described by the "Revised SDP Offer/Answer (O/A) model
-    with ITU-T H.248". This allows SDP capability negotiation and SDP media capabilities
-    negotiation to be supported within ITUT H.248.
+  content: "Recommendation ITU-T H.248.80 describes the interworking of the session description protocol (SDP) described by the \"Revised SDP Offer/Answer (O/A) model with ITU-T H.248\". This allows SDP capability negotiation and SDP media capabilities negotiation to be supported within ITU\x1eT H.248."
 status:
   stage:
     content: Published

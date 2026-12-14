@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -53,12 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'It is challenging to integrate a quantum key distribution network (QKDN)
-    and a user network to support end-to-end (E2E) modern cryptography services to
-    users including mobile objects (i.e., autonomous cars, mobile phones, etc.). Recommendation
-    ITU-T Y.3826 addresses this issue and specifies architectural reference models,
-    high-level and functional requirements.
-    '
+  content: "It is challenging to integrate a quantum key distribution network (QKDN) and a user network to support end-to-end (E2E) modern cryptography services to users including mobile objects (i.e., autonomous cars, mobile phones, etc.). Recommendation ITU-T Y.3826 addresses this issue and specifies architectural reference models, high-level and functional requirements.\r\n"
 status:
   stage:
     content: Published

@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -52,11 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Supplement 89 to ITU-T Y-series Recommendations provides instructive information
-    on time synchronization solution, function, and implementation in quantum key
-    distribution networks (QKDNs), including time synchronization function in quantum,
-    key management, network management and control layers of QKDN.
-    '
+  content: "Supplement 89 to ITU-T Y-series Recommendations provides instructive information on time synchronization solution, function, and implementation in quantum key distribution networks (QKDNs), including time synchronization function in quantum, key management, network management and control layers of QKDN.\r\n"
 status:
   stage:
     content: Published

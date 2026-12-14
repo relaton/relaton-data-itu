@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -53,11 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.3083 specifies the reference model of on-site,
-    elastic and autonomous Information-Centric Networking (ICN), which can meet all
-    the requirements of a look-up-based forwarding ICN network, as described in Recommendation
-    ITU-T Y.3075, and also support instant readdressing and routing.
-    '
+  content: "Recommendation ITU-T Y.3083 specifies the reference model of on-site, elastic and autonomous Information-Centric Networking (ICN), which can meet all the requirements of a look-up-based forwarding ICN network, as described in Recommendation ITU-T Y.3075, and also support instant readdressing and routing.\r\n"
 status:
   stage:
     content: Published

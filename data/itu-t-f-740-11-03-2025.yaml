@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 21
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg21
+        scheme: itu-t-sg
+        notation: SG21
     abbreviation:
       content: ITU-T
 edition:
@@ -52,14 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Based on cloud computing capabilities and massive data collaborative processing,
-    cloud-based augmented reality systems can effectively support large-scale physical
-    scene recognition and digital processing, provide more flexible virtual-scene
-    integration and support multiperson interactive scenarios. Recommendation ITU-T
-    F.740.11 does not change cloud computing''s functions, but rather presents a basic
-    concept of cloud-based augmented reality and specifies requirements and a framework
-    of cloud-based augmented reality systems.
-    '
+  content: "Based on cloud computing capabilities and massive data collaborative processing, cloud-based augmented reality systems can effectively support large-scale physical scene recognition and digital processing, provide more flexible virtual-scene integration and support multiperson interactive scenarios. Recommendation ITU-T F.740.11 does not change cloud computing's functions, but rather presents a basic concept of cloud-based augmented reality and specifies requirements and a framework of cloud-based augmented reality systems.\r\n"
 status:
   stage:
     content: Published

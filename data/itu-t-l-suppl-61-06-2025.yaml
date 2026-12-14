@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 5
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg5
+        scheme: itu-t-sg
+        notation: SG5
     abbreviation:
       content: ITU-T
 edition:
@@ -53,13 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Supplement 61 to the ITU-T L-series Recommendations contains a baseline
-    set of definitions of terms commonly used in the context of environmental efficiency
-    for artificial intelligence and other emerging technologies. The definitions provide
-    a basic characterization of the term, and where appropriate, a note is included
-    to provide additional clarity. The concept and rationale for some of the key terms
-    and definitions is described in clause 7.
-    '
+  content: "Supplement 61 to the ITU-T L-series Recommendations contains a baseline set of definitions of terms commonly used in the context of environmental efficiency for artificial intelligence and other emerging technologies. The definitions provide a basic characterization of the term, and where appropriate, a note is included to provide additional clarity. The concept and rationale for some of the key terms and definitions is described in clause 7.\r\n"
 status:
   stage:
     content: Published

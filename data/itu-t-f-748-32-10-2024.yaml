@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 21
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg21
+        scheme: itu-t-sg
+        notation: SG21
     abbreviation:
       content: ITU-T
 edition:
@@ -53,11 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T F.748.32 specifies the requirements and architecture
-    of artificial intelligence (AI)-based detection for multimedia messages, including
-    the overall requirements, the functional architecture, detection strategy, detection
-    procedure, as well as some additional considerations.
-    '
+  content: "Recommendation ITU-T F.748.32 specifies the requirements and architecture of artificial intelligence (AI)-based detection for multimedia messages, including the overall requirements, the functional architecture, detection strategy, detection procedure, as well as some additional considerations.\r\n"
 status:
   stage:
     content: Published

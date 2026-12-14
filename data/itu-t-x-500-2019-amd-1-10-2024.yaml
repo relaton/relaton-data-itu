@@ -44,6 +44,10 @@ contributor:
       - content: ITU-T Study Group 17
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg17
+        scheme: itu-t-sg
+        notation: SG17
     abbreviation:
       content: ITU-T
 edition:
@@ -55,9 +59,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Amendment 1 to Recommendation ITU-T X.500 (2019) | International Standard
-    ISO/IEC 9594-1:2020 amends the summary and the scope of the Specification.
-    '
+  content: "Amendment 1 to Recommendation ITU-T X.500 (2019) | International Standard ISO/IEC 9594-1:2020 amends the summary and the scope of the Specification.\r\n"
 status:
   stage:
     content: Published

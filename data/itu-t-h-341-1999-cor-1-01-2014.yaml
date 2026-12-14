@@ -39,6 +39,10 @@ contributor:
       - content: ITU-T Study Group 21
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg21
+        scheme: itu-t-sg
+        notation: SG21
     abbreviation:
       content: ITU-T
 edition:
@@ -50,10 +54,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Corrigendum 1 to Recommendation ITU-T H.341 introduces a number of corrections
-    to the formal language descriptions of clauses B.1, B.2 and B.3. The changes affect
-    only the electronic attachments, not the text of Recommendation ITU-T H.341.
-    '
+  content: "Corrigendum 1 to Recommendation ITU-T H.341 introduces a number of corrections to the formal language descriptions of clauses B.1, B.2 and B.3. The changes affect only the electronic attachments, not the text of Recommendation ITU-T H.341.\r\n"
 status:
   stage:
     content: Published

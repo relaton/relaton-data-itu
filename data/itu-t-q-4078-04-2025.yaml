@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 11
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg11
+        scheme: itu-t-sg
+        notation: SG11
     abbreviation:
       content: ITU-T
 edition:
@@ -52,26 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Q.4078 elaborates on requirements and reference model,
-    with properties of relevance for delivering testbed as a service (TaaS) in the
-    context of federated testbeds, aiming to complement and extend Recommendation
-    ITU-T Q.4068. It is more particularly focused on the user interface, services,
-    and requirements to address end-user needs when remotely accessing testbeds in
-    order to deliver an adequate user experience. From this point, this Recommendation
-    is reporting the elaboration of the related terms and definitions, requirements,
-    reference model with properties of relevance for TaaS, and interoperability specifications
-    for virtualizing and delivering modular and scalable TaaS on top of existing and
-    future testbed infrastructures, including federated ones. Furthermore, the TaaS
-    will be able to list the assets provided by the different testbeds and expose
-    them through dedicated application programming interfaces (APIs) based on Recommendation
-    ITU-T Q.4068. Generic key performance indicators (KPIs) are defined in a generic
-    manner in the corresponding Recommendation; for instance, the exposure of capabilities
-    is a generic KPI, so agnostic from the TaaS, and is common to all the parts of
-    a testbed federation. Some KPIs concerning specially the TaaS are determined in
-    this Recommendation such as dynamic discovery, availability and reputation based
-    on a scoring of each testbed. Integration, interoperability and extensibility
-    of the TaaS are also defined.
-    '
+  content: "Recommendation ITU-T Q.4078 elaborates on requirements and reference model, with properties of relevance for delivering testbed as a service (TaaS) in the context of federated testbeds, aiming to complement and extend Recommendation ITU-T Q.4068. It is more particularly focused on the user interface, services, and requirements to address end-user needs when remotely accessing testbeds in order to deliver an adequate user experience. From this point, this Recommendation is reporting the elaboration of the related terms and definitions, requirements, reference model with properties of relevance for TaaS, and interoperability specifications for virtualizing and delivering modular and scalable TaaS on top of existing and future testbed infrastructures, including federated ones. Furthermore, the TaaS will be able to list the assets provided by the different testbeds and expose them through dedicated application programming interfaces (APIs) based on Recommendation ITU-T Q.4068. Generic key performance indicators (KPIs) are defined in a generic manner in the corresponding Recommendation; for instance, the exposure of capabilities is a generic KPI, so agnostic from the TaaS, and is common to all the parts of a testbed federation. Some KPIs concerning specially the TaaS are determined in this Recommendation such as dynamic discovery, availability and reputation based on a scoring of each testbed. Integration, interoperability and extensibility of the TaaS are also defined.\r\n"
 status:
   stage:
     content: Published

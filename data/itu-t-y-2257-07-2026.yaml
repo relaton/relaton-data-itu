@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -53,12 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'The development of digital technologies has greatly advanced data cooperation
-    among stakeholders. The data cooperation in multi-access edge computing (MEC)
-    takes into account both data protection and data usage for different industries.
-    Recommendation ITU-T Y.2257 specifies the service model of federated data cooperation
-    in MEC of future networks.
-    '
+  content: "The development of digital technologies has greatly advanced data cooperation among stakeholders. The data cooperation in multi-access edge computing (MEC) takes into account both data protection and data usage for different industries. Recommendation ITU-T Y.2257 specifies the service model of federated data cooperation in MEC of future networks.\r\n"
 status:
   stage:
     content: Published

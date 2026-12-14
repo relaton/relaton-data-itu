@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 11
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg11
+        scheme: itu-t-sg
+        notation: SG11
     abbreviation:
       content: ITU-T
 edition:
@@ -52,11 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Q.3615 standardizes the communication of location
-    information between various location-based services (LBSs) over short message
-    service (SMS). The protocol for GeoSMS can be supported by existing telecommunication
-    network infrastructures, further facilitating the advantage of interoperability.
-    '
+  content: "Recommendation ITU-T Q.3615 standardizes the communication of location information between various location-based services (LBSs) over short message service (SMS). The protocol for GeoSMS can be supported by existing telecommunication network infrastructures, further facilitating the advantage of interoperability.\r\n"
 status:
   stage:
     content: Published

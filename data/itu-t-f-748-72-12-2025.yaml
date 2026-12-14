@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 21
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg21
+        scheme: itu-t-sg
+        notation: SG21
     abbreviation:
       content: ITU-T
 edition:
@@ -53,18 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Multimodal generative artificial intelligence (AI) can help to deal with
-    different modalities (e.g., images, videos, laser points, map) and solve the problems
-    of traditional AI-based multi-view transformation (MVT) systems, such as lack
-    of capability to produce obstructed or blocked views and information, and deficient
-    in prior information which is necessary to comprehend spatial relations. Recommendation
-    ITU-T F.748.72 specifies the framework, use cases and requirements of a multimodal
-    generative AI-enabled multi-view transformation (MEMVT) system, including information
-    compensation, multi-view fusion and completion, multimodal temporal fusion and
-    application functions. This Recommendation is used to augment the generation capability
-    of multi-view transformation systems, thereby enhancing its precision and robustness,
-    and improving the transformation quality and application effectiveness.
-    '
+  content: "Multimodal generative artificial intelligence (AI) can help to deal with different modalities (e.g., images, videos, laser points, map) and solve the problems of traditional AI-based multi-view transformation (MVT) systems, such as lack of capability to produce obstructed or blocked views and information, and deficient in prior information which is necessary to comprehend spatial relations. Recommendation ITU-T F.748.72 specifies the framework, use cases and requirements of a multimodal generative AI-enabled multi-view transformation (MEMVT) system, including information compensation, multi-view fusion and completion, multimodal temporal fusion and application functions. This Recommendation is used to augment the generation capability of multi-view transformation systems, thereby enhancing its precision and robustness, and improving the transformation quality and application effectiveness.\r\n"
 status:
   stage:
     content: Published

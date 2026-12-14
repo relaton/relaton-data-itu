@@ -36,6 +36,10 @@ contributor:
       - content: ITU-T Study Group 15
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg15
+        scheme: itu-t-sg
+        notation: SG15
     abbreviation:
       content: ITU-T
 edition:
@@ -47,9 +51,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Corrigendum 1 to Recommendation ITU-T G.8264/Y.1364 (2008) contains the
-    following editorial and technical corrections:     • Clarification of QL-Failed
-    condition and usage in QL-Disabled mode.    • Clarification of ESMC PDU format.'
+  content: "Corrigendum 1 to Recommendation ITU-T G.8264/Y.1364 (2008) contains the following editorial and technical corrections: \r• Clarification of QL-Failed condition and usage in QL-Disabled mode.\r• Clarification of ESMC PDU format."
 status:
   stage:
     content: Withdrawal

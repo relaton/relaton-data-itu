@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -53,14 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.3147 specifies the quality of service (QoS) requirements
-    and framework of deterministic communications for remote device control services
-    over IMT-2020 and beyond. First, it provides an overview of deterministic communication
-    services for remote device services over IMT2020 and beyond. Second, it specifies
-    the general QoS metrics and a high-level QoS assurance model for remote device
-    control services. Last, it defines a framework and example of operational procedure.
-    In addition, it also provides two use cases in Appendix I.
-    '
+  content: "Recommendation ITU-T Y.3147 specifies the quality of service (QoS) requirements and framework of deterministic communications for remote device control services over IMT-2020 and beyond. First, it provides an overview of deterministic communication services for remote device services over IMT2020 and beyond. Second, it specifies the general QoS metrics and a high-level QoS assurance model for remote device control services. Last, it defines a framework and example of operational procedure. In addition, it also provides two use cases in Appendix I.\r\n"
 status:
   stage:
     content: Published

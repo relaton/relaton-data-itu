@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 21
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg21
+        scheme: itu-t-sg
+        notation: SG21
     abbreviation:
       content: ITU-T
 edition:
@@ -53,12 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T J.1004 specifies the authorization centre (AC) interfaces
-    for a renewable conditional access system (RCAS) within the scope of ITU-T J.1001
-    that specifies the requirements of an RCAS. AC interfaces are the interfaces between
-    a central authorization centre (CAC) and a conditional access module authentication
-    subsystem (CASS) and between a distributed authorization centre (DAC) and a CASS.
-    '
+  content: "Recommendation ITU-T J.1004 specifies the authorization centre (AC) interfaces for a renewable conditional access system (RCAS) within the scope of ITU-T J.1001 that specifies the requirements of an RCAS. AC interfaces are the interfaces between a central authorization centre (CAC) and a conditional access module authentication subsystem (CASS) and between a distributed authorization centre (DAC) and a CASS.\r\n"
 status:
   stage:
     content: Published

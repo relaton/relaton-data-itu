@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 17
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg17
+        scheme: itu-t-sg
+        notation: SG17
     abbreviation:
       content: ITU-T
 edition:
@@ -53,12 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Control and management are concerned with secure, stable, efficient, and
-    robust operations of the quantum key distribution network (QKDN). Recommendation
-    ITU-T X.1717 specifies security requirements and measures for control and management
-    in the quantum key distribution network based on the functional architecture for
-    control and management in the QKDN, which is defined in Recommendation ITU-T Y.3804.
-    '
+  content: "Control and management are concerned with secure, stable, efficient, and robust operations of the quantum key distribution network (QKDN). Recommendation ITU-T X.1717 specifies security requirements and measures for control and management in the quantum key distribution network based on the functional architecture for control and management in the QKDN, which is defined in Recommendation ITU-T Y.3804.\r\n"
 status:
   stage:
     content: Published

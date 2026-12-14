@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 21
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg21
+        scheme: itu-t-sg
+        notation: SG21
     abbreviation:
       content: ITU-T
 edition:
@@ -52,11 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T F.748.25 describes scenarios, high-level architecture,
-    functional requirements, and performance requirements for speech interaction of
-    intelligent customer services. Some detailed use cases and reference process for
-    the creation of the knowledge base are described in Appendices I and II, respectively.
-    '
+  content: "Recommendation ITU-T F.748.25 describes scenarios, high-level architecture, functional requirements, and performance requirements for speech interaction of intelligent customer services. Some detailed use cases and reference process for the creation of the knowledge base are described in Appendices I and II, respectively.\r\n"
 status:
   stage:
     content: Published

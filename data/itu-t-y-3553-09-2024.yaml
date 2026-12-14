@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -52,14 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.3553 specifies the functional architecture for
-    distributed cloud based on high-level functional requirements in Recommendation
-    ITU-T Y.3508, and functional requirements in Recommendations ITU-T Y.3526 and
-    ITU-T Y.3538. This Recommendation also specifies the functions for distributed
-    cloud and describes the relationship between the distributed cloud functional
-    architecture and the cloud computing reference architecture defined in Recommendation
-    ITUT Y.3502.
-    '
+  content: "Recommendation ITU-T Y.3553 specifies the functional architecture for distributed cloud based on high-level functional requirements in Recommendation ITU-T Y.3508, and functional requirements in Recommendations ITU-T Y.3526 and ITU-T Y.3538. This Recommendation also specifies the functions for distributed cloud and describes the relationship between the distributed cloud functional architecture and the cloud computing reference architecture defined in Recommendation ITUT Y.3502.\r\n"
 status:
   stage:
     content: Published

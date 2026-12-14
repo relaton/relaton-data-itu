@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -53,11 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.2360 provides an overview of the problem of not
-    including demographic data (DD) in the development of new and emerging technological
-    systems. The scope of this Recommendation includes a reference model for integrating
-    DD and an architecture for collecting, storing and transforming such DD.
-    '
+  content: "Recommendation ITU-T Y.2360 provides an overview of the problem of not including demographic data (DD) in the development of new and emerging technological systems. The scope of this Recommendation includes a reference model for integrating DD and an architecture for collecting, storing and transforming such DD.\r\n"
 status:
   stage:
     content: Published

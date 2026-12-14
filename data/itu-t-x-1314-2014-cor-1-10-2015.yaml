@@ -36,6 +36,10 @@ contributor:
       - content: ITU-T Study Group 17
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg17
+        scheme: itu-t-sg
+        notation: SG17
     abbreviation:
       content: ITU-T
 edition:
@@ -47,9 +51,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Corrigendum 1 to Recommendation ITU-T X.1314 corrects errors in clause
-    7.1.2.6.
-    '
+  content: "Corrigendum 1 to Recommendation ITU-T X.1314 corrects errors in clause 7.1.2.6.\r\n"
 status:
   stage:
     content: Published

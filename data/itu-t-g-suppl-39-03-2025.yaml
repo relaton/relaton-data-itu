@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 15
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg15
+        scheme: itu-t-sg
+        notation: SG15
     abbreviation:
       content: ITU-T
 edition:
@@ -52,13 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Supplement 39 to ITU-T G-series Recommendations provides information on
-    the background and methodologies used in the development of optical interface
-    Recommendations such as ITU-T G.691, ITU-T G.957 and ITU-T G.959.1. This edition
-    introduces probabilistic constellation shaping and describes the use of subcarrier
-    multiplexing in point-to-point and point-to-multipoint applications in addition
-    to other miscellaneous corrections and improvements
-    '
+  content: "Supplement 39 to ITU-T G-series Recommendations provides information on the background and methodologies used in the development of optical interface Recommendations such as ITU-T G.691, ITU-T G.957 and ITU-T G.959.1. This edition introduces probabilistic constellation shaping and describes the use of subcarrier multiplexing in point-to-point and point-to-multipoint applications in addition to other miscellaneous corrections and improvements\r\n"
 status:
   stage:
     content: Withdrawal

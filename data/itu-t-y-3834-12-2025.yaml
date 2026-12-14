@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -53,12 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.3834 specifies a functional architecture enhancement
-    for autonomic quality of service (QoS) assurance in quantum key distribution networks
-    (QKDNs). It describes autonomic QoS in QKDNs with an overview, functional architecture
-    enhancement, reference points and example operational procedures of autonomic
-    QoS assurance for QKDNs.
-    '
+  content: "Recommendation ITU-T Y.3834 specifies a functional architecture enhancement for autonomic quality of service (QoS) assurance in quantum key distribution networks (QKDNs). It describes autonomic QoS in QKDNs with an overview, functional architecture enhancement, reference points and example operational procedures of autonomic QoS assurance for QKDNs.\r\n"
 status:
   stage:
     content: Published

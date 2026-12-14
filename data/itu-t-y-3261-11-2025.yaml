@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -52,13 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.3261 provides a framework of trust level assessment
-    for trustworthy networking. It describes the trust level specification and the
-    trust level evaluation criteria, and proposes a trust level evaluation model.
-    With the above concepts, this Recommendation further specifies the high-level
-    and functional requirements for trust level assessment and also proposes a framework
-    as well as procedures for trust level assessment.
-    '
+  content: "Recommendation ITU-T Y.3261 provides a framework of trust level assessment for trustworthy networking. It describes the trust level specification and the trust level evaluation criteria, and proposes a trust level evaluation model. With the above concepts, this Recommendation further specifies the high-level and functional requirements for trust level assessment and also proposes a framework as well as procedures for trust level assessment.\r\n"
 status:
   stage:
     content: Published

@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 15
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg15
+        scheme: itu-t-sg
+        notation: SG15
     abbreviation:
       content: ITU-T
 edition:
@@ -52,12 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Supplement 82 to the ITU-T G-series Recommendations describes the enhanced
-    optical line termination (eOLT) with information technology (IT) capabilities,
-    such as computation and storage. It describes the application scenarios and use
-    cases, together with the eOLT architectures. Requirements for capabilities, services
-    and systems of the eOLT are also illustrated in this Supplement.
-    '
+  content: "Supplement 82 to the ITU-T G-series Recommendations describes the enhanced optical line termination (eOLT) with information technology (IT) capabilities, such as computation and storage. It describes the application scenarios and use cases, together with the eOLT architectures. Requirements for capabilities, services and systems of the eOLT are also illustrated in this Supplement.\r\n"
 status:
   stage:
     content: Published

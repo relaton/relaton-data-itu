@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 21
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg21
+        scheme: itu-t-sg
+        notation: SG21
     abbreviation:
       content: ITU-T
 edition:
@@ -52,19 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T F.748.56 defines a general three-layer framework
-    for the artificial intelligence generated content (AIGC) system. The application
-    layer is divided into unimodal/multi-modal tasks from the perspective of content
-    generation modalities. The model layer covers generative artificial intelligence
-    (AI) technologies and multimodal foundational models related to AIGC. The infrastructure
-    layer includes big data, cloud platforms, and computational modules. It forms
-    an overall framework for the AIGC system, along with the functionality requirements,
-    model capability benchmark testing scenarios, evaluation methods, evaluation metrics,
-    and workflows. This Recommendation is intended to guide enterprises in building
-    relevant AIGC capabilities for text, audio, image, video, 3D, and other modalities,
-    and to provide a reference for testing, selecting, or evaluating AIGC technological
-    capabilities.
-    '
+  content: "Recommendation ITU-T F.748.56 defines a general three-layer framework for the artificial intelligence generated content (AIGC) system. The application layer is divided into unimodal/multi-modal tasks from the perspective of content generation modalities. The model layer covers generative artificial intelligence (AI) technologies and multimodal foundational models related to AIGC. The infrastructure layer includes big data, cloud platforms, and computational modules. It forms an overall framework for the AIGC system, along with the functionality requirements, model capability benchmark testing scenarios, evaluation methods, evaluation metrics, and workflows. This Recommendation is intended to guide enterprises in building relevant AIGC capabilities for text, audio, image, video, 3D, and other modalities, and to provide a reference for testing, selecting, or evaluating AIGC technological capabilities.\r\n"
 status:
   stage:
     content: Published

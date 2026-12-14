@@ -36,6 +36,10 @@ contributor:
       - content: ITU-T Study Group 15
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg15
+        scheme: itu-t-sg
+        notation: SG15
     abbreviation:
       content: ITU-T
 edition:
@@ -47,11 +51,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Amendment 3 to Recommendation ITU-T G.9804.1 includes additional requirements
-    for higher speed passive optical networks (PONs), including complementary for
-    25/50G dual-rate combinations in the upstream direction, deprecation of 12.5 Gbit/s
-    upstream rate requirement and the addition of industrial PON scenario.
-    '
+  content: "Amendment 3 to Recommendation ITU-T G.9804.1 includes additional requirements for higher speed passive optical networks (PONs), including complementary for 25/50G dual-rate combinations in the upstream direction, deprecation of 12.5 Gbit/s upstream rate requirement and the addition of industrial PON scenario.\r\n"
 status:
   stage:
     content: Published

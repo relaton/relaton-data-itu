@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -53,11 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.3086 specifies the requirements and functional
-    framework of information-centric networking (ICN) to support machine learning
-    (ML) in networks beyond international mobile telecommunications (IMT)-2020. It
-    also describes several scenarios of enhanced ICN to support ML.
-    '
+  content: "Recommendation ITU-T Y.3086 specifies the requirements and functional framework of information-centric networking (ICN) to support machine learning (ML) in networks beyond international mobile telecommunications (IMT)-2020. It also describes several scenarios of enhanced ICN to support ML.\r\n"
 status:
   stage:
     content: Published

@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 5
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg5
+        scheme: itu-t-sg
+        notation: SG5
     abbreviation:
       content: ITU-T
 edition:
@@ -52,13 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'The EMF-estimator software that is Appendix I of Recommendation ITU-T
-    K.70 uses Microsoft Access databank for the collection of input and output data.
-    As various versions of Microsoft Access exist, different installation procedures
-    need to be used to obtain a software that operates properly on a dedicated PC.
-    Amendment 1 to Recommendation ITU-T K.70 adds clause I.10 to clarify the installation
-    procedure.
-    '
+  content: "The EMF-estimator software that is Appendix I of Recommendation ITU-T K.70 uses Microsoft Access databank for the collection of input and output data. As various versions of Microsoft Access exist, different installation procedures need to be used to obtain a software that operates properly on a dedicated PC. Amendment 1 to Recommendation ITU-T K.70 adds clause I.10 to clarify the installation procedure.\r\n"
 status:
   stage:
     content: Published

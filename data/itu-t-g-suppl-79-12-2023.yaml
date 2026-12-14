@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 15
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg15
+        scheme: itu-t-sg
+        notation: SG15
     abbreviation:
       content: ITU-T
 edition:
@@ -52,13 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Supplement 79 to ITU-T G-series Recommendations describes the latency
-    control and deterministic capability of passive optical network (PON) systems.
-    It reviews feasible technologies of latency control and optimization technologies
-    over a PON and discusses possible future expansion on a PON system including use
-    cases and requirements, technologies for latency control and deterministic improvement,
-    and possible extensions in the future.
-    '
+  content: "Supplement 79 to ITU-T G-series Recommendations describes the latency control and deterministic capability of passive optical network (PON) systems. It reviews feasible technologies of latency control and optimization technologies over a PON and discusses possible future expansion on a PON system including use cases and requirements, technologies for latency control and deterministic improvement, and possible extensions in the future.\r\n"
 status:
   stage:
     content: Published

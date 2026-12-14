@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 5
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg5
+        scheme: itu-t-sg
+        notation: SG5
     abbreviation:
       content: ITU-T
 edition:
@@ -53,12 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T L.1027 contains methods to assess the ability to
-    disassemble certain key components of servers and data storage products, and the
-    provision of information on these disassembly operations. It places a special
-    emphasis on aspects relevant to the circular economy, such as fostering durability
-    and reparability, in particular by third parties.
-    '
+  content: "Recommendation ITU-T L.1027 contains methods to assess the ability to disassemble certain key components of servers and data storage products, and the provision of information on these disassembly operations. It places a special emphasis on aspects relevant to the circular economy, such as fostering durability and reparability, in particular by third parties.\r\n"
 status:
   stage:
     content: Published

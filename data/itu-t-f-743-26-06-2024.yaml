@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 21
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg21
+        scheme: itu-t-sg
+        notation: SG21
     abbreviation:
       content: ITU-T
 edition:
@@ -53,15 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T F.743.26 specifies the technical requirements of
-    cloud gaming platform based on IMT2020 mobile edge computing. It defines the deployment,
-    technical requirements for operations functionality within the cloud gaming platform,
-    technical requirements for service capability functionality within the cloud gaming
-    platform, technical requirements for cloud computing platform and network, and
-    security requirements. The Recommendation aims to utilize the technical advantages
-    of IMT-2020 mobile edge computing to provide a reference for the development and
-    deployment of the cloud gaming platform.
-    '
+  content: "Recommendation ITU-T F.743.26 specifies the technical requirements of cloud gaming platform based on IMT2020 mobile edge computing. It defines the deployment, technical requirements for operations functionality within the cloud gaming platform, technical requirements for service capability functionality within the cloud gaming platform, technical requirements for cloud computing platform and network, and security requirements. The Recommendation aims to utilize the technical advantages of IMT-2020 mobile edge computing to provide a reference for the development and deployment of the cloud gaming platform.\r\n"
 status:
   stage:
     content: Published

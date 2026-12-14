@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 15
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg15
+        scheme: itu-t-sg
+        notation: SG15
     abbreviation:
       content: ITU-T
 edition:
@@ -52,14 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Supplement 81 to the ITU-T G-series Recommendations gives an overview
-    of passive optical network (PON) security, collects use cases for PON security
-    with associated expectations, and reviews security aspects and methods applicable
-    to PON systems, including a general PON threat model, unicast data encryption
-    key exchange, SN duplication mitigation, and security-enhancement Recommendations
-    in ONU management and control interface (OMCI)-based authentication, which may
-    be considered in future PON Recommendations to support security-enhancement features.
-    '
+  content: "Supplement 81 to the ITU-T G-series Recommendations gives an overview of passive optical network (PON) security, collects use cases for PON security with associated expectations, and reviews security aspects and methods applicable to PON systems, including a general PON threat model, unicast data encryption key exchange, SN duplication mitigation, and security-enhancement Recommendations in ONU management and control interface (OMCI)-based authentication, which may be considered in future PON Recommendations to support security-enhancement features.\r\n"
 status:
   stage:
     content: Published

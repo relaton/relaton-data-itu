@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 2
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg2
+        scheme: itu-t-sg
+        notation: SG2
     abbreviation:
       content: ITU-T
 edition:
@@ -52,20 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T M.3166.1 proposes the protocol-neutral requirements
-    for the management interface between a blockchain management system and blockchain
-    systems. It defines the interface''s position and specifies management requirements
-    across key functional areas, including configuration management, performance management,
-    fault management, and log management. This Recommendation aims to standardize
-    the design, development, and application of blockchain system management interfaces
-    to ensure efficient operation, monitoring, and troubleshooting. Key features include
-    querying and modifying configurations, creating and managing performance measurement
-    jobs, handling alarms, and managing logs. This Recommendation also provides detailed
-    use cases, definitions, and references to existing ITU-T Recommendations, ensuring
-    alignment with broader telecommunications management standards. This series of
-    Recommendations is intended to enhance the stability, transparency, and interoperability
-    of blockchain systems in diverse applications.
-    '
+  content: "Recommendation ITU-T M.3166.1 proposes the protocol-neutral requirements for the management interface between a blockchain management system and blockchain systems. It defines the interface's position and specifies management requirements across key functional areas, including configuration management, performance management, fault management, and log management. This Recommendation aims to standardize the design, development, and application of blockchain system management interfaces to ensure efficient operation, monitoring, and troubleshooting. Key features include querying and modifying configurations, creating and managing performance measurement jobs, handling alarms, and managing logs. This Recommendation also provides detailed use cases, definitions, and references to existing ITU-T Recommendations, ensuring alignment with broader telecommunications management standards. This series of Recommendations is intended to enhance the stability, transparency, and interoperability of blockchain systems in diverse applications.\r\n"
 status:
   stage:
     content: Published

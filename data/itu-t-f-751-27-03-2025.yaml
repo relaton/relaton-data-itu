@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 21
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg21
+        scheme: itu-t-sg
+        notation: SG21
     abbreviation:
       content: ITU-T
 edition:
@@ -53,13 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T F.751.27 specifies a framework, and functional and
-    security requirements for distributed ledger technology (DLT)-based multimedia
-    data asset service to support multimedia data asset generation, purchase, trade
-    and transfer in a trusted manner. This Recommendation can be used as guidance
-    by the relevant parties to research, develop, test, deploy and manage the distributed
-    ledger technology-based multimedia data asset services.
-    '
+  content: "Recommendation ITU-T F.751.27 specifies a framework, and functional and security requirements for distributed ledger technology (DLT)-based multimedia data asset service to support multimedia data asset generation, purchase, trade and transfer in a trusted manner. This Recommendation can be used as guidance by the relevant parties to research, develop, test, deploy and manage the distributed ledger technology-based multimedia data asset services.\r\n"
 status:
   stage:
     content: Published

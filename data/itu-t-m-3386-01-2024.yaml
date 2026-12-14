@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 2
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg2
+        scheme: itu-t-sg
+        notation: SG2
     abbreviation:
       content: ITU-T
 edition:
@@ -53,11 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T M.3386 focuses on network operation cost management
-    within AITOM in telecommunication operational aspects. This Recommendation provides
-    the classification standard and functional requirements of network operation cost
-    management.
-    '
+  content: "Recommendation ITU-T M.3386 focuses on network operation cost management within AITOM in telecommunication operational aspects. This Recommendation provides the classification standard and functional requirements of network operation cost management.\r\n"
 status:
   stage:
     content: Published

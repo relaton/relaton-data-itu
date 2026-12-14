@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 2
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg2
+        scheme: itu-t-sg
+        notation: SG2
     abbreviation:
       content: ITU-T
 edition:
@@ -53,14 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'With evolving network technology, network as a service (NaaS) has emerged
-    as an issue for organizations in terms of network infrastructure consumption.
-    Consequently, the question of how best to achieve efficient, flexible and automatic
-    telecommunication service design (TSD) needs to be addressed. Recommendation ITU-T
-    M.3392 provides the requirements for TSD within smart operation, management and
-    maintenance (SOMM), which encompasses object design, operation activity design
-    and verification.
-    '
+  content: "With evolving network technology, network as a service (NaaS) has emerged as an issue for organizations in terms of network infrastructure consumption. Consequently, the question of how best to achieve efficient, flexible and automatic telecommunication service design (TSD) needs to be addressed. Recommendation ITU-T M.3392 provides the requirements for TSD within smart operation, management and maintenance (SOMM), which encompasses object design, operation activity design and verification.\r\n"
 status:
   stage:
     content: Published

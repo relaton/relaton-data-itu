@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 11
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg11
+        scheme: itu-t-sg
+        notation: SG11
     abbreviation:
       content: ITU-T
 edition:
@@ -53,16 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Q.3957 aims to specify the interoperability testing
-    suite for cloud-based control plane and pooled user plane (UP) of virtualized
-    broadband network gateway (vBNG), which is based on the signalling requirements
-    of vBNG in Recommendation ITU-T Q.4143. As a background, this Recommendation gives
-    an overview of interoperability testing between the vBNG control plane (vBNG-CP)
-    and vBNG pooled user plane (vBNG-PUP). This Recommendation also deals with interoperability
-    testing of two target areas, including the interoperability testing between vBNG-CP
-    and vBNG-PUP, interoperability testing between vBNG-PUPs, and all the test cases
-    are designed around these two target areas.
-    '
+  content: "Recommendation ITU-T Q.3957 aims to specify the interoperability testing suite for cloud-based control plane and pooled user plane (UP) of virtualized broadband network gateway (vBNG), which is based on the signalling requirements of vBNG in Recommendation ITU-T Q.4143. As a background, this Recommendation gives an overview of interoperability testing between the vBNG control plane (vBNG-CP) and vBNG pooled user plane (vBNG-PUP). This Recommendation also deals with interoperability testing of two target areas, including the interoperability testing between vBNG-CP and vBNG-PUP, interoperability testing between vBNG-PUPs, and all the test cases are designed around these two target areas.\r\n"
 status:
   stage:
     content: Published

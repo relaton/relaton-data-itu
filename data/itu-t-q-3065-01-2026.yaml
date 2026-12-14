@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 11
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg11
+        scheme: itu-t-sg
+        notation: SG11
     abbreviation:
       content: ITU-T
 edition:
@@ -53,13 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Q.3065 provides the signalling requirements and data
-    models for service function chaining (SFC) orchestration based on SRv6. SRv6-based
-    SFC has two modes depending on whether the service functions support SRv6 forwarding.
-    This Recommendation focuses on signalling procedures and signalling requirements
-    of service function forwarder (SFF) information reporting and service function
-    orchestration.
-    '
+  content: "Recommendation ITU-T Q.3065 provides the signalling requirements and data models for service function chaining (SFC) orchestration based on SRv6. SRv6-based SFC has two modes depending on whether the service functions support SRv6 forwarding. This Recommendation focuses on signalling procedures and signalling requirements of service function forwarder (SFF) information reporting and service function orchestration.\r\n"
 status:
   stage:
     content: Published

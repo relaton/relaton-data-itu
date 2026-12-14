@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 21
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg21
+        scheme: itu-t-sg
+        notation: SG21
     abbreviation:
       content: ITU-T
 edition:
@@ -53,12 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T F.751.15 provides the assessment methods for distributed
-    ledger technology management service platform (DLT-MSP) and the assessment criteria
-    cover the distributed ledger technology (DLT) layer, management layer and business
-    layer. The description of each test case is composed of test purpose, test workflows
-    and expected results.
-    '
+  content: "Recommendation ITU-T F.751.15 provides the assessment methods for distributed ledger technology management service platform (DLT-MSP) and the assessment criteria cover the distributed ledger technology (DLT) layer, management layer and business layer. The description of each test case is composed of test purpose, test workflows and expected results.\r\n"
 status:
   stage:
     content: Published

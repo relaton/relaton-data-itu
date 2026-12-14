@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -53,11 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.3186 specifies scenarios, requirements, a framework
-    and a flow diagram for distributed joint learning to enable machine learning in
-    future networks including IMT-2020. Recommendation ITU-T Y.3186 can help to realize
-    a highly automated, intelligent and multi-party collaborative network.
-    '
+  content: "Recommendation ITU-T Y.3186 specifies scenarios, requirements, a framework and a flow diagram for distributed joint learning to enable machine learning in future networks including IMT-2020. Recommendation ITU-T Y.3186 can help to realize a highly automated, intelligent and multi-party collaborative network.\r\n"
 status:
   stage:
     content: Published

@@ -10,6 +10,8 @@ title:
 source:
 - type: src
   content: https://handle.itu.int/11.1002/1000/17087
+- type: pdf
+  content: https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-G.Sup58-202607-P!!PDF-E&type=items
 docidentifier:
 - content: ITU-T G Suppl. 58 (07/2026)
   type: ITU
@@ -39,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 15
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg15
+        scheme: itu-t-sg
+        notation: SG15
     abbreviation:
       content: ITU-T
 edition:

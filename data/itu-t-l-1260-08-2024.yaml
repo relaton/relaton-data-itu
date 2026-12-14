@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 5
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg5
+        scheme: itu-t-sg
+        notation: SG5
     abbreviation:
       content: ITU-T
 edition:
@@ -52,14 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T L.1260 presents a reference model for a factory energy
-    management system that is operated to efficiently manage energy consumed in the
-    factory. A factory energy management system should provide functions such as data
-    collection and control, data processing and analysis, energy services, system
-    management and security. The factory energy management system may be provided
-    as a cloud computing service or operated on-site, depending on the factory''s
-    operating situation and environment.
-    '
+  content: "Recommendation ITU-T L.1260 presents a reference model for a factory energy management system that is operated to efficiently manage energy consumed in the factory. A factory energy management system should provide functions such as data collection and control, data processing and analysis, energy services, system management and security. The factory energy management system may be provided as a cloud computing service or operated on-site, depending on the factory's operating situation and environment.\r\n"
 status:
   stage:
     content: Published

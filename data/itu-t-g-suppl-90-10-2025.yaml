@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 15
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg15
+        scheme: itu-t-sg
+        notation: SG15
     abbreviation:
       content: ITU-T
 edition:
@@ -52,13 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Supplement 90 to ITU-T G-series Recommendations describes the motivation,
-    use case and requirements of coexsistence of G.fin (fibre-based in-premises networking
-    technology) and G.xfin (high speed fibre-based in-premises networking technology)
-    for home and small enterprise customers. Finally, this supplement clearly identifies
-    outlines of the potential technical solutions and key technologies for the future
-    coexistence of G.fin and G.xfin.
-    '
+  content: "Supplement 90 to ITU-T G-series Recommendations describes the motivation, use case and requirements of coexsistence of G.fin (fibre-based in-premises networking technology) and G.xfin (high speed fibre-based in-premises networking technology) for home and small enterprise customers. Finally, this supplement clearly identifies outlines of the potential technical solutions and key technologies for the future coexistence of G.fin and G.xfin.\r\n"
 status:
   stage:
     content: Published

@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -53,12 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.3608 presents the rationale for the exploitation
-    of big data and artificial intelligence technologies in developing countries.
-    It proposes a reference architecture from the perspective of adopting these technologies
-    and indicates requirements to guide decision-making in some use cases in which
-    these technologies are applied in developing countries.
-    '
+  content: "Recommendation ITU-T Y.3608 presents the rationale for the exploitation of big data and artificial intelligence technologies in developing countries. It proposes a reference architecture from the perspective of adopting these technologies and indicates requirements to guide decision-making in some use cases in which these technologies are applied in developing countries.\r\n"
 status:
   stage:
     content: Published

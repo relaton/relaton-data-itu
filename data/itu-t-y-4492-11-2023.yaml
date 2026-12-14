@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 20
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg20
+        scheme: itu-t-sg
+        notation: SG20
     abbreviation:
       content: ITU-T
 edition:
@@ -53,12 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.4492 gives an overview of decentralized Internet
-    of things (IoT) communication and its requirements. Recommendation ITU-T Y.4492
-    also includes the functional architecture of decentralized IoT communication based
-    on information-centric networking (ICN) and blockchain, and an implementation
-    view of decentralized IoT communication architecture based on ICN and blockchain.
-    '
+  content: "Recommendation ITU-T Y.4492 gives an overview of decentralized Internet of things (IoT) communication and its requirements. Recommendation ITU-T Y.4492 also includes the functional architecture of decentralized IoT communication based on information-centric networking (ICN) and blockchain, and an implementation view of decentralized IoT communication architecture based on ICN and blockchain.\r\n"
 status:
   stage:
     content: Published

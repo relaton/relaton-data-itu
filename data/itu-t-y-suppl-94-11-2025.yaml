@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -53,13 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Supplement 94 to the ITU-T Y-series Recommendations introduces use cases
-    and expectations for network resource sharing based on network resource sharing
-    based on distributed ledger technology (NRS-DLT) for supporting large-scale deep
-    learning models, within an enterprise or trusted partners, not in public network
-    environment. This Supplement builds on Recommendations ITU-T Y.2345 and ITU-T
-    Y.2348.
-    '
+  content: "Supplement 94 to the ITU-T Y-series Recommendations introduces use cases and expectations for network resource sharing based on network resource sharing based on distributed ledger technology (NRS-DLT) for supporting large-scale deep learning models, within an enterprise or trusted partners, not in public network environment. This Supplement builds on Recommendations ITU-T Y.2345 and ITU-T Y.2348.\r\n"
 status:
   stage:
     content: Published

@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 2
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg2
+        scheme: itu-t-sg
+        notation: SG2
     abbreviation:
       content: ITU-T
 edition:
@@ -53,13 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T M.3391 specifies the requirements for smart maintenance
-    of telecommunication infrastructure based on unmanned aerial vehicles (UAVs),
-    which includes the requirements for UAV-based smart patrol system, patrol objects
-    and contents, and related interface requirements. The goal of the Recommendation
-    is to specify the requirements for using UAV-based smart patrol technology in
-    the maintenance of outdoor telecommunication infrastructure.
-    '
+  content: "Recommendation ITU-T M.3391 specifies the requirements for smart maintenance of telecommunication infrastructure based on unmanned aerial vehicles (UAVs), which includes the requirements for UAV-based smart patrol system, patrol objects and contents, and related interface requirements. The goal of the Recommendation is to specify the requirements for using UAV-based smart patrol technology in the maintenance of outdoor telecommunication infrastructure.\r\n"
 status:
   stage:
     content: Published

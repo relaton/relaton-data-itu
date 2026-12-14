@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 21
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg21
+        scheme: itu-t-sg
+        notation: SG21
     abbreviation:
       content: ITU-T
 edition:
@@ -53,14 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T F.748.57 establishes a framework of technical requirements
-    and assessment methods for generative artificial intelligence-enabled multimedia
-    applications. This Recommendation provides users with a clearer understanding
-    of generative artificial intelligence (AI) technology and support them in setting
-    up generative AI applications more efficiently and appropriately. The Recommendation
-    provides guidelines for users to assess the capabilities of generative artificial
-    intelligence applications and promote their effectiveness.
-    '
+  content: "Recommendation ITU-T F.748.57 establishes a framework of technical requirements and assessment methods for generative artificial intelligence-enabled multimedia applications. This Recommendation provides users with a clearer understanding of generative artificial intelligence (AI) technology and support them in setting up generative AI applications more efficiently and appropriately. The Recommendation provides guidelines for users to assess the capabilities of generative artificial intelligence applications and promote their effectiveness.\r\n"
 status:
   stage:
     content: Published

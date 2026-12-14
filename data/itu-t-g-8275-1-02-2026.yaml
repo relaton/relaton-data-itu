@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 15
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg15
+        scheme: itu-t-sg
+        notation: SG15
     abbreviation:
       content: ITU-T
 edition:
@@ -53,15 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T G.8275.1 specifies a profile for telecommunication
-    applications based on the precision time protocol (PTP) as defined in IEEE 1588.
-    The profile specifies the PTP functions that are necessary to ensure network element
-    interoperability for the delivery of accurate phase/time (and frequency) synchronization.
-    The profile is based on the use of full timing support (FTS) from the network
-    architecture described in Recommendation ITUT G.8274 and definitions described
-    in Recommendation ITUT G.8260. Common aspects of PTP profiles for phase/time synchronization
-    are specified in Recommendation ITUT G.8275.
-    '
+  content: "Recommendation ITU-T G.8275.1 specifies a profile for telecommunication applications based on the precision time protocol (PTP) as defined in IEEE 1588. The profile specifies the PTP functions that are necessary to ensure network element interoperability for the delivery of accurate phase/time (and frequency) synchronization. The profile is based on the use of full timing support (FTS) from the network architecture described in Recommendation ITUT G.8274 and definitions described in Recommendation ITUT G.8260. Common aspects of PTP profiles for phase/time synchronization are specified in Recommendation ITUT G.8275.\r\n"
 status:
   stage:
     content: Published

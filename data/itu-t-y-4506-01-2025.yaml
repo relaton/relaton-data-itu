@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 20
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg20
+        scheme: itu-t-sg
+        notation: SG20
     abbreviation:
       content: ITU-T
 edition:
@@ -53,11 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.4506 defines the reference architecture for autonomous
-    delivery robots, based on Recommendation ITU-T Y.4607, that interwork with delivery
-    robot service providers, user devices, and urban infrastructure to facilitate
-    the delivery of goods without human intervention.
-    '
+  content: "Recommendation ITU-T Y.4506 defines the reference architecture for autonomous delivery robots, based on Recommendation ITU-T Y.4607, that interwork with delivery robot service providers, user devices, and urban infrastructure to facilitate the delivery of goods without human intervention.\r\n"
 status:
   stage:
     content: Published

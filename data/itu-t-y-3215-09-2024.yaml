@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -53,13 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.3215 specifies high-level requirements and functional
-    requirements of network sharing for fixed, mobile and satellite convergence (FMSC)
-    networks, whose requirements and framework are specified in Recommendations ITU-T
-    Y.3200 and ITU-T Y.3201, respectively. The network sharing is for multiple operators
-    and organizations to share network functions in access network (e.g., satellite)
-    and/or convergence network..
-    '
+  content: "Recommendation ITU-T Y.3215 specifies high-level requirements and functional requirements of network sharing for fixed, mobile and satellite convergence (FMSC) networks, whose requirements and framework are specified in Recommendations ITU-T Y.3200 and ITU-T Y.3201, respectively. The network sharing is for multiple operators and organizations to share network functions in access network (e.g., satellite) and/or convergence network..\r\n"
 status:
   stage:
     content: Published

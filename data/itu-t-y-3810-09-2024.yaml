@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -52,12 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'For quantum key distribution networks (QKDN), Recommendation ITU-T Y.3810
-    specifies the framework of QKDN interworking (QKDNi). This Recommendation describes
-    the overview of interworking QKDNs, the reference models, and the functional models
-    of gateway functions (GWFs) and interworking functions (IWFs). The configurations
-    for QKDNi are specified. Appendix I includes QKDNi with different key relay schemes.
-    '
+  content: "For quantum key distribution networks (QKDN), Recommendation ITU-T Y.3810 specifies the framework of QKDN interworking (QKDNi). This Recommendation describes the overview of interworking QKDNs, the reference models, and the functional models of gateway functions (GWFs) and interworking functions (IWFs). The configurations for QKDNi are specified. Appendix I includes QKDNi with different key relay schemes.\r\n"
 status:
   stage:
     content: Published

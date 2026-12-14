@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 15
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg15
+        scheme: itu-t-sg
+        notation: SG15
     abbreviation:
       content: ITU-T
 edition:
@@ -53,11 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: Recommendation ITU-T G.8121.2/Y.1381.2 specifies both the functional components
-    and the methodology that should be used in order to specify the MPLS-TP layer
-    network functionality of network elements based on the protocol-neutral constructs
-    defined in Recommendation ITUT G.8121/Y.1381 and on the tools defined in Recommendation
-    ITUT G.8113.2/Y.1372.2.
+  content: "Recommendation ITU-T G.8121.2/Y.1381.2 specifies both the functional components and the methodology that should be used in order to specify the MPLS-TP layer network functionality of network elements based on the protocol-neutral constructs defined in Recommendation ITU\x1eT G.8121/Y.1381 and on the tools defined in Recommendation ITU\x1eT G.8113.2/Y.1372.2."
 status:
   stage:
     content: Withdrawal

@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 15
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg15
+        scheme: itu-t-sg
+        notation: SG15
     abbreviation:
       content: ITU-T
 edition:
@@ -53,11 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T G.8273.4 specifies minimum requirements for time
-    and phase synchronization equipment used in synchronization networks that operates
-    in the assisted partial timing support (APTS) and partial timing support (PTS)
-    architectures.
-    '
+  content: "Recommendation ITU-T G.8273.4 specifies minimum requirements for time and phase synchronization equipment used in synchronization networks that operates in the assisted partial timing support (APTS) and partial timing support (PTS) architectures.\r\n"
 status:
   stage:
     content: Published

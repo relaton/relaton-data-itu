@@ -36,6 +36,10 @@ contributor:
       - content: ITU-T Study Group 11
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg11
+        scheme: itu-t-sg
+        notation: SG11
     abbreviation:
       content: ITU-T
 edition:
@@ -47,8 +51,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'The following changes are made to Recommendation Q.784.1 (07/96):     •
-    Tests 1.4.5 and 8.2.3 are corrected and test 1.4.6 is added.'
+  content: "The following changes are made to Recommendation Q.784.1 (07/96): \r• Tests 1.4.5 and 8.2.3 are corrected and test 1.4.6 is added."
 status:
   stage:
     content: Published

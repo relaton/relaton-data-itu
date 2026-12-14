@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 12
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg12
+        scheme: itu-t-sg
+        notation: SG12
     abbreviation:
       content: ITU-T
 edition:
@@ -52,14 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T P.910 describes non-interactive subjective assessment
-    methods for evaluating the one-way overall video quality, audio quality and audiovisual
-    quality for applications such as multimedia and distribution quality television.
-    These methods can be used for several different purposes including, but not limited
-    to, comparing the quality of multiple devices, comparing the performance of a
-    device in multiple environments, and for subjective assessment where the quality
-    impact of the device and the audiovisual material is confounded.
-    '
+  content: "Recommendation ITU-T P.910 describes non-interactive subjective assessment methods for evaluating the one-way overall video quality, audio quality and audiovisual quality for applications such as multimedia and distribution quality television. These methods can be used for several different purposes including, but not limited to, comparing the quality of multiple devices, comparing the performance of a device in multiple environments, and for subjective assessment where the quality impact of the device and the audiovisual material is confounded.\r\n"
 status:
   stage:
     content: Withdrawal

@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 20
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg20
+        scheme: itu-t-sg
+        notation: SG20
     abbreviation:
       content: ITU-T
 edition:
@@ -53,15 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.4229 introduces a smart forest firefighting system
-    based on the Internet of things (IoT), for which it specifies a reference functional
-    model and requirements. The IoT-based smart forest firefighting system uses IoT
-    and other technologies to realize full time and full space forest environment
-    data perception and provides users with forest firefighting intelligent services
-    before, during and after forest fire occurrence. Recommendation ITU-T Y.4229 aims
-    to guide the design, development and implementation of the IoT-based smart forest
-    firefighting system.
-    '
+  content: "Recommendation ITU-T Y.4229 introduces a smart forest firefighting system based on the Internet of things (IoT), for which it specifies a reference functional model and requirements. The IoT-based smart forest firefighting system uses IoT and other technologies to realize full time and full space forest environment data perception and provides users with forest firefighting intelligent services before, during and after forest fire occurrence. Recommendation ITU-T Y.4229 aims to guide the design, development and implementation of the IoT-based smart forest firefighting system.\r\n"
 status:
   stage:
     content: Published

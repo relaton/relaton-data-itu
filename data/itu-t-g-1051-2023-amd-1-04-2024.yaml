@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 12
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg12
+        scheme: itu-t-sg
+        notation: SG12
     abbreviation:
       content: ITU-T
 edition:
@@ -53,9 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Amendment 1 revises Appendix I, which presents examples of traffic patterns
-    and corresponding model parameters for a model as described in Annex A.
-    '
+  content: "Amendment 1 revises Appendix I, which presents examples of traffic patterns and corresponding model parameters for a model as described in Annex A.\r\n"
 status:
   stage:
     content: Published

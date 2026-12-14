@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -53,16 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'A high-altitude platform (HAP) is located on an object at an operational
-    altitude of 18 to 50 kilometres and provides network functions of access network,
-    control plane, user plane, and application services. The HAP can provide communication
-    services to end users cooperating with fixed, mobile and satellite convergence
-    (FMSC), which is the capability that provides services and applications to end
-    users regardless of the fixed, mobile or satellite access technologies being used.
-    Recommendation ITU-T Y.3212 specifies the requirements of supporting HAPs for
-    FMSC for IMT-2020 networks and beyond, focusing on scenarios, requirements, and
-    security considerations.
-    '
+  content: "A high-altitude platform (HAP) is located on an object at an operational altitude of 18 to 50 kilometres and provides network functions of access network, control plane, user plane, and application services. The HAP can provide communication services to end users cooperating with fixed, mobile and satellite convergence (FMSC), which is the capability that provides services and applications to end users regardless of the fixed, mobile or satellite access technologies being used. Recommendation ITU-T Y.3212 specifies the requirements of supporting HAPs for FMSC for IMT-2020 networks and beyond, focusing on scenarios, requirements, and security considerations.\r\n"
 status:
   stage:
     content: Published

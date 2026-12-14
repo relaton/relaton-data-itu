@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 15
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg15
+        scheme: itu-t-sg
+        notation: SG15
     abbreviation:
       content: ITU-T
 edition:
@@ -52,11 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T G.873.2 provides the first set of necessary equipment-level
-    specifications to implement shared ring protection architectures in optical transport
-    networks (OTNs). In this version of the Recommendation shared ring protection
-    on base of wrapping method is specified.
-    '
+  content: "Recommendation ITU-T G.873.2 provides the first set of necessary equipment-level specifications to implement shared ring protection architectures in optical transport networks (OTNs). In this version of the Recommendation shared ring protection on base of wrapping method is specified.\r\n"
 status:
   stage:
     content: Published

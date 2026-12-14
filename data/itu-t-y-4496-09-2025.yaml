@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 20
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg20
+        scheme: itu-t-sg
+        notation: SG20
     abbreviation:
       content: ITU-T
 edition:
@@ -53,10 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.4496 provides the requirements and reference architecture
-    for a smart public health emergency information system that can be implemented
-    to address current and future potential public health risks.
-    '
+  content: "Recommendation ITU-T Y.4496 provides the requirements and reference architecture for a smart public health emergency information system that can be implemented to address current and future potential public health risks.\r\n"
 status:
   stage:
     content: Published

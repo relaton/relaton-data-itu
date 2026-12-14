@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 2
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg2
+        scheme: itu-t-sg
+        notation: SG2
     abbreviation:
       content: ITU-T
 edition:
@@ -52,12 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T M.3393 describes the requirements for the smart maintenance
-    of cell antennas. The requirements include framework, functional requirements
-    and related interfaces, which address the use of AI technology to process the
-    big data from the network side and calculate the predicted antenna position and
-    azimuth angle, and then provide correction proposals.
-    '
+  content: "Recommendation ITU-T M.3393 describes the requirements for the smart maintenance of cell antennas. The requirements include framework, functional requirements and related interfaces, which address the use of AI technology to process the big data from the network side and calculate the predicted antenna position and azimuth angle, and then provide correction proposals.\r\n"
 status:
   stage:
     content: Published

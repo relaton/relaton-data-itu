@@ -43,6 +43,10 @@ contributor:
       - content: ITU-T Study Group 5
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg5
+        scheme: itu-t-sg
+        notation: SG5
     abbreviation:
       content: ITU-T
 edition:
@@ -54,10 +58,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T L.1025 addresses the requirements on secure data
-    deletion. It aims to give a valid and compliant method to assess if this specific
-    requirement on data deletion has been met.
-    '
+  content: "Recommendation ITU-T L.1025 addresses the requirements on secure data deletion. It aims to give a valid and compliant method to assess if this specific requirement on data deletion has been met.\r\n"
 status:
   stage:
     content: Published

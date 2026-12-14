@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -53,10 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.3161 specifies intent-based network management
-    and orchestration for network slicing in IMT-2020 networks and beyond. This architecture
-    guides the network slice deployment and management based on an intent-based network.
-    '
+  content: "Recommendation ITU-T Y.3161 specifies intent-based network management and orchestration for network slicing in IMT-2020 networks and beyond. This architecture guides the network slice deployment and management based on an intent-based network.\r\n"
 status:
   stage:
     content: Published

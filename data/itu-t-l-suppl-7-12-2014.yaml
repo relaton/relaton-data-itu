@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 5
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg5
+        scheme: itu-t-sg
+        notation: SG5
     abbreviation:
       content: ITU-T
 edition:
@@ -53,12 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Supplement 7 to ITU-T L-series Recommendations describes the rationale
-    for a minimum data set for evaluating energy efficiency and for controlling data
-    centre equipment with a view to power saving based on Recommendation ITUT L.1300.
-    More precisely, this Supplement reports the data set necessary for: evaluation
-    of energy efficiency and coordinated control to save power in data centres. Finally,
-    it provides a summary of the minimum data set and gap analysis with other standards.'
+  content: "Supplement 7 to ITU-T L-series Recommendations describes the rationale for a minimum data set for evaluating energy efficiency and for controlling data centre equipment with a view to power saving based on Recommendation ITU\x1eT L.1300. More precisely, this Supplement reports the data set necessary for: evaluation of energy efficiency and coordinated control to save power in data centres. Finally, it provides a summary of the minimum data set and gap analysis with other standards."
 status:
   stage:
     content: Published

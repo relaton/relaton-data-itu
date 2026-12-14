@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 15
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg15
+        scheme: itu-t-sg
+        notation: SG15
     abbreviation:
       content: ITU-T
 edition:
@@ -52,12 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T G.709.5 specifies 100G, 200G, 400G and 800G flexible
-    optical transport network (FlexO) short-reach interfaces. This Recommendation
-    specifies the structure using forward error correction (FEC) code with a coding
-    gain suitable for short-reach applications, and references common elements from
-    Recommendation ITU-T G.709.1.
-    '
+  content: "Recommendation ITU-T G.709.5 specifies 100G, 200G, 400G and 800G flexible optical transport network (FlexO) short-reach interfaces. This Recommendation specifies the structure using forward error correction (FEC) code with a coding gain suitable for short-reach applications, and references common elements from Recommendation ITU-T G.709.1.\r\n"
 status:
   stage:
     content: Published

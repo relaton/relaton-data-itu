@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 20
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg20
+        scheme: itu-t-sg
+        notation: SG20
     abbreviation:
       content: ITU-T
 edition:
@@ -52,12 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.4463 describes the framework of the delegation
-    service for transferring ownership (i.e., access rights to the Internet of things
-    (IoT) devices) among authorized IoT devices. This Recommendation gives an overview
-    and types of delegation service in an IoT environment. It also describes the requirements
-    and architectural models of the delegation service.
-    '
+  content: "Recommendation ITU-T Y.4463 describes the framework of the delegation service for transferring ownership (i.e., access rights to the Internet of things (IoT) devices) among authorized IoT devices. This Recommendation gives an overview and types of delegation service in an IoT environment. It also describes the requirements and architectural models of the delegation service.\r\n"
 status:
   stage:
     content: Published

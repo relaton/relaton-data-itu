@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 11
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg11
+        scheme: itu-t-sg
+        notation: SG11
     abbreviation:
       content: ITU-T
 edition:
@@ -53,12 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Q.5013 specifies signalling requirements and protocol
-    procedures for two-way quality of service (QoS) mechanism between access networks
-    (ANs) and core networks (CNs) in IMT-2020 networks and beyond. It includes signalling
-    requirements, protocol procedures and message format for an enhanced QoS negotiation
-    mechanism between AN and CN.
-    '
+  content: "Recommendation ITU-T Q.5013 specifies signalling requirements and protocol procedures for two-way quality of service (QoS) mechanism between access networks (ANs) and core networks (CNs) in IMT-2020 networks and beyond. It includes signalling requirements, protocol procedures and message format for an enhanced QoS negotiation mechanism between AN and CN.\r\n"
 status:
   stage:
     content: Published

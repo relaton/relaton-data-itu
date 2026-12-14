@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 21
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg21
+        scheme: itu-t-sg
+        notation: SG21
     abbreviation:
       content: ITU-T
 edition:
@@ -52,13 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T F.742 (V2) specifies the service description and
-    requirements for distance learning services. Compared to the first edition (2005),
-    this 2025 edition mainly includes the addition of "use cases and scenarios for
-    distance learning service providers", and virtual reality, mixed reality and augmented
-    reality equipment as learner tools. An overall revision is also done, and the
-    content is restructured.
-    '
+  content: "Recommendation ITU-T F.742 (V2) specifies the service description and requirements for distance learning services. Compared to the first edition (2005), this 2025 edition mainly includes the addition of \"use cases and scenarios for distance learning service providers\", and virtual reality, mixed reality and augmented reality equipment as learner tools. An overall revision is also done, and the content is restructured.\r\n"
 status:
   stage:
     content: Published

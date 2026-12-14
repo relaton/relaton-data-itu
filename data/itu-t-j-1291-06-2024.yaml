@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 21
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg21
+        scheme: itu-t-sg
+        notation: SG21
     abbreviation:
       content: ITU-T
 edition:
@@ -53,10 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T J.1291 specifies the requirements and functions of
-    the audio and video interfaces of cable set-top boxes to ensure full compatibility
-    between cable set-top boxes and TVs/monitors with the same interfaces.
-    '
+  content: "Recommendation ITU-T J.1291 specifies the requirements and functions of the audio and video interfaces of cable set-top boxes to ensure full compatibility between cable set-top boxes and TVs/monitors with the same interfaces.\r\n"
 status:
   stage:
     content: Published

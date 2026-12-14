@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 20
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg20
+        scheme: itu-t-sg
+        notation: SG20
     abbreviation:
       content: ITU-T
 edition:
@@ -53,13 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'To encourage digital twin creation, maintenance and usage among many entities
-    including municipalities, companies, other organizations and individuals, Recommendation
-    ITU-T Y.4513 defines the concept of cooperative digital twin creation system (CDTCS).
-    CDTCS promotes cooperation through an incentive mechanism in which incentives
-    are managed using blockchain technology. This Recommendation also specifies the
-    requirements and functional architecture for CDTCS.
-    '
+  content: "To encourage digital twin creation, maintenance and usage among many entities including municipalities, companies, other organizations and individuals, Recommendation ITU-T Y.4513 defines the concept of cooperative digital twin creation system (CDTCS). CDTCS promotes cooperation through an incentive mechanism in which incentives are managed using blockchain technology. This Recommendation also specifies the requirements and functional architecture for CDTCS.\r\n"
 status:
   stage:
     content: Published

@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -52,16 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.3534 provides an overview and functional requirements
-    of function as a service (FaaS). It introduces the definition and advantages of
-    FaaS and describes the logical components of FaaS and the lifecycle of functions
-    in FaaS. It provides typical use cases of FaaS and specifies its functional requirements
-    from the perspective of four logical components, namely interactive action support,
-    elastic resource support, operation and maintenance support, and measuring and
-    billing support. It also provides a relationship analysis between FaaS, infrastructure
-    as a service (IaaS), platform as a service (PaaS), software as a service (SaaS)
-    and serverless computing.
-    '
+  content: "Recommendation ITU-T Y.3534 provides an overview and functional requirements of function as a service (FaaS). It introduces the definition and advantages of FaaS and describes the logical components of FaaS and the lifecycle of functions in FaaS. It provides typical use cases of FaaS and specifies its functional requirements from the perspective of four logical components, namely interactive action support, elastic resource support, operation and maintenance support, and measuring and billing support. It also provides a relationship analysis between FaaS, infrastructure as a service (IaaS), platform as a service (PaaS), software as a service (SaaS) and serverless computing.\r\n"
 status:
   stage:
     content: Published

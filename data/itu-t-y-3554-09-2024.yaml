@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -53,13 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.3554 provides logical components of platform as
-    a service (PaaS) management functional framework for cloud native applications,
-    mappings between logical components and functional requirements of PaaS management,
-    and the relationship between the logical components and functional components
-    of cloud computing reference architecture (CCRA). This Recommendation also provides
-    the logical components workflows as informative examples.
-    '
+  content: "Recommendation ITU-T Y.3554 provides logical components of platform as a service (PaaS) management functional framework for cloud native applications, mappings between logical components and functional requirements of PaaS management, and the relationship between the logical components and functional components of cloud computing reference architecture (CCRA). This Recommendation also provides the logical components workflows as informative examples.\r\n"
 status:
   stage:
     content: Published

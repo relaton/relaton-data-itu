@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 15
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg15
+        scheme: itu-t-sg
+        notation: SG15
     abbreviation:
       content: ITU-T
 edition:
@@ -53,12 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: Recommendation ITU-T G.9962 specifies the physical and data link layer
-    management for the ITUT G.996xseries home networking transceiver specifications.
-    It defines common management parameters and protocols for all ITU-T G.996x-series
-    Recommendations for the purpose of device configuration, status and performance
-    management, fault monitoring and diagnostics. It also provides management functionalities
-    to coordinate multiple domains
+  content: "Recommendation ITU-T G.9962 specifies the physical and data link layer management for the ITU\x1eT G.996x\x1eseries home networking transceiver specifications. It defines common management parameters and protocols for all ITU-T G.996x-series Recommendations for the purpose of device configuration, status and performance management, fault monitoring and diagnostics. It also provides management functionalities to coordinate multiple domains"
 status:
   stage:
     content: Withdrawal

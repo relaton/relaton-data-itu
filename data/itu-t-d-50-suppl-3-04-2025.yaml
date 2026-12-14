@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 3
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg3
+        scheme: itu-t-sg
+        notation: SG3
     abbreviation:
       content: ITU-T
 edition:
@@ -53,11 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Supplement 3 to Recommendation ITU-T D.50 provides a set of methods or
-    guidelines aiming to reduce the cost of international Internet connectivity (IIC)
-    within the framework of the Central African Backbone (CAB) project, implemented
-    by the Economic and Monetary Community of Central Africa (CEMAC).
-    '
+  content: "Supplement 3 to Recommendation ITU-T D.50 provides a set of methods or guidelines aiming to reduce the cost of international Internet connectivity (IIC) within the framework of the Central African Backbone (CAB) project, implemented by the Economic and Monetary Community of Central Africa (CEMAC).\r\n"
 status:
   stage:
     content: Published

@@ -45,6 +45,10 @@ contributor:
       - content: ITU-T Study Group 17
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg17
+        scheme: itu-t-sg
+        notation: SG17
     abbreviation:
       content: ITU-T
 edition:
@@ -56,12 +60,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T X.683 | ISO/IEC 8824-4 defines the provisions for
-    parameterized reference names and parameterized assignments for data types which
-    are useful for the designer when writing specifications where some aspects are
-    left undefined at certain stages of the development to be filled in at a later
-    stage to produce a complete definition of an abstract syntax.
-    '
+  content: "Recommendation ITU-T X.683 | ISO/IEC 8824-4 defines the provisions for parameterized reference names and parameterized assignments for data types which are useful for the designer when writing specifications where some aspects are left undefined at certain stages of the development to be filled in at a later stage to produce a complete definition of an abstract syntax.\r\n"
 status:
   stage:
     content: Withdrawal

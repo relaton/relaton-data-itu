@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 17
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg17
+        scheme: itu-t-sg
+        notation: SG17
     abbreviation:
       content: ITU-T
 edition:
@@ -52,14 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T X.1711 specifies the framework of quantum key distribution
-    (QKD) protocols in the quantum layer of a QKD network (QKDN). In a QKDN, QKD protocols
-    instruct the QKD modules operating over the QKD link to produce QKD-keys via the
-    quantum communication stage and the key distillation stage. This Recommendation
-    gives an overview of QKD protocols in the quantum layer, specifies the QKD protocol
-    architecture and introduces the operation of QKD protocols in general, which forms
-    a framework for QKD protocols in QKDNs.
-    '
+  content: "Recommendation ITU-T X.1711 specifies the framework of quantum key distribution (QKD) protocols in the quantum layer of a QKD network (QKDN). In a QKDN, QKD protocols instruct the QKD modules operating over the QKD link to produce QKD-keys via the quantum communication stage and the key distillation stage. This Recommendation gives an overview of QKD protocols in the quantum layer, specifies the QKD protocol architecture and introduces the operation of QKD protocols in general, which forms a framework for QKD protocols in QKDNs.\r\n"
 status:
   stage:
     content: Published

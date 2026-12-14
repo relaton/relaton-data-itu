@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 2
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg2
+        scheme: itu-t-sg
+        notation: SG2
     abbreviation:
       content: ITU-T
 edition:
@@ -53,12 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T M.3164.1 provides the requirements phase of the interface
-    specification for on-site generic telecommunication smart maintenance at a protocol-neutral
-    level. It describes the position of the relevant interface and specifies the high-level
-    requirements for interface interaction, as well as the specification level use
-    cases for each requirement.
-    '
+  content: "Recommendation ITU-T M.3164.1 provides the requirements phase of the interface specification for on-site generic telecommunication smart maintenance at a protocol-neutral level. It describes the position of the relevant interface and specifies the high-level requirements for interface interaction, as well as the specification level use cases for each requirement.\r\n"
 status:
   stage:
     content: Published

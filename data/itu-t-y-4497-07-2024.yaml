@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 20
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg20
+        scheme: itu-t-sg
+        notation: SG20
     abbreviation:
       content: ITU-T
 edition:
@@ -52,12 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.4497 describes the requirements and functional
-    architecture of the smart sharing bicycle (SSB) service intended to meet people''s
-    daily travel needs, provide a positive user experience, and create significant
-    market opportunities. This Recommendation includes the service requirements and
-    the functional architecture of the SSB service.
-    '
+  content: "Recommendation ITU-T Y.4497 describes the requirements and functional architecture of the smart sharing bicycle (SSB) service intended to meet people's daily travel needs, provide a positive user experience, and create significant market opportunities. This Recommendation includes the service requirements and the functional architecture of the SSB service.\r\n"
 status:
   stage:
     content: Published

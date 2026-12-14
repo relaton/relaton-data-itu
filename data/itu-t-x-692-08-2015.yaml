@@ -43,6 +43,10 @@ contributor:
       - content: ITU-T Study Group 17
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg17
+        scheme: itu-t-sg
+        notation: SG17
     abbreviation:
       content: ITU-T
 edition:
@@ -54,11 +58,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T X.692 | ISO/IEC 8825-3 defines the Encoding Control
-    Notation (ECN) used to specify encodings (of ASN.1 types) that differ from those
-    provided by standardized encoding rules such as the Basic Encoding Rules (BER)
-    and the Packed Encoding Rules (PER).
-    '
+  content: "Recommendation ITU-T X.692 | ISO/IEC 8825-3 defines the Encoding Control Notation (ECN) used to specify encodings (of ASN.1 types) that differ from those provided by standardized encoding rules such as the Basic Encoding Rules (BER) and the Packed Encoding Rules (PER).\r\n"
 status:
   stage:
     content: Withdrawal

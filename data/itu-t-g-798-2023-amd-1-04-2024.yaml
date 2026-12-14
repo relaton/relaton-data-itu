@@ -36,6 +36,10 @@ contributor:
       - content: ITU-T Study Group 15
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg15
+        scheme: itu-t-sg
+        notation: SG15
     abbreviation:
       content: ITU-T
 edition:
@@ -47,9 +51,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Amendment 1 to Recommendation ITU-T G.798 (2023) includes changes to align
-    with the restructuring of the Recommendation ITU-T G.709.x series.
-    '
+  content: "Amendment 1 to Recommendation ITU-T G.798 (2023) includes changes to align with the restructuring of the Recommendation ITU-T G.709.x series.\r\n"
 status:
   stage:
     content: Withdrawal

@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 21
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg21
+        scheme: itu-t-sg
+        notation: SG21
     abbreviation:
       content: ITU-T
 edition:
@@ -53,14 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Building intelligent machinery fault diagnosis systems is essential for
-    preventing unexpected breakdowns of machinery, thus enhancing production efficiency
-    and ensuring safety during operations. The integration of computer audition into
-    machinery fault diagnosis systems can detect subtle faults imperceptible to vision
-    through non-destructive ways. Recommendation ITU-T F.748.29 specifies the basic
-    concept of computer audition and identifies the framework and requirements of
-    computer audition-based machinery fault diagnosis systems.
-    '
+  content: "Building intelligent machinery fault diagnosis systems is essential for preventing unexpected breakdowns of machinery, thus enhancing production efficiency and ensuring safety during operations. The integration of computer audition into machinery fault diagnosis systems can detect subtle faults imperceptible to vision through non-destructive ways. Recommendation ITU-T F.748.29 specifies the basic concept of computer audition and identifies the framework and requirements of computer audition-based machinery fault diagnosis systems.\r\n"
 status:
   stage:
     content: Published

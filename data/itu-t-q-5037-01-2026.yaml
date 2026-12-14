@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 11
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg11
+        scheme: itu-t-sg
+        notation: SG11
     abbreviation:
       content: ITU-T
 edition:
@@ -53,14 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Q.5037 defines data management interfaces for an
-    intelligent edge computingbased educational robot system. The data management
-    interface includes data resources and interfaces for data processing. Data resources
-    can be used to decide what data are for. A large amount of data is needed to check
-    the environment and growth status. The interfaces for data processing define a
-    Bluetoothbased application programming interface (API) including data creation,
-    retrieval, update and deletion.
-    '
+  content: "Recommendation ITU-T Q.5037 defines data management interfaces for an intelligent edge computingbased educational robot system. The data management interface includes data resources and interfaces for data processing. Data resources can be used to decide what data are for. A large amount of data is needed to check the environment and growth status. The interfaces for data processing define a Bluetoothbased application programming interface (API) including data creation, retrieval, update and deletion.\r\n"
 status:
   stage:
     content: Published

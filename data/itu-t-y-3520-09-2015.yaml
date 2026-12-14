@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -52,12 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.3520 presents general concepts of end to end resource
-    management in cloud computing; a vision for adoption of cloud resource management
-    in a telecommunication-rich environment; and multi-cloud, end to end resource
-    management for cloud services, i.e., management of any hardware and software used
-    in support of the delivery of cloud services.
-    '
+  content: "Recommendation ITU-T Y.3520 presents general concepts of end to end resource management in cloud computing; a vision for adoption of cloud resource management in a telecommunication-rich environment; and multi-cloud, end to end resource management for cloud services, i.e., management of any hardware and software used in support of the delivery of cloud services.\r\n"
 status:
   stage:
     content: Published

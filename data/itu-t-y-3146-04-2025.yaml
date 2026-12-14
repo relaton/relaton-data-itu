@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -53,13 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.3121 specifies requirements and framework including
-    three QoS metrics groups and seven functional entities for inter-technology domain
-    deterministic communication services in LAN. Recommendation ITU-T Y.3146 further
-    specifies the functional architecture, functional entities, reference points,
-    and operational procedures based on the requirements and framework defined in
-    the Recommendation ITU-T Y.3121.
-    '
+  content: "Recommendation ITU-T Y.3121 specifies requirements and framework including three QoS metrics groups and seven functional entities for inter-technology domain deterministic communication services in LAN. Recommendation ITU-T Y.3146 further specifies the functional architecture, functional entities, reference points, and operational procedures based on the requirements and framework defined in the Recommendation ITU-T Y.3121.\r\n"
 status:
   stage:
     content: Published

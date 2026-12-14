@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 15
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg15
+        scheme: itu-t-sg
+        notation: SG15
     abbreviation:
       content: ITU-T
 edition:
@@ -52,9 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T G.9943 belongs to the family of ITU-T G.fin Recommendations.
-    This Recommendation specifies the network management function for G.fin networks.
-    '
+  content: "Recommendation ITU-T G.9943 belongs to the family of ITU-T G.fin Recommendations. This Recommendation specifies the network management function for G.fin networks.\r\n"
 status:
   stage:
     content: Published

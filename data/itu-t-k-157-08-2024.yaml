@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 5
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg5
+        scheme: itu-t-sg
+        notation: SG5
     abbreviation:
       content: ITU-T
 edition:
@@ -53,13 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T K.157 establishes the essential electromagnetic compatibility
-    (EMC) requirements for satellite communication terminal equipment and ancillary
-    accessories. This Recommendation specifies the emission and immunity requirements
-    for satellite communication terminal equipment and ancillary equipment. It also
-    describes test conditions for emission and immunity testing. Performance assessment
-    and criteria for immunity tests are also specified.
-    '
+  content: "Recommendation ITU-T K.157 establishes the essential electromagnetic compatibility (EMC) requirements for satellite communication terminal equipment and ancillary accessories. This Recommendation specifies the emission and immunity requirements for satellite communication terminal equipment and ancillary equipment. It also describes test conditions for emission and immunity testing. Performance assessment and criteria for immunity tests are also specified.\r\n"
 status:
   stage:
     content: Published

@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 20
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg20
+        scheme: itu-t-sg
+        notation: SG20
     abbreviation:
       content: ITU-T
 edition:
@@ -53,15 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.4511 describes the convergence framework for enhancement
-    of service intelligence based on Internet of things. Internet of things (IoT)
-    has become a fundamental technology in service infrastructure, integrating with
-    other emerging information and communication technologies (ICTs) to produce intelligent
-    and autonomous solutions. This Recommendation outlines a framework detailing how
-    IoT can be integrated with technologies of artificial intelligence (AI), cloud,
-    edge computing, distributed ledger technology (DLT), and big data to enhance service
-    intelligence.
-    '
+  content: "Recommendation ITU-T Y.4511 describes the convergence framework for enhancement of service intelligence based on Internet of things. Internet of things (IoT) has become a fundamental technology in service infrastructure, integrating with other emerging information and communication technologies (ICTs) to produce intelligent and autonomous solutions. This Recommendation outlines a framework detailing how IoT can be integrated with technologies of artificial intelligence (AI), cloud, edge computing, distributed ledger technology (DLT), and big data to enhance service intelligence.\r\n"
 status:
   stage:
     content: Published

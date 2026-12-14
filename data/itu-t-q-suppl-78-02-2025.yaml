@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 11
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg11
+        scheme: itu-t-sg
+        notation: SG11
     abbreviation:
       content: ITU-T
 edition:
@@ -53,12 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Supplement 78 to the ITU-T Q-series Recommendations describes the signalling
-    requirements of service function chaining (SFC) with a non-uniformly encoded service
-    index (SI) in service forwarding path (SFP) changing scenarios. This Supplement
-    focuses on the signalling between different service function forwarders (SFFs)
-    and controllers.
-    '
+  content: "Supplement 78 to the ITU-T Q-series Recommendations describes the signalling requirements of service function chaining (SFC) with a non-uniformly encoded service index (SI) in service forwarding path (SFP) changing scenarios. This Supplement focuses on the signalling between different service function forwarders (SFFs) and controllers.\r\n"
 status:
   stage:
     content: Published

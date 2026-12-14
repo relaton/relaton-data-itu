@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -52,14 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: Recommendation ITU-T Y.3041 describes the necessity of smart ubiquitous
-    networks (SUN) as a shortterm realization of future networks. It identifies SUN
-    objectives and the high-level requirements for providing relevant network and
-    service capabilities in terms of the smart and ubiquitous aspects of networks.
-    This Recommendation provides an overview of various capabilities to support the
-    smart and ubiquitous aspects of networks, such as context awareness, content awareness,
-    smart resource management, programmability, autonomic network management and ubiquity.
-    Details of each subject area will be described in separate Recommendations.
+  content: "Recommendation ITU-T Y.3041 describes the necessity of smart ubiquitous networks (SUN) as a short\x1eterm realization of future networks. It identifies SUN objectives and the high-level requirements for providing relevant network and service capabilities in terms of the smart and ubiquitous aspects of networks. This Recommendation provides an overview of various capabilities to support the smart and ubiquitous aspects of networks, such as context awareness, content awareness, smart resource management, programmability, autonomic network management and ubiquity. Details of each subject area will be described in separate Recommendations."
 status:
   stage:
     content: Published

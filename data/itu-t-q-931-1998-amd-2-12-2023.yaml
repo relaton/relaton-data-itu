@@ -41,6 +41,10 @@ contributor:
       - content: ITU-T Study Group 11
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg11
+        scheme: itu-t-sg
+        notation: SG11
     abbreviation:
       content: ITU-T
 edition:
@@ -52,11 +56,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Amendment 2 to Recommendation ITU-T Q.931 was produced to meet the need
-    for the implementation of calling line identification authentication (CIDA) as
-    specified in Recommendation ITU-T Q.3063 (2022). This amendment contains the modifications
-    to Recommendation ITUT Q.931 (1998) in order to accommodate these needs.
-    '
+  content: "Amendment 2 to Recommendation ITU-T Q.931 was produced to meet the need for the implementation of calling line identification authentication (CIDA) as specified in Recommendation ITU-T Q.3063 (2022). This amendment contains the modifications to Recommendation ITUT Q.931 (1998) in order to accommodate these needs.\r\n"
 status:
   stage:
     content: Published

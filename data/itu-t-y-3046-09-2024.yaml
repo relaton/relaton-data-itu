@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -53,12 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.3046 specifies requirements and a framework of
-    service aware networks for network service providers, and constructs service aware
-    networks through the awareness of service requirements, service capabilities and
-    network capabilities to provide support for end-to-end service orchestration and
-    scheduling.
-    '
+  content: "Recommendation ITU-T Y.3046 specifies requirements and a framework of service aware networks for network service providers, and constructs service aware networks through the awareness of service requirements, service capabilities and network capabilities to provide support for end-to-end service orchestration and scheduling.\r\n"
 status:
   stage:
     content: Published

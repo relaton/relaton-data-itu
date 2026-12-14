@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 11
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg11
+        scheme: itu-t-sg
+        notation: SG11
     abbreviation:
       content: ITU-T
 edition:
@@ -53,15 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Q.3064 provides the signalling architecture of network
-    intelligence capability enhancement (NICE) in support of awareness capabilities
-    based on Recommendations ITUT Y.2301, ITU-T Y.2302 and ITU-T Y.2303. Based on
-    the functional architecture and the awareness functions of NICE, this Recommendation
-    specifies the mapping of reference points to interfaces in the signalling architecture
-    of NICE, especially in support of awareness capabilities. And it also provides
-    the signalling requirements and protocols used for interfaces and the signalling
-    procedures of NICE in support of awareness capabilities.
-    '
+  content: "Recommendation ITU-T Q.3064 provides the signalling architecture of network intelligence capability enhancement (NICE) in support of awareness capabilities based on Recommendations ITUT Y.2301, ITU-T Y.2302 and ITU-T Y.2303. Based on the functional architecture and the awareness functions of NICE, this Recommendation specifies the mapping of reference points to interfaces in the signalling architecture of NICE, especially in support of awareness capabilities. And it also provides the signalling requirements and protocols used for interfaces and the signalling procedures of NICE in support of awareness capabilities.\r\n"
 status:
   stage:
     content: Published

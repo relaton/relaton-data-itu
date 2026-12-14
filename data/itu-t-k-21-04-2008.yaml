@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 5
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg5
+        scheme: itu-t-sg
+        notation: SG5
     abbreviation:
       content: ITU-T
 edition:
@@ -53,19 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T K.21 specifies resistibility requirements and test
-    procedures for telecommunication equipment that is installed in or on a customer
-    premises building.Overvoltages or overcurrents covered by this Recommendation
-    include surges due to lightning on or near the line plant, short-term induction
-    from adjacent a.c. power lines or railway systems, earth potential rise due to
-    power faults, direct contacts between telecommunication lines and power lines
-    and electrostatic discharges. The sources for overvoltages in internal lines are
-    mainly inductive coupling caused by lightning currents being conducted in nearby
-    lightning strokes or lightning currents being conducted in nearby conductors.Major
-    changes compared with the 2003 version of this Recommendation include:     •
-    removing the power induction test requirement for antenna ports where the installation
-    is within the scope of Recommendation ITU-T K.71;    • clearer definition of
-    when the internal and external port classification applies to antenna ports.'
+  content: "Recommendation ITU-T K.21 specifies resistibility requirements and test procedures for telecommunication equipment that is installed in or on a customer premises building.Overvoltages or overcurrents covered by this Recommendation include surges due to lightning on or near the line plant, short-term induction from adjacent a.c. power lines or railway systems, earth potential rise due to power faults, direct contacts between telecommunication lines and power lines and electrostatic discharges. The sources for overvoltages in internal lines are mainly inductive coupling caused by lightning currents being conducted in nearby lightning strokes or lightning currents being conducted in nearby conductors.Major changes compared with the 2003 version of this Recommendation include: \r• removing the power induction test requirement for antenna ports where the installation is within the scope of Recommendation ITU-T K.71;\r• clearer definition of when the internal and external port classification applies to antenna ports."
 status:
   stage:
     content: Withdrawal

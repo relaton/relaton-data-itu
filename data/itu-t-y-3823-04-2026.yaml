@@ -42,6 +42,10 @@ contributor:
       - content: ITU-T Study Group 13
       type: technical-committee
       subtype: study-group
+      unit_ref:
+        ref: https://relaton.org/units/itu-t/sg13
+        scheme: itu-t-sg
+        notation: SG13
     abbreviation:
       content: ITU-T
 edition:
@@ -53,11 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Recommendation ITU-T Y.3823 describes the allocation principle and approach
-    of end-to-end quantitative objectives for quality of service (QoS) parameters
-    of quantum key distribution networks (QKDNs). It aims to provide support for the
-    implementation of QKDN to assure QoS requirements.
-    '
+  content: "Recommendation ITU-T Y.3823 describes the allocation principle and approach of end-to-end quantitative objectives for quality of service (QoS) parameters of quantum key distribution networks (QKDNs). It aims to provide support for the implementation of QKDN to assure QoS requirements.\r\n"
 status:
   stage:
     content: Published
