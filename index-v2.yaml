@@ -19741,6 +19741,14 @@
   :file: data/itu-t-y-1223-07-2008.yaml
 - :id:
     _type: pubid:itu:recommendation
+    sector: T
+    series: L
+    number: '1223'
+    year: '2026'
+    month: '12'
+  :file: data/itu-t-l-1223-12-2026.yaml
+- :id:
+    _type: pubid:itu:recommendation
     sector: R
     series: M
     number: '1224'
@@ -19765,6 +19773,14 @@
   :file: data/itu-t-q-1224-09-1997.yaml
 - :id:
     _type: pubid:itu:recommendation
+    sector: T
+    series: L
+    number: '1224'
+    year: '2026'
+    month: '12'
+  :file: data/itu-t-l-1224-12-2026.yaml
+- :id:
+    _type: pubid:itu:recommendation
     sector: R
     series: M
     number: '1225'
@@ -19787,6 +19803,14 @@
     year: '1997'
     month: '09'
   :file: data/itu-t-q-1225-09-1997.yaml
+- :id:
+    _type: pubid:itu:recommendation
+    sector: T
+    series: L
+    number: '1225'
+    year: '2026'
+    month: '12'
+  :file: data/itu-t-l-1225-12-2026.yaml
 - :id:
     _type: pubid:itu:recommendation
     sector: R
@@ -24437,6 +24461,14 @@
   :file: data/itu-t-y-1313-07-2004.yaml
 - :id:
     _type: pubid:itu:recommendation
+    sector: T
+    series: L
+    number: '1313'
+    year: '2026'
+    month: '12'
+  :file: data/itu-t-l-1313-12-2026.yaml
+- :id:
+    _type: pubid:itu:recommendation
     sector: R
     series: M
     number: '1314'
@@ -24479,6 +24511,14 @@
     year: '2005'
     month: '10'
   :file: data/itu-t-y-1314-10-2005.yaml
+- :id:
+    _type: pubid:itu:recommendation
+    sector: T
+    series: L
+    number: '1314'
+    year: '2026'
+    month: '12'
+  :file: data/itu-t-l-1314-12-2026.yaml
 - :id:
     _type: pubid:itu:recommendation
     sector: R
@@ -24949,6 +24989,14 @@
     parts:
     - '2'
   :file: data/itu-r-s-1323-2.yaml
+- :id:
+    _type: pubid:itu:recommendation
+    sector: T
+    series: L
+    number: '1323'
+    year: '2026'
+    month: '12'
+  :file: data/itu-t-l-1323-12-2026.yaml
 - :id:
     _type: pubid:itu:recommendation
     sector: R
@@ -27897,6 +27945,14 @@
   :file: data/itu-r-f-1398-0.yaml
 - :id:
     _type: pubid:itu:recommendation
+    sector: T
+    series: L
+    number: '1398'
+    year: '2026'
+    month: '12'
+  :file: data/itu-t-l-1398-12-2026.yaml
+- :id:
+    _type: pubid:itu:recommendation
     sector: R
     series: F
     number: '1399'
@@ -30351,6 +30407,18 @@
     year: '2026'
     month: '03'
   :file: data/itu-t-l-1421-03-2026.yaml
+- :id:
+    _type: pubid:itu:amendment
+    number: '1'
+    year: '2026'
+    month: '12'
+    base:
+      _type: pubid:itu:recommendation
+      sector: T
+      series: L
+      number: '1421'
+      year: '2026'
+  :file: data/itu-t-l-1421-2026-amd-1-12-2026.yaml
 - :id:
     _type: pubid:itu:recommendation
     sector: R
@@ -35231,6 +35299,14 @@
   :file: data/itu-t-y-1531-11-2007.yaml
 - :id:
     _type: pubid:itu:recommendation
+    sector: T
+    series: L
+    number: '1531'
+    year: '2026'
+    month: '12'
+  :file: data/itu-t-l-1531-12-2026.yaml
+- :id:
+    _type: pubid:itu:recommendation
     sector: R
     series: BT
     number: '1532'
@@ -38886,6 +38962,14 @@
   :file: data/itu-t-z-161-7-10-2022.yaml
 - :id:
     _type: pubid:itu:recommendation
+    sector: T
+    series: K
+    number: '161'
+    year: '2026'
+    month: '12'
+  :file: data/itu-t-k-161-12-2026.yaml
+- :id:
+    _type: pubid:itu:recommendation
     sector: R
     series: F
     number: '1610'
@@ -39310,6 +39394,14 @@
   :file: data/itu-t-z-162-11-2007.yaml
 - :id:
     _type: pubid:itu:recommendation
+    sector: T
+    series: K
+    number: '162'
+    year: '2026'
+    month: '12'
+  :file: data/itu-t-k-162-12-2026.yaml
+- :id:
+    _type: pubid:itu:recommendation
     sector: R
     series: BT
     number: '1620'
@@ -39729,6 +39821,14 @@
     parts:
     - '0'
   :file: data/itu-r-sm-1633-0.yaml
+- :id:
+    _type: pubid:itu:recommendation
+    sector: T
+    series: L
+    number: '1633'
+    year: '2026'
+    month: '12'
+  :file: data/itu-t-l-1633-12-2026.yaml
 - :id:
     _type: pubid:itu:recommendation
     sector: R
@@ -46215,6 +46315,14 @@
   :file: data/itu-r-rs-1803-0.yaml
 - :id:
     _type: pubid:itu:recommendation
+    sector: T
+    series: L
+    number: '1803'
+    year: '2026'
+    month: '12'
+  :file: data/itu-t-l-1803-12-2026.yaml
+- :id:
+    _type: pubid:itu:recommendation
     sector: R
     series: RS
     number: '1804'
@@ -49086,6 +49194,14 @@
   :file: data/itu-t-y-1902-04-2011.yaml
 - :id:
     _type: pubid:itu:recommendation
+    sector: T
+    series: L
+    number: '1902'
+    year: '2026'
+    month: '12'
+  :file: data/itu-t-l-1902-12-2026.yaml
+- :id:
+    _type: pubid:itu:recommendation
     sector: R
     series: M
     number: '1903'
@@ -49672,6 +49788,14 @@
     year: '2002'
     month: '04'
   :file: data/itu-t-q-1930-04-2002.yaml
+- :id:
+    _type: pubid:itu:recommendation
+    sector: T
+    series: L
+    number: '1931'
+    year: '2026'
+    month: '12'
+  :file: data/itu-t-l-1931-12-2026.yaml
 - :id:
     _type: pubid:itu:recommendation
     sector: T
@@ -91622,6 +91746,14 @@
     year: '2020'
     month: '07'
   :file: data/itu-t-y-suppl-32-07-2020.yaml
+- :id:
+    _type: pubid:itu:supplement
+    sector: T
+    series: K
+    number: '32'
+    year: '2026'
+    month: '10'
+  :file: data/itu-t-k-suppl-32-10-2026.yaml
 - :id:
     _type: pubid:itu:recommendation
     sector: T
@@ -136488,6 +136620,14 @@
     month: '07'
   :file: data/itu-t-y-suppl-66-07-2020.yaml
 - :id:
+    _type: pubid:itu:supplement
+    sector: T
+    series: L
+    number: '66'
+    year: '2026'
+    month: '10'
+  :file: data/itu-t-l-suppl-66-10-2026.yaml
+- :id:
     _type: pubid:itu:recommendation
     sector: T
     series: M
@@ -173039,6 +173179,14 @@
     year: '2024'
     month: '07'
   :file: data/itu-t-y-suppl-83-07-2024.yaml
+- :id:
+    _type: pubid:itu:recommendation
+    sector: T
+    series: K
+    number: '83'
+    year: '2026'
+    month: '12'
+  :file: data/itu-t-k-83-12-2026.yaml
 - :id:
     _type: pubid:itu:recommendation
     sector: R
