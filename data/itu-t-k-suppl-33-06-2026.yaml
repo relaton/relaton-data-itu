@@ -58,7 +58,23 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "There is a certain severe overvoltage and overcurrent strike called temporary overvoltage (TOV) from the power supply side that impacts the normal operation of information and communication technology (ICT). This is caused by a fault in the public main power grid. Furthermore, the TOV can also transfer to the DC power supply of ICT equipment through the grounding point of the AC/DC rectifier in a telecommunication centre. To mitigate or reduce the loss and damage caused by TOV strikes, there are some research results and technical suggestions specified as follows:\r\n1)For TOV on the DC power side, the paper analyses the generation source, transfer path, loss mechanism, TOV stress model and protection scheme etc.\r\n2)In accordance with research on theoretical analysis, simulation, testing and verification etc, there are some test methods and solutions proposed.\r\nSupplement 33 to ITU-T K-series describes the knowledge of temporary overvoltage of the DC power supply of telecommunication equipment in a telecommunication centre. It mainly includes the source of temporary overvoltage of the DC power supply of DC telecommunication equipment, the path of temporary overvoltage to the DC power supply, the damage mechanism of DC telecommunication equipment caused by temporary overvoltage, the simulation test method and protection from temporary overvoltage.\r\n"
+  content: "There is a certain severe overvoltage and overcurrent strike called temporary
+    overvoltage (TOV) from the power supply side that impacts the normal operation
+    of information and communication technology (ICT). This is caused by a fault in
+    the public main power grid. Furthermore, the TOV can also transfer to the DC power
+    supply of ICT equipment through the grounding point of the AC/DC rectifier in
+    a telecommunication centre. To mitigate or reduce the loss and damage caused by
+    TOV strikes, there are some research results and technical suggestions specified
+    as follows:\r\n1)For TOV on the DC power side, the paper analyses the generation
+    source, transfer path, loss mechanism, TOV stress model and protection scheme
+    etc.\r\n2)In accordance with research on theoretical analysis, simulation, testing
+    and verification etc, there are some test methods and solutions proposed.\r\nSupplement
+    33 to ITU-T K-series describes the knowledge of temporary overvoltage of the DC
+    power supply of telecommunication equipment in a telecommunication centre. It
+    mainly includes the source of temporary overvoltage of the DC power supply of
+    DC telecommunication equipment, the path of temporary overvoltage to the DC power
+    supply, the damage mechanism of DC telecommunication equipment caused by temporary
+    overvoltage, the simulation test method and protection from temporary overvoltage.\r\n"
 status:
   stage:
     content: Published

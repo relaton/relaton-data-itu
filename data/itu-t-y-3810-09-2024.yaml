@@ -56,7 +56,11 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "For quantum key distribution networks (QKDN), Recommendation ITU-T Y.3810 specifies the framework of QKDN interworking (QKDNi). This Recommendation describes the overview of interworking QKDNs, the reference models, and the functional models of gateway functions (GWFs) and interworking functions (IWFs). The configurations for QKDNi are specified. Appendix I includes QKDNi with different key relay schemes.\r\n"
+  content: "For quantum key distribution networks (QKDN), Recommendation ITU-T Y.3810
+    specifies the framework of QKDN interworking (QKDNi). This Recommendation describes
+    the overview of interworking QKDNs, the reference models, and the functional models
+    of gateway functions (GWFs) and interworking functions (IWFs). The configurations
+    for QKDNi are specified. Appendix I includes QKDNi with different key relay schemes.\r\n"
 status:
   stage:
     content: Published
@@ -125,7 +129,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

@@ -56,7 +56,12 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.2081 specifies the functional architecture for traffic optimization control functions (TOCFs), in support of steering traffic distribution according to certain optimization objectives in the environment of DSN described in Recommendation ITU-T Y.2080.\r\nThe main objective of this Recommendation is to specify the functional entities of the TOCF and reference points, including information flows, between these functional entities.\r\n"
+  content: "Recommendation ITU-T Y.2081 specifies the functional architecture for
+    traffic optimization control functions (TOCFs), in support of steering traffic
+    distribution according to certain optimization objectives in the environment of
+    DSN described in Recommendation ITU-T Y.2080.\r\nThe main objective of this Recommendation
+    is to specify the functional entities of the TOCF and reference points, including
+    information flows, between these functional entities.\r\n"
 status:
   stage:
     content: Published
@@ -236,7 +241,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

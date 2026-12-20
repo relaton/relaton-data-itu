@@ -57,7 +57,12 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "A unified and cloud-based edge computing platform allows operators to flexibly deploy network functions and support infrastructure for fixed mobile convergence (FMC) to provide unified multiaccess edge computing capabilities for all access network technologies in IMT-2020 networks.\r\nRecommendation ITU-T Y.3138 specifies the requirements, architecture and functions of unified multiaccess edge computing for supporting FMC in networks.\r\n"
+  content: "A unified and cloud-based edge computing platform allows operators to
+    flexibly deploy network functions and support infrastructure for fixed mobile
+    convergence (FMC) to provide unified multiaccess edge computing capabilities for
+    all access network technologies in IMT-2020 networks.\r\nRecommendation ITU-T
+    Y.3138 specifies the requirements, architecture and functions of unified multiaccess
+    edge computing for supporting FMC in networks.\r\n"
 status:
   stage:
     content: Published
@@ -130,7 +135,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

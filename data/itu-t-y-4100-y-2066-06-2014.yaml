@@ -56,7 +56,22 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.2066 provides the common requirements of the Internet of things (IoT). These requirements are based on general use cases of the IoT and IoT actors, which are built from the definition of IoT contained in Recommendation ITU-T Y.2060. The common requirements of the IoT are independent of any specific application domain, which refer to the areas of knowledge or activity applied for one specific economic, commercial, social or administrative scope, such as transport application domain and health application domain.\r\nThis Recommendation builds on the overview of IoT (Recommendation ITU-T Y.2060), developing the common requirements based on general use cases of the IoT and the IoT actors and taking into account important areas of consideration from a requirement perspective. Some representative use cases of the IoT, which are abstracted from application domains, are also provided. The common requirements of the IoT specified in this Recommendation are classified into the categories of non-functional requirements, application support requirements, service requirements, communication requirements, device requirements, data management requirements and security and privacy protection requirements."
+  content: "Recommendation ITU-T Y.2066 provides the common requirements of the Internet
+    of things (IoT). These requirements are based on general use cases of the IoT
+    and IoT actors, which are built from the definition of IoT contained in Recommendation
+    ITU-T Y.2060. The common requirements of the IoT are independent of any specific
+    application domain, which refer to the areas of knowledge or activity applied
+    for one specific economic, commercial, social or administrative scope, such as
+    transport application domain and health application domain.\r\nThis Recommendation
+    builds on the overview of IoT (Recommendation ITU-T Y.2060), developing the common
+    requirements based on general use cases of the IoT and the IoT actors and taking
+    into account important areas of consideration from a requirement perspective.
+    Some representative use cases of the IoT, which are abstracted from application
+    domains, are also provided. The common requirements of the IoT specified in this
+    Recommendation are classified into the categories of non-functional requirements,
+    application support requirements, service requirements, communication requirements,
+    device requirements, data management requirements and security and privacy protection
+    requirements."
 status:
   stage:
     content: Published
@@ -212,7 +227,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

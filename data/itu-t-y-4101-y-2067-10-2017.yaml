@@ -57,7 +57,12 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.4101/Y.2067 provides the common requirements and capabilities of a gateway for Internet of things (IoT) applications. The common requirements and capabilities provided are intended to be generally applicable in gateway application scenarios.\r\nNOTE – Recommendation ITU-T Y.4101/Y.2067 focuses on the gateway as equipment interconnecting devices with communication networks.\r\n"
+  content: "Recommendation ITU-T Y.4101/Y.2067 provides the common requirements and
+    capabilities of a gateway for Internet of things (IoT) applications. The common
+    requirements and capabilities provided are intended to be generally applicable
+    in gateway application scenarios.\r\nNOTE – Recommendation ITU-T Y.4101/Y.2067
+    focuses on the gateway as equipment interconnecting devices with communication
+    networks.\r\n"
 status:
   stage:
     content: Published
@@ -224,7 +229,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

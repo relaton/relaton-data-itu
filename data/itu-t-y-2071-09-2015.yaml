@@ -56,7 +56,13 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.2071 provides the framework of a micro energy grid for interconnected local generation and distribution. After identifying key features and high-level requirements from the concepts of the micro energy grid, this Recommendation provides an architecture overview including the domain model, as well as the reference architecture, and describes control and management services for a micro energy grid. Finally, this Recommendation shows core systems and components for a micro energy grid.\r\n"
+  content: "Recommendation ITU-T Y.2071 provides the framework of a micro energy grid
+    for interconnected local generation and distribution. After identifying key features
+    and high-level requirements from the concepts of the micro energy grid, this Recommendation
+    provides an architecture overview including the domain model, as well as the reference
+    architecture, and describes control and management services for a micro energy
+    grid. Finally, this Recommendation shows core systems and components for a micro
+    energy grid.\r\n"
 status:
   stage:
     content: Published
@@ -236,7 +242,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

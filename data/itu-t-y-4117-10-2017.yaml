@@ -57,7 +57,16 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "The purpose of this Recommendation is to describe characteristics, specific requirements and capabilities of the IoT for support of wearable devices and related services.\r\n\r\nFrom an IoT requirement perspective, the wearable device related services (WDS) are classified in this Recommendation in four main classes: wearable device related multimedia services (WDMS), wearable device related health management services (WDHS), wearable device related sport services (WDSS) and wearable device related assistant services (WDAS). Wearable devices (WDs) can be categorized according to their usage (WDS class). \r\n\r\nSpecific requirements and capabilities of the IoT to support the different WDs and WDS are provided. Furthermore, information concerning relevant use cases for WDs and WDS is provided in appendix.\r\n"
+  content: "The purpose of this Recommendation is to describe characteristics, specific
+    requirements and capabilities of the IoT for support of wearable devices and related
+    services.\r\n\r\nFrom an IoT requirement perspective, the wearable device related
+    services (WDS) are classified in this Recommendation in four main classes: wearable
+    device related multimedia services (WDMS), wearable device related health management
+    services (WDHS), wearable device related sport services (WDSS) and wearable device
+    related assistant services (WDAS). Wearable devices (WDs) can be categorized according
+    to their usage (WDS class). \r\n\r\nSpecific requirements and capabilities of
+    the IoT to support the different WDs and WDS are provided. Furthermore, information
+    concerning relevant use cases for WDs and WDS is provided in appendix.\r\n"
 status:
   stage:
     content: Published
@@ -213,7 +222,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

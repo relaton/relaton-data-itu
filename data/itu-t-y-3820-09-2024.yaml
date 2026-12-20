@@ -57,7 +57,13 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.3820 specifies the software-defined networking (SDN) based quantum key distribution network (QKDN) interworking control between QKDN providers. It provides an overview of the role of SDN control for the interworking between QKDN providers, the functional requirements for SDN controller for the interworking, the functional entities of SDN controller for the interworking, the interfaces of SDN controller for the interworking, the operational procedures of SDN controller for the interworking, and the security considerations.\r\n"
+  content: "Recommendation ITU-T Y.3820 specifies the software-defined networking
+    (SDN) based quantum key distribution network (QKDN) interworking control between
+    QKDN providers. It provides an overview of the role of SDN control for the interworking
+    between QKDN providers, the functional requirements for SDN controller for the
+    interworking, the functional entities of SDN controller for the interworking,
+    the interfaces of SDN controller for the interworking, the operational procedures
+    of SDN controller for the interworking, and the security considerations.\r\n"
 status:
   stage:
     content: Published
@@ -119,7 +125,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

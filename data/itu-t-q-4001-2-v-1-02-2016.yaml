@@ -57,7 +57,15 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Q.4001.2 v.1 specifies a Part 2 of the test suite structure (TSS) and test purposes (TP) for testing compliance to Recommendation ITU-T Q.3403 v.1.\r\n\r\nThe version number, v.1, indicates that this is version one of Recommendation ITU-T Q.4001.2, and that it relates to Release 10 of the relevant 3GPP/ETSI standard.\r\n\r\nThis Recommendation endorses ETSI TS 102 790-2 V3.1.1 (2014-07) “Core Network and Interoperability Testing (INT); IMS specific use of Session Initiation Protocol (SIP) and Session Description Protocol (SDP); Conformance Testing; (3GPP Release 10); Part 2: Test Suite Structure (TSS) and Test Purposes (TP)”."
+  content: "Recommendation ITU-T Q.4001.2 v.1 specifies a Part 2 of the test suite
+    structure (TSS) and test purposes (TP) for testing compliance to Recommendation
+    ITU-T Q.3403 v.1.\r\n\r\nThe version number, v.1, indicates that this is version
+    one of Recommendation ITU-T Q.4001.2, and that it relates to Release 10 of the
+    relevant 3GPP/ETSI standard.\r\n\r\nThis Recommendation endorses ETSI TS 102 790-2
+    V3.1.1 (2014-07) “Core Network and Interoperability Testing (INT); IMS specific
+    use of Session Initiation Protocol (SIP) and Session Description Protocol (SDP);
+    Conformance Testing; (3GPP Release 10); Part 2: Test Suite Structure (TSS) and
+    Test Purposes (TP)”."
 status:
   stage:
     content: Published

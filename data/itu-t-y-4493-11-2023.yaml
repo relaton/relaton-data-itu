@@ -56,7 +56,14 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.4493 describes autonomic operations support protocols in the Internet of things (IoT) based on the architecture of the IoT specified in Recommendation ITUT Y.4416, in order to support provisioning of autonomic operation capabilities specified in Recommendation ITUT Y.4401. Recommendation ITU-T Y.4493 describes the architecture of autonomic operations support protocols in the IoT for: autonomic event management; autonomic control; and autonomic policy management. Possible deployment and relevant use cases of these autonomic operations support protocols in the IoT are described.\r\n"
+  content: "Recommendation ITU-T Y.4493 describes autonomic operations support protocols
+    in the Internet of things (IoT) based on the architecture of the IoT specified
+    in Recommendation ITUT Y.4416, in order to support provisioning of autonomic operation
+    capabilities specified in Recommendation ITUT Y.4401. Recommendation ITU-T Y.4493
+    describes the architecture of autonomic operations support protocols in the IoT
+    for: autonomic event management; autonomic control; and autonomic policy management.
+    Possible deployment and relevant use cases of these autonomic operations support
+    protocols in the IoT are described.\r\n"
 status:
   stage:
     content: Published
@@ -224,7 +231,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

@@ -57,7 +57,14 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "With the rapid development of artificial intelligence (AI), an increasing number of computing-intensive tasks require uploading massive data to artificial intelligent computing centres (AICCs) or transferring it across AICCs which require coordination among distributed AICCs. This brings new demands and challenges to network transmission in terms of bandwidth, latency and reliability.\r\nRecommendation ITU-T Y.2352 provides scenarios, network enhancement requirements and the architecture of network capability enhancement for distributed AICCs in next generation network evolution (NGNe) to accommodate these challenges.\r\n"
+  content: "With the rapid development of artificial intelligence (AI), an increasing
+    number of computing-intensive tasks require uploading massive data to artificial
+    intelligent computing centres (AICCs) or transferring it across AICCs which require
+    coordination among distributed AICCs. This brings new demands and challenges to
+    network transmission in terms of bandwidth, latency and reliability.\r\nRecommendation
+    ITU-T Y.2352 provides scenarios, network enhancement requirements and the architecture
+    of network capability enhancement for distributed AICCs in next generation network
+    evolution (NGNe) to accommodate these challenges.\r\n"
 status:
   stage:
     content: Published
@@ -237,7 +244,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

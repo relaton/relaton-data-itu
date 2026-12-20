@@ -56,7 +56,15 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.3657 specifies requirements and capabilities of network visibility for big-data-driven networking (bDDN). It focuses on the scenario where network infrastructure layer of bDDN corresponds to Internet protocol (IP) bearer network.\r\nThe scope of this Recommendation includes the following aspects of network visibility of bDDN: overview for network visibility of big-data-driven networking, requirements and capabilities for network visibility of the control aspect, requirements and capabilities for network visibility of the forwarding aspect, requirements and capabilities for network visibility of the management aspect, interface requirements for network visibility and security considerations."
+  content: "Recommendation ITU-T Y.3657 specifies requirements and capabilities of
+    network visibility for big-data-driven networking (bDDN). It focuses on the scenario
+    where network infrastructure layer of bDDN corresponds to Internet protocol (IP)
+    bearer network.\r\nThe scope of this Recommendation includes the following aspects
+    of network visibility of bDDN: overview for network visibility of big-data-driven
+    networking, requirements and capabilities for network visibility of the control
+    aspect, requirements and capabilities for network visibility of the forwarding
+    aspect, requirements and capabilities for network visibility of the management
+    aspect, interface requirements for network visibility and security considerations."
 status:
   stage:
     content: Published
@@ -138,7 +146,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

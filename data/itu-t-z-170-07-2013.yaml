@@ -57,7 +57,11 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Z.170 defines a documentation of TTCN-3 source code using special documentation comments. The source code documentation can then be produced automatically from the TTCN-3 core language, e.g., in the form of hypertext web pages.\r\nThis revision of the Recommendation contains amendments, clarifications, corrigenda and editorial corrections.\r\n"
+  content: "Recommendation ITU-T Z.170 defines a documentation of TTCN-3 source code
+    using special documentation comments. The source code documentation can then be
+    produced automatically from the TTCN-3 core language, e.g., in the form of hypertext
+    web pages.\r\nThis revision of the Recommendation contains amendments, clarifications,
+    corrigenda and editorial corrections.\r\n"
 status:
   stage:
     content: Withdrawal

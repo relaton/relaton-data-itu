@@ -56,7 +56,16 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.2075 specifies the capability framework for support of the requirements of e-health monitoring (EHM) services (Recommendation ITU-T Y.2065). \r\n\r\nTo facilitate the identification of the capabilities in support of EHM services, an EHM conceptual framework is provided making usage of five components (i.e., EHM terminal, EHM end point, EHM gateway, Internet of things (IoT) platform and EHM application server) and the relationships among these components. \r\n\r\nBased on the EHM conceptual framework and the requirements specified in Recommendation ITU‑T Y.2065, the EHM capability framework is provided including the per-layer and cross-layer distribution of EHM capabilities in the five EHM components.\r\n"
+  content: "Recommendation ITU-T Y.2075 specifies the capability framework for support
+    of the requirements of e-health monitoring (EHM) services (Recommendation ITU-T
+    Y.2065). \r\n\r\nTo facilitate the identification of the capabilities in support
+    of EHM services, an EHM conceptual framework is provided making usage of five
+    components (i.e., EHM terminal, EHM end point, EHM gateway, Internet of things
+    (IoT) platform and EHM application server) and the relationships among these components.
+    \r\n\r\nBased on the EHM conceptual framework and the requirements specified in
+    Recommendation ITU‑T Y.2065, the EHM capability framework is provided including
+    the per-layer and cross-layer distribution of EHM capabilities in the five EHM
+    components.\r\n"
 status:
   stage:
     content: Published
@@ -224,7 +233,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

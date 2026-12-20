@@ -57,7 +57,14 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.3551 describes the concept of cloud data mobility management and its functional requirements and functional framework. It specifies the functional requirements derived from the corresponding use cases on several aspects, including heterogeneous cloud data storage, cloud data orchestration and cloud data protection and prediction. It also provides the functional framework by identifying the logical components based on the functional requirements and illustrates the relationship with functional components defined in Recommendation ITU-T Y.3502.\r\n"
+  content: "Recommendation ITU-T Y.3551 describes the concept of cloud data mobility
+    management and its functional requirements and functional framework. It specifies
+    the functional requirements derived from the corresponding use cases on several
+    aspects, including heterogeneous cloud data storage, cloud data orchestration
+    and cloud data protection and prediction. It also provides the functional framework
+    by identifying the logical components based on the functional requirements and
+    illustrates the relationship with functional components defined in Recommendation
+    ITU-T Y.3502.\r\n"
 status:
   stage:
     content: Published
@@ -129,7 +136,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

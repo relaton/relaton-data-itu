@@ -57,7 +57,12 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.3169 specifies the requirements, architecture and procedures for resource efficiency optimization for managing user plane function (UPF) in IMT-2020 networks and beyond. The specified architecture enables dynamic resource orchestration of containerized UPFs in distributed edge computing environments through monitoring, predictive analytics and policy-driven control to enhance resource utilization while ensuring service stability and performance.\r\n"
+  content: "Recommendation ITU-T Y.3169 specifies the requirements, architecture and
+    procedures for resource efficiency optimization for managing user plane function
+    (UPF) in IMT-2020 networks and beyond. The specified architecture enables dynamic
+    resource orchestration of containerized UPFs in distributed edge computing environments
+    through monitoring, predictive analytics and policy-driven control to enhance
+    resource utilization while ensuring service stability and performance.\r\n"
 status:
   stage:
     content: Published
@@ -130,7 +135,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

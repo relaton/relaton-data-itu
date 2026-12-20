@@ -57,7 +57,17 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "In recent years, the trend towards the intelligence and IoT integration of power equipment has become increasingly evident. Utilizing various distributed sensors and their IoT systems enables functions such as power equipment status monitoring, diagnostic evaluation and maintenance decision-making. Meanwhile, the safe, stable and reliable operation of power equipment also depends on the effective collaboration of numerous IoT sensing and controlling devices. Consequently, the need for unified management and coordination of power equipment and their sensing or controlling devices using distributed IoT technology has become increasingly urgent.\r\nRecommendation ITU-T Y.4708 provides the management framework for IoT-based distributed power equipment, including the framework, functional systems and reference interfaces.\r\n"
+  content: "In recent years, the trend towards the intelligence and IoT integration
+    of power equipment has become increasingly evident. Utilizing various distributed
+    sensors and their IoT systems enables functions such as power equipment status
+    monitoring, diagnostic evaluation and maintenance decision-making. Meanwhile,
+    the safe, stable and reliable operation of power equipment also depends on the
+    effective collaboration of numerous IoT sensing and controlling devices. Consequently,
+    the need for unified management and coordination of power equipment and their
+    sensing or controlling devices using distributed IoT technology has become increasingly
+    urgent.\r\nRecommendation ITU-T Y.4708 provides the management framework for IoT-based
+    distributed power equipment, including the framework, functional systems and reference
+    interfaces.\r\n"
 status:
   stage:
     content: Published
@@ -203,7 +213,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

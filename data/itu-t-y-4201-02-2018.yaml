@@ -56,7 +56,17 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "This draft Recommendation presents the high-level requirements and reference framework of Smart City Platform (SCP).\r\n\r\nThe SCP is a fundamental platform supporting all the services and applications of a smart city, with the objective to improve quality of life, provide urban operation and services for the benefit of the citizens while ensuring city sustainability.\r\n\r\nThese high-level requirements include comprehensive and updated repositories of city information, infrastructure life-cycle management, inter-system communication, security support, maintenance support, controls of processer, decision making support, real-time dissemination of public information, resiliency, and interoperability.\r\n\r\nThis Recommendation benefits the plan, design, construction, deployment, operation and maintenance of smart cities and communities.\r\n"
+  content: "This draft Recommendation presents the high-level requirements and reference
+    framework of Smart City Platform (SCP).\r\n\r\nThe SCP is a fundamental platform
+    supporting all the services and applications of a smart city, with the objective
+    to improve quality of life, provide urban operation and services for the benefit
+    of the citizens while ensuring city sustainability.\r\n\r\nThese high-level requirements
+    include comprehensive and updated repositories of city information, infrastructure
+    life-cycle management, inter-system communication, security support, maintenance
+    support, controls of processer, decision making support, real-time dissemination
+    of public information, resiliency, and interoperability.\r\n\r\nThis Recommendation
+    benefits the plan, design, construction, deployment, operation and maintenance
+    of smart cities and communities.\r\n"
 status:
   stage:
     content: Published
@@ -202,7 +212,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

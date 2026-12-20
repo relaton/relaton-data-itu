@@ -56,7 +56,13 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.dsnsr specifies the architecture for Service Routing Functions (SRF). Service Routing supports the service registration, discovery, and triggering and access mechanisms in the environment of DSN as described in Recommendation ITU-T Y.2080.\r\n\r\nThe main objective of this Recommendation is to specify\r\n\r\n•           Functional entities of SRF  \r\n\r\n•           Reference points of SRF\r\n\r\n•           Information flows between SRF and other functions defined in DSN.\r\n"
+  content: "Recommendation ITU-T Y.dsnsr specifies the architecture for Service Routing
+    Functions (SRF). Service Routing supports the service registration, discovery,
+    and triggering and access mechanisms in the environment of DSN as described in
+    Recommendation ITU-T Y.2080.\r\n\r\nThe main objective of this Recommendation
+    is to specify\r\n\r\n•           Functional entities of SRF  \r\n\r\n•           Reference
+    points of SRF\r\n\r\n•           Information flows between SRF and other functions
+    defined in DSN.\r\n"
 status:
   stage:
     content: Published
@@ -236,7 +242,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

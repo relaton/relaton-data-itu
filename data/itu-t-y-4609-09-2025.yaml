@@ -57,7 +57,16 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "The extensive deployment of the Internet of things (IoT)-based electric power infrastructure monitoring system (IoT-EPIMS) has improved the intelligence and digitization of power systems. However, due to the uneven nature of systems, the suitability and performance vary greatly when monitoring a specific event, which increases the difficulty of efficient application of the monitoring system. Constructing metadata of an IoT-based electric power infrastructure monitoring system, can effectively enhance the data management and application capabilities, and make more transparent, intelligent, and advanced energy services in smart cities. \r\nRecommendation ITU-T Y.4609 presents inventory metadata for the IoT-based electric power infrastructure monitoring system.\r\n"
+  content: "The extensive deployment of the Internet of things (IoT)-based electric
+    power infrastructure monitoring system (IoT-EPIMS) has improved the intelligence
+    and digitization of power systems. However, due to the uneven nature of systems,
+    the suitability and performance vary greatly when monitoring a specific event,
+    which increases the difficulty of efficient application of the monitoring system.
+    Constructing metadata of an IoT-based electric power infrastructure monitoring
+    system, can effectively enhance the data management and application capabilities,
+    and make more transparent, intelligent, and advanced energy services in smart
+    cities. \r\nRecommendation ITU-T Y.4609 presents inventory metadata for the IoT-based
+    electric power infrastructure monitoring system.\r\n"
 status:
   stage:
     content: Published
@@ -213,7 +222,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

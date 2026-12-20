@@ -56,7 +56,12 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-Y.4419 specifies requirements and capabilities for support for smart utility metering (SUM).  Smart utility metering (SUM) can provide remote data collection for utility metering and device maintenance in real time and can support a variety of applications. Compared with other types of utility metering, SUM intends to improve utility management and meet the emerging requirements from advanced applications, such as intelligent utility scheduling. \r\n"
+  content: "Recommendation ITU-Y.4419 specifies requirements and capabilities for
+    support for smart utility metering (SUM).  Smart utility metering (SUM) can provide
+    remote data collection for utility metering and device maintenance in real time
+    and can support a variety of applications. Compared with other types of utility
+    metering, SUM intends to improve utility management and meet the emerging requirements
+    from advanced applications, such as intelligent utility scheduling. \r\n"
 status:
   stage:
     content: Published
@@ -224,7 +229,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

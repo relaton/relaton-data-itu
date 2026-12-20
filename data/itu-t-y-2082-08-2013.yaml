@@ -56,7 +56,16 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.2082 specifies the architecture for relay function (RF), in support of application layer routing optimization for performance improvement and network address translation (NAT)/firewall traversal in the environment of distributed service networking (DSN) as described in Recommendation ITU-T Y.2080.\r\nApplication layer routing optimization means the usage of application layer relays to change the route of data packets. Considering the case that the default transport layer route is congested, better performance can be achieved through application layer routing optimization.\r\nThe main objectives of this Recommendation are to specify:\r\n•\tFunctional entities of RF\r\n•\tInformation flows related to RF\r\n•\tReference points related to RF."
+  content: "Recommendation ITU-T Y.2082 specifies the architecture for relay function
+    (RF), in support of application layer routing optimization for performance improvement
+    and network address translation (NAT)/firewall traversal in the environment of
+    distributed service networking (DSN) as described in Recommendation ITU-T Y.2080.\r\nApplication
+    layer routing optimization means the usage of application layer relays to change
+    the route of data packets. Considering the case that the default transport layer
+    route is congested, better performance can be achieved through application layer
+    routing optimization.\r\nThe main objectives of this Recommendation are to specify:\r\n•\tFunctional
+    entities of RF\r\n•\tInformation flows related to RF\r\n•\tReference points related
+    to RF."
 status:
   stage:
     content: Published
@@ -236,7 +245,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

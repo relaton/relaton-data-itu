@@ -57,7 +57,14 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.3164 specifies the requirements of joint development and operation for international mobile telecommunications for 2020 (IMT2020) networks and beyond. \r\nNetwork softwarization introduces the requirements of fast update, iteration and delivery of networks. By establishing a general joint development and operation pipeline tailored to communication operations management between network operators and network software providers, it becomes possible to achieve continuous delivery, integration, testing, and deployment of related software systems.\r\n\r\n"
+  content: "Recommendation ITU-T Y.3164 specifies the requirements of joint development
+    and operation for international mobile telecommunications for 2020 (IMT2020) networks
+    and beyond. \r\nNetwork softwarization introduces the requirements of fast update,
+    iteration and delivery of networks. By establishing a general joint development
+    and operation pipeline tailored to communication operations management between
+    network operators and network software providers, it becomes possible to achieve
+    continuous delivery, integration, testing, and deployment of related software
+    systems.\r\n\r\n"
 status:
   stage:
     content: Published
@@ -130,7 +137,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

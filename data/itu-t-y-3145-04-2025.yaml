@@ -57,7 +57,13 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Application addressing is the process of discovering the IP address of the server the application is running on when a user equipment intends to access the application. On the basis of Recommendation ITU-T Y.3137, which specifies use cases and requirements of application addressing in multi-access edge computing, Recommendation ITU-T Y.3145 presents the framework and technical solutions of application addressing in multi-access edge computing in IMT-2020 networks and beyond.\r\n"
+  content: "Application addressing is the process of discovering the IP address of
+    the server the application is running on when a user equipment intends to access
+    the application. On the basis of Recommendation ITU-T Y.3137, which specifies
+    use cases and requirements of application addressing in multi-access edge computing,
+    Recommendation ITU-T Y.3145 presents the framework and technical solutions of
+    application addressing in multi-access edge computing in IMT-2020 networks and
+    beyond.\r\n"
 status:
   stage:
     content: Published
@@ -130,7 +136,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

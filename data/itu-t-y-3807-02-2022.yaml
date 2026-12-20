@@ -56,7 +56,15 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.3800 specifies an overview on networks supporting quantum key distribution (QKD). For the purpose of design, deployment, operation and maintenance to support QKD network (QKDN) implementation, the required quality level of quantum key distribution service should be identified and quantified.\r\nRecommendation ITU-T Y.3806 describes high-level and functional quality of service (QoS) requirements for QKDN. \r\nRecommendation ITU-T Y.3807 describes QoS and network performance (NP) on QKDN and specifies the associated relative parameters for QoS and their definitions. \r\nThis Recommendation helps to quantify what kind of QoS requirements should be monitored and measured for this purpose; QoS parameters. \r\n"
+  content: "Recommendation ITU-T Y.3800 specifies an overview on networks supporting
+    quantum key distribution (QKD). For the purpose of design, deployment, operation
+    and maintenance to support QKD network (QKDN) implementation, the required quality
+    level of quantum key distribution service should be identified and quantified.\r\nRecommendation
+    ITU-T Y.3806 describes high-level and functional quality of service (QoS) requirements
+    for QKDN. \r\nRecommendation ITU-T Y.3807 describes QoS and network performance
+    (NP) on QKDN and specifies the associated relative parameters for QoS and their
+    definitions. \r\nThis Recommendation helps to quantify what kind of QoS requirements
+    should be monitored and measured for this purpose; QoS parameters. \r\n"
 status:
   stage:
     content: Published
@@ -107,7 +115,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

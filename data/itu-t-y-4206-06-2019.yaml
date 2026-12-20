@@ -56,7 +56,12 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "User-centric work space (UCS) service is a service capable of providing a personalized work space to its service users by orchestrating local and/or remote ICT resources [ITU-T Y.Suppl.42].\r\n\r\nBased on the use cases of UCS service addressed by [ITU-T Y.Suppl.42], this Recommendation provides the requirements and capabilities of UCS service.\r\n\r\nThe provided requirements and capabilities are necessary to implement various types of UCS services."
+  content: "User-centric work space (UCS) service is a service capable of providing
+    a personalized work space to its service users by orchestrating local and/or remote
+    ICT resources [ITU-T Y.Suppl.42].\r\n\r\nBased on the use cases of UCS service
+    addressed by [ITU-T Y.Suppl.42], this Recommendation provides the requirements
+    and capabilities of UCS service.\r\n\r\nThe provided requirements and capabilities
+    are necessary to implement various types of UCS services."
 status:
   stage:
     content: Published
@@ -202,7 +207,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

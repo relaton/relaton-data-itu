@@ -57,7 +57,15 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.2074 provides requirements for Internet of things (IoT) devices used for operation of IoT applications in the context of disaster in addition to the common requirements of IoT in ITU\x1eT Y.2066. It also provides requirements for the operation of IoT applications during disaster.\r\nIt is necessary to specify these requirements in order to use IoT devices and IoT applications during disaster for evacuation and rescue processes.\r\nAppendix I describes methods concerning the assurance of integrity and reliability of data produced by IoT devices during disaster.\r\nThis Recommendation is relevant for IoT application developers and IoT service providers as well as emergency service providers."
+  content: "Recommendation ITU-T Y.2074 provides requirements for Internet of things
+    (IoT) devices used for operation of IoT applications in the context of disaster
+    in addition to the common requirements of IoT in ITU\x1ET Y.2066. It also provides
+    requirements for the operation of IoT applications during disaster.\r\nIt is necessary
+    to specify these requirements in order to use IoT devices and IoT applications
+    during disaster for evacuation and rescue processes.\r\nAppendix I describes methods
+    concerning the assurance of integrity and reliability of data produced by IoT
+    devices during disaster.\r\nThis Recommendation is relevant for IoT application
+    developers and IoT service providers as well as emergency service providers."
 status:
   stage:
     content: Published
@@ -213,7 +221,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

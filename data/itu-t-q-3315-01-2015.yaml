@@ -57,7 +57,14 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Q.3315 describes the signalling requirements, based on the service platform broadband network gateway (BNG) architecture, needed to achieve outstanding benefits like easy deployment of network services, fine grained network services, etc. This Recommendation covers the following three aspects for the signalling requirements:\r\n1)\tnetwork services combination/orchestration, i.e., the packet routes between network services\r\n2)\tservice configuration on the BNG\r\n3)\tBNG resources, status and event notification to the service platform.\r\n"
+  content: "Recommendation ITU-T Q.3315 describes the signalling requirements, based
+    on the service platform broadband network gateway (BNG) architecture, needed to
+    achieve outstanding benefits like easy deployment of network services, fine grained
+    network services, etc. This Recommendation covers the following three aspects
+    for the signalling requirements:\r\n1)\tnetwork services combination/orchestration,
+    i.e., the packet routes between network services\r\n2)\tservice configuration
+    on the BNG\r\n3)\tBNG resources, status and event notification to the service
+    platform.\r\n"
 status:
   stage:
     content: Published

@@ -56,7 +56,14 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.2725 specifies mechanisms and procedures for supporting and using OpenID for the scenarios where the role of OpenID provider is performed by the NGN provider.\r\nRecommendation ITU-T Y.2724 provides a framework for NGN support and the use of OAuth and OpenID. Recommendation ITU-T Y.2725 builds upon Recommendation ITU-T Y.2722 and Recommendation ITU-T Y.2724 to define specific mechanisms for supporting OpenID.\r\nNOTE – Recommendation ITU-T Y.2725 does not make any changes or modifications to the OpenID protocol. It focuses only on the support and use of OpenID by NGN."
+  content: "Recommendation ITU-T Y.2725 specifies mechanisms and procedures for supporting
+    and using OpenID for the scenarios where the role of OpenID provider is performed
+    by the NGN provider.\r\nRecommendation ITU-T Y.2724 provides a framework for NGN
+    support and the use of OAuth and OpenID. Recommendation ITU-T Y.2725 builds upon
+    Recommendation ITU-T Y.2722 and Recommendation ITU-T Y.2724 to define specific
+    mechanisms for supporting OpenID.\r\nNOTE – Recommendation ITU-T Y.2725 does not
+    make any changes or modifications to the OpenID protocol. It focuses only on the
+    support and use of OpenID by NGN."
 status:
   stage:
     content: Published
@@ -247,7 +254,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

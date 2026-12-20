@@ -56,7 +56,12 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.4500.9 specifies the protocol specific part of the communication protocol used by oneM2M compliant systems as RESTful HTTP binding.\r\nThe scope of the present Recommendation is (not limited to as shown below):\r\n• Binding oneM2M Protocol primitive types to HTTP method.\r\n• Binding oneM2M response status codes (successful/unsuccessful) to HTTP response codes.\r\n• Binding oneM2M RESTful resources to HTTP resources."
+  content: "Recommendation ITU-T Y.4500.9 specifies the protocol specific part of
+    the communication protocol used by oneM2M compliant systems as RESTful HTTP binding.\r\nThe
+    scope of the present Recommendation is (not limited to as shown below):\r\n• Binding
+    oneM2M Protocol primitive types to HTTP method.\r\n• Binding oneM2M response status
+    codes (successful/unsuccessful) to HTTP response codes.\r\n• Binding oneM2M RESTful
+    resources to HTTP resources."
 status:
   stage:
     content: Published
@@ -202,7 +207,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

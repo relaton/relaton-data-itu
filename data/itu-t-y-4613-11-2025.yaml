@@ -57,7 +57,14 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.4613 describes the functional requirements and capabilities of data processing for smart manufacturing with artificial intelligence of things (AIoT).\r\nSmart manufacturing with AIoT integrates advanced technologies such as AI to transform manufacturing and production processes. AIoT enables smart manufacturing in high level intelligence and autonomy. Data processing for smart manufacturing with AIoT improves production efficiency, reduces operational costs, and enhances quality control by enabling real-time data processing based on the data collected from smart manufacturing environments. \r\n"
+  content: "Recommendation ITU-T Y.4613 describes the functional requirements and
+    capabilities of data processing for smart manufacturing with artificial intelligence
+    of things (AIoT).\r\nSmart manufacturing with AIoT integrates advanced technologies
+    such as AI to transform manufacturing and production processes. AIoT enables smart
+    manufacturing in high level intelligence and autonomy. Data processing for smart
+    manufacturing with AIoT improves production efficiency, reduces operational costs,
+    and enhances quality control by enabling real-time data processing based on the
+    data collected from smart manufacturing environments. \r\n"
 status:
   stage:
     content: Published
@@ -213,7 +220,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

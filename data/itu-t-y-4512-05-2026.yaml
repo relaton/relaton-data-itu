@@ -57,7 +57,15 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.4512 specifies the requirements and functional architecture framework of distributed energy storage management system (DESMS). It provides guidance for the design, development and application of IoT-based DESMS for smart cities. Smart cities impose new requirements for energy systems, especially reliability and cleanliness. This drives the widespread adoption of distributed energy storage (DES), enhancing power supply reliability and advancing renewable energy utilization. With the advancement of Internet of things (IoT) technology, IoT-based DES management systems (DESMS) have been deployed in some countries and regions.\r\n"
+  content: "Recommendation ITU-T Y.4512 specifies the requirements and functional
+    architecture framework of distributed energy storage management system (DESMS).
+    It provides guidance for the design, development and application of IoT-based
+    DESMS for smart cities. Smart cities impose new requirements for energy systems,
+    especially reliability and cleanliness. This drives the widespread adoption of
+    distributed energy storage (DES), enhancing power supply reliability and advancing
+    renewable energy utilization. With the advancement of Internet of things (IoT)
+    technology, IoT-based DES management systems (DESMS) have been deployed in some
+    countries and regions.\r\n"
 status:
   stage:
     content: Published
@@ -203,7 +211,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

@@ -57,7 +57,21 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "A digital twin is the digital representation of an object of interest with data connection that enables convergence between the physical state and digital state at an appropriate rate of synchronization. The digital twin has been applied in various industry domains including manufacturing, transportation, energy, firefighting, medical and safety. Digital twin federation is the act of sharing data and functions among two or more digital twins to solve the problems related to multiple domains. \r\nRecommendation ITU-T Y.4489 defines the reference architecture of digital twin federation. The information exchange model among the components, which are the digital twins, the registry and the communication adaptor, is required to define digital twin federation based on the reference architecture. The exchangeable information is the data and functions used for digital twin federation. The information exchange model provides the overview and defines the message structure with actions and objects. Actions are performed on objects through information exchange among the components. \r\nRecommendation ITU-T Y.4605 addresses an information exchange model for digital twin federation in smart cities and communities.\r\n"
+  content: "A digital twin is the digital representation of an object of interest
+    with data connection that enables convergence between the physical state and digital
+    state at an appropriate rate of synchronization. The digital twin has been applied
+    in various industry domains including manufacturing, transportation, energy, firefighting,
+    medical and safety. Digital twin federation is the act of sharing data and functions
+    among two or more digital twins to solve the problems related to multiple domains.
+    \r\nRecommendation ITU-T Y.4489 defines the reference architecture of digital
+    twin federation. The information exchange model among the components, which are
+    the digital twins, the registry and the communication adaptor, is required to
+    define digital twin federation based on the reference architecture. The exchangeable
+    information is the data and functions used for digital twin federation. The information
+    exchange model provides the overview and defines the message structure with actions
+    and objects. Actions are performed on objects through information exchange among
+    the components. \r\nRecommendation ITU-T Y.4605 addresses an information exchange
+    model for digital twin federation in smart cities and communities.\r\n"
 status:
   stage:
     content: Published
@@ -213,7 +227,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

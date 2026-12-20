@@ -56,7 +56,14 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Blockchain can help the Internet of things (IoT) and smart city and community-related services and applications to establish trust, accountability and transparency while streamlining business processes.\r\nIn order to promote the integration of blockchain with IoT infrastructure, as well as enable richer, more flexible service scenarios for different IoT, and smart cities and community verticals, Recommendation ITU-T Y.4227, from the IoT point of view, identifies the functionalities of blockchain, specifies the requirements of blockchain-enabled IoT, and describes the specific IoT capabilities that are necessary to support blockchain.\r\n"
+  content: "Blockchain can help the Internet of things (IoT) and smart city and community-related
+    services and applications to establish trust, accountability and transparency
+    while streamlining business processes.\r\nIn order to promote the integration
+    of blockchain with IoT infrastructure, as well as enable richer, more flexible
+    service scenarios for different IoT, and smart cities and community verticals,
+    Recommendation ITU-T Y.4227, from the IoT point of view, identifies the functionalities
+    of blockchain, specifies the requirements of blockchain-enabled IoT, and describes
+    the specific IoT capabilities that are necessary to support blockchain.\r\n"
 status:
   stage:
     content: Published
@@ -202,7 +209,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

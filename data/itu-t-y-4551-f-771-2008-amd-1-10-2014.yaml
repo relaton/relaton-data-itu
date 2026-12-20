@@ -56,7 +56,12 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T F.771 specifies a high-level functional model, a service description and requirements for multimedia information access triggered by tag-based identification. The scope of this Recommendation is limited to those applications and services that have both multimedia and tag-based characteristics.\r\nAmendment 1 to Recommendation ITU-T F.771 clarifies that an ID terminal can have and supports multiple air interfaces.\r\n"
+  content: "Recommendation ITU-T F.771 specifies a high-level functional model, a
+    service description and requirements for multimedia information access triggered
+    by tag-based identification. The scope of this Recommendation is limited to those
+    applications and services that have both multimedia and tag-based characteristics.\r\nAmendment
+    1 to Recommendation ITU-T F.771 clarifies that an ID terminal can have and supports
+    multiple air interfaces.\r\n"
 status:
   stage:
     content: Published
@@ -244,7 +249,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

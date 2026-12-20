@@ -57,7 +57,16 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.4470 establishes artificial intelligence service exposure (AISE) for smart sustainable cities (SSCs), and provides the common characteristics and high-level requirements, reference architecture and relevant common capabilities of AISE.\r\nAISE is one of the basic supporting functional entities for SSCs, with which SSC services can use uniform reference points (exposed by AISE) to integrate and access the artificial intelligence (AI) capabilities of AI services (e.g., machine learning services for image recognition, natural language processing services and traffic prediction services). In addition, AISE can collect and open SSC data, and it supports AI services to train and supply AI capabilities in AISE in SSCs."
+  content: "Recommendation ITU-T Y.4470 establishes artificial intelligence service
+    exposure (AISE) for smart sustainable cities (SSCs), and provides the common characteristics
+    and high-level requirements, reference architecture and relevant common capabilities
+    of AISE.\r\nAISE is one of the basic supporting functional entities for SSCs,
+    with which SSC services can use uniform reference points (exposed by AISE) to
+    integrate and access the artificial intelligence (AI) capabilities of AI services
+    (e.g., machine learning services for image recognition, natural language processing
+    services and traffic prediction services). In addition, AISE can collect and open
+    SSC data, and it supports AI services to train and supply AI capabilities in AISE
+    in SSCs."
 status:
   stage:
     content: Published
@@ -225,7 +234,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

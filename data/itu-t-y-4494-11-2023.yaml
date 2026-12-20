@@ -57,7 +57,15 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "A collaborative decentralized machine learning (CDML) architecture can support machine learning (ML) model distributed training and inference across highly heterogeneous and resource-constrained Internet of things (IoT) devices, which results in less latency, higher reliability, lower energy consumption and saving bandwidth resources. Using CDML, spare resources across decentralized IoT devices can be fully used to perform computation-intensive ML tasks collaboratively with high performance.\r\nRecommendation ITU-T Y.4494 introduces CDML for intelligent IoT services, and provides the characteristics and reference architecture of CDML for intelligent IoT services.\r\n"
+  content: "A collaborative decentralized machine learning (CDML) architecture can
+    support machine learning (ML) model distributed training and inference across
+    highly heterogeneous and resource-constrained Internet of things (IoT) devices,
+    which results in less latency, higher reliability, lower energy consumption and
+    saving bandwidth resources. Using CDML, spare resources across decentralized IoT
+    devices can be fully used to perform computation-intensive ML tasks collaboratively
+    with high performance.\r\nRecommendation ITU-T Y.4494 introduces CDML for intelligent
+    IoT services, and provides the characteristics and reference architecture of CDML
+    for intelligent IoT services.\r\n"
 status:
   stage:
     content: Published
@@ -225,7 +233,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

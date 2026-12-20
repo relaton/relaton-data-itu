@@ -51,7 +51,12 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "This corrigendum modifies the references in 2.2/Q.2961.2 by adding a reference to Recommendation Q.2961.6. Also Table A.1/Q.2961.2 is replaced by a new table, where:\r• the terms \"SBR2/SBR3\" have been removed;\r• Note 6 has been updated; and\r• a new Note 14 has been added.The existing implementations are not affected by these changes, however, existing and future implementations should use the terminology for ATM transfer capabilities described in the new Table A.1/Q.2961.2."
+  content: "This corrigendum modifies the references in 2.2/Q.2961.2 by adding a reference
+    to Recommendation Q.2961.6. Also Table A.1/Q.2961.2 is replaced by a new table,
+    where:\r• the terms \"SBR2/SBR3\" have been removed;\r• Note 6 has been updated;
+    and\r• a new Note 14 has been added.The existing implementations are not affected
+    by these changes, however, existing and future implementations should use the
+    terminology for ATM transfer capabilities described in the new Table A.1/Q.2961.2."
 status:
   stage:
     content: Published

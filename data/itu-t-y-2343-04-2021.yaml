@@ -57,7 +57,18 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.2343 specifies scenarios and capability requirements for programmable log analysis assurance in next generation networks (NGN-PLA). This Recommendation first provides an overview of programmable log analysis in next generation networks. This Recommendation introduces the ecosystem for programmable log analysis in next generation networks, including roles and sub roles such as: log provider of NGN-PLA; log collection and forwarding service provider of NGN-PLA; log analysis service provider of NGN-PLA; log storage service provider of NGN-PLA; and log analysis service customer of NGN-PLA. This Recommendation then describes the requirements of programmable log analysis in next generation networks which are derived from the scenario use cases introduced in Appendix I. Based on the overview and requirements, this Recommendation specifies programmable log analysis capabilities assurance for next generation networks. \r\n"
+  content: "Recommendation ITU-T Y.2343 specifies scenarios and capability requirements
+    for programmable log analysis assurance in next generation networks (NGN-PLA).
+    This Recommendation first provides an overview of programmable log analysis in
+    next generation networks. This Recommendation introduces the ecosystem for programmable
+    log analysis in next generation networks, including roles and sub roles such as:
+    log provider of NGN-PLA; log collection and forwarding service provider of NGN-PLA;
+    log analysis service provider of NGN-PLA; log storage service provider of NGN-PLA;
+    and log analysis service customer of NGN-PLA. This Recommendation then describes
+    the requirements of programmable log analysis in next generation networks which
+    are derived from the scenario use cases introduced in Appendix I. Based on the
+    overview and requirements, this Recommendation specifies programmable log analysis
+    capabilities assurance for next generation networks. \r\n"
 status:
   stage:
     content: Published
@@ -237,7 +248,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

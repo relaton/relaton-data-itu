@@ -56,7 +56,11 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation Y.4480 describes a low power protocol for wide area wireless networks, which is optimized for battery-powered end-devices that may either be mobile or mounted at a fixed location.\r\nNOTE – This protocol is technically equivalent to (and compatible with) the LoRaWAN® Link layer specification protocol [b-LoRaWAN TS001-1.0.4].\r\n"
+  content: "Recommendation Y.4480 describes a low power protocol for wide area wireless
+    networks, which is optimized for battery-powered end-devices that may either be
+    mobile or mounted at a fixed location.\r\nNOTE – This protocol is technically
+    equivalent to (and compatible with) the LoRaWAN® Link layer specification protocol
+    [b-LoRaWAN TS001-1.0.4].\r\n"
 status:
   stage:
     content: Published
@@ -224,7 +228,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

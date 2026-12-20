@@ -56,7 +56,15 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "A smart greenhouse service enables precision farming with the help of Internet of things (IoT) devices (such as sensors and actuators) installed in a smart greenhouse. A smart greenhouse service collects information about both the environment and crop-growth status and then analyses the information to produce an optimal growth model for each crop. With the optimal growth model, a smart greenhouse service can maximize agricultural productivity and improve crop quality. In addition, it can enhance user convenience.\r\n\r\nTo describe a smart greenhouse service framework, Recommendation ITU-T Y.4466 specifies requirements, a reference model, a functional architecture and interfaces for a smart greenhouse service.\r\n"
+  content: "A smart greenhouse service enables precision farming with the help of
+    Internet of things (IoT) devices (such as sensors and actuators) installed in
+    a smart greenhouse. A smart greenhouse service collects information about both
+    the environment and crop-growth status and then analyses the information to produce
+    an optimal growth model for each crop. With the optimal growth model, a smart
+    greenhouse service can maximize agricultural productivity and improve crop quality.
+    In addition, it can enhance user convenience.\r\n\r\nTo describe a smart greenhouse
+    service framework, Recommendation ITU-T Y.4466 specifies requirements, a reference
+    model, a functional architecture and interfaces for a smart greenhouse service.\r\n"
 status:
   stage:
     content: Published
@@ -224,7 +232,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

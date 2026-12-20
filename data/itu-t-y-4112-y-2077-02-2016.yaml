@@ -56,7 +56,11 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.2077 specifies the requirements of the plug and play capability of the Internet of Things (IoT), as a basis for further standardization work related to plug and play aspects in the IoT. \r\n\r\nThe Recommendation at first describes the concept and the purpose of the plug and play capability of the IoT, and then provides the components of this capability as well as its requirements.\r\n"
+  content: "Recommendation ITU-T Y.2077 specifies the requirements of the plug and
+    play capability of the Internet of Things (IoT), as a basis for further standardization
+    work related to plug and play aspects in the IoT. \r\n\r\nThe Recommendation at
+    first describes the concept and the purpose of the plug and play capability of
+    the IoT, and then provides the components of this capability as well as its requirements.\r\n"
 status:
   stage:
     content: Published
@@ -212,7 +216,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

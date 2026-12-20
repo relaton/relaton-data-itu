@@ -57,7 +57,15 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.3811 specifies the functional architecture of quality of service (QoS) assurance for the quantum key distribution networks (QKDNs).\r\nThis Recommendation first provides an overview of the functional architecture of QoS assurance for the QKDN. It then describes the functional architecture of QoS assurance which includes functional entities such as QoS data collection, data processing, data storage, data analytics, QoS anomaly detection and prediction, QoS policy decision making, and enforcement and reporting. Based on the functional entities described in the functional architecture, this Recommendation specifies a basic operational procedure of QoS assurance for the QKDN.\r\n"
+  content: "Recommendation ITU-T Y.3811 specifies the functional architecture of quality
+    of service (QoS) assurance for the quantum key distribution networks (QKDNs).\r\nThis
+    Recommendation first provides an overview of the functional architecture of QoS
+    assurance for the QKDN. It then describes the functional architecture of QoS assurance
+    which includes functional entities such as QoS data collection, data processing,
+    data storage, data analytics, QoS anomaly detection and prediction, QoS policy
+    decision making, and enforcement and reporting. Based on the functional entities
+    described in the functional architecture, this Recommendation specifies a basic
+    operational procedure of QoS assurance for the QKDN.\r\n"
 status:
   stage:
     content: Published
@@ -116,7 +124,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

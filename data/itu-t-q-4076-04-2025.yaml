@@ -56,7 +56,16 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Q.4076 covers the following aspects:\r\n•Application programming interfaces (APIs) invocation framework for testbeds federations reference model defined in Recommendation ITU-T Q.4068;\r\n•Workflow scenario illustration involving a user accessing and using a testbeds federations ecosystem based on the testbeds federation's reference model APIs defined in Recommendation ITU-T Q.4068 and the extensions listed in Recommendation ITUT Q.4077;\r\n•Security framework that should be applied to the testbeds federations reference model in Recommendation ITU-T Q.4068;\r\n•Instantiations of the testbeds federations reference model, and transformation of existing IMT2020/5G related testbeds APIs;\r\n•Key performance indicators (KPIs) specific to testbeds federations.\r\n"
+  content: "Recommendation ITU-T Q.4076 covers the following aspects:\r\n•Application
+    programming interfaces (APIs) invocation framework for testbeds federations reference
+    model defined in Recommendation ITU-T Q.4068;\r\n•Workflow scenario illustration
+    involving a user accessing and using a testbeds federations ecosystem based on
+    the testbeds federation's reference model APIs defined in Recommendation ITU-T
+    Q.4068 and the extensions listed in Recommendation ITUT Q.4077;\r\n•Security framework
+    that should be applied to the testbeds federations reference model in Recommendation
+    ITU-T Q.4068;\r\n•Instantiations of the testbeds federations reference model,
+    and transformation of existing IMT2020/5G related testbeds APIs;\r\n•Key performance
+    indicators (KPIs) specific to testbeds federations.\r\n"
 status:
   stage:
     content: Published

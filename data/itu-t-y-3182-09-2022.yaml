@@ -57,7 +57,16 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.3182 describes an intelligent cost-effective network management and orchestration framework that can cope with the challenges of multi-domain network slicing, while minimizing human intervention towards full automation of slice lifecycle management and runtime operation. \r\nIt addresses the following subjects:\r\n•\tOverview and interoperability requirements of machine learning based multi-domain end-to-end network slice management and orchestration;\r\n•\tFunctional requirements of machine learning based multi-domain end-to-end network slice management and orchestration;\r\n•\tFramework of machine learning based multi-domain end-to-end network slice management and orchestration;\r\n•\tCognitive components for the framework.\r\n"
+  content: "Recommendation ITU-T Y.3182 describes an intelligent cost-effective network
+    management and orchestration framework that can cope with the challenges of multi-domain
+    network slicing, while minimizing human intervention towards full automation of
+    slice lifecycle management and runtime operation. \r\nIt addresses the following
+    subjects:\r\n•\tOverview and interoperability requirements of machine learning
+    based multi-domain end-to-end network slice management and orchestration;\r\n•\tFunctional
+    requirements of machine learning based multi-domain end-to-end network slice management
+    and orchestration;\r\n•\tFramework of machine learning based multi-domain end-to-end
+    network slice management and orchestration;\r\n•\tCognitive components for the
+    framework.\r\n"
 status:
   stage:
     content: Published
@@ -130,7 +139,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

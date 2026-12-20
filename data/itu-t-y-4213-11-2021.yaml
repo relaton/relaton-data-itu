@@ -57,7 +57,19 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.4213 identifies specific IoT requirements for monitoring physical city assets in smart cities. Common requirements of the IoT (Recommendation ITU-T Y.4100), requirements for the interoperability of smart city platforms (Recommendation ITU-T Y.4200) and high-level requirements and reference framework of smart city platforms (Recommendation ITU-T Y.4201) constitute the basis for these specific requirements.\r\nBased on the identified requirements, a capability framework of a city asset monitoring system is provided, composed of city asset monitoring device capabilities, network connectivity management capability, IoT device management capabilities, identifier management capabilities and city asset monitoring service capabilities.\r\nThe requirements and capabilities only address technical aspects of the IoT-enabled city infrastructure, but the analysis of specific city assets is beyond the scope of this Recommendation. Other aspects, including regulatory and economic ones, are also out of the scope of this Recommendation.\r\n"
+  content: "Recommendation ITU-T Y.4213 identifies specific IoT requirements for monitoring
+    physical city assets in smart cities. Common requirements of the IoT (Recommendation
+    ITU-T Y.4100), requirements for the interoperability of smart city platforms (Recommendation
+    ITU-T Y.4200) and high-level requirements and reference framework of smart city
+    platforms (Recommendation ITU-T Y.4201) constitute the basis for these specific
+    requirements.\r\nBased on the identified requirements, a capability framework
+    of a city asset monitoring system is provided, composed of city asset monitoring
+    device capabilities, network connectivity management capability, IoT device management
+    capabilities, identifier management capabilities and city asset monitoring service
+    capabilities.\r\nThe requirements and capabilities only address technical aspects
+    of the IoT-enabled city infrastructure, but the analysis of specific city assets
+    is beyond the scope of this Recommendation. Other aspects, including regulatory
+    and economic ones, are also out of the scope of this Recommendation.\r\n"
 status:
   stage:
     content: Published
@@ -203,7 +215,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

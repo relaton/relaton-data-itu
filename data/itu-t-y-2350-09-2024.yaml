@@ -57,7 +57,15 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendations ITU-T Y.2320 and ITU-T Y.2321 provide requirements and architecture for the virtualization of control network entities in next generation network evolution (NGNe). The container-based network entity, making full use of the advantages of cloud native technology and realizing the rapid construction, operation and elastic expansion of telecommunication networks, can evolve the next generation network (NGN) furthermore. \r\nRecommendation ITU-T Y.2350 provides the requirements of container-based network entities, requirements of container-based network entities management system, and requirements of infrastructures of NGNe to support container-based network entities.\r\n"
+  content: "Recommendations ITU-T Y.2320 and ITU-T Y.2321 provide requirements and
+    architecture for the virtualization of control network entities in next generation
+    network evolution (NGNe). The container-based network entity, making full use
+    of the advantages of cloud native technology and realizing the rapid construction,
+    operation and elastic expansion of telecommunication networks, can evolve the
+    next generation network (NGN) furthermore. \r\nRecommendation ITU-T Y.2350 provides
+    the requirements of container-based network entities, requirements of container-based
+    network entities management system, and requirements of infrastructures of NGNe
+    to support container-based network entities.\r\n"
 status:
   stage:
     content: Published
@@ -237,7 +245,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

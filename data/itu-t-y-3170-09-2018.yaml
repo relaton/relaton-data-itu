@@ -57,7 +57,17 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "This recommendation specifies requirements of machine learning based QoS assurance for the international mobile telecommunications 2020 (IMT-2020) network. \r\n\r\nThis recommendation first provides an overview of machine learning based QoS assurance for IMT-2020 network. It includes overview of capabilities for QoS anomaly detection and prediction using machine learning. It then describes a functional model of machine learning based QoS assurance which includes functional components such as QoS data collection, data pre-processing, data storage, modelling and training, QoS anomaly detection and prediction, QoS policy decision making, enforcement and reporting. Based on the capabilities and functionalities described in the functional model, this recommendation specifies the high level requirements and functional requirements of machine learning based QoS assurance for IMT-2020 network.\r\n"
+  content: "This recommendation specifies requirements of machine learning based QoS
+    assurance for the international mobile telecommunications 2020 (IMT-2020) network.
+    \r\n\r\nThis recommendation first provides an overview of machine learning based
+    QoS assurance for IMT-2020 network. It includes overview of capabilities for QoS
+    anomaly detection and prediction using machine learning. It then describes a functional
+    model of machine learning based QoS assurance which includes functional components
+    such as QoS data collection, data pre-processing, data storage, modelling and
+    training, QoS anomaly detection and prediction, QoS policy decision making, enforcement
+    and reporting. Based on the capabilities and functionalities described in the
+    functional model, this recommendation specifies the high level requirements and
+    functional requirements of machine learning based QoS assurance for IMT-2020 network.\r\n"
 status:
   stage:
     content: Published
@@ -141,7 +151,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

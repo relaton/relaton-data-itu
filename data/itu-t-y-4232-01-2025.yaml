@@ -57,7 +57,15 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.4232 presents common and specific requirements and capabilities for IoT infrastructures. The roadside traffic perception system (RTPS), is a system composed of Internet of things (IoT) infrastructures, including sensing devices, cloud facilities, intelligent traffic lights and smart traffic signs. By utilizing IoT technologies, the roadside traffic perception system can enhance traffic safety and efficiency with the capabilities of its components.  \r\nTo enhance traffic safety and efficiency, IoT infrastructures in the RTPS need to collaborate using IoT technologies. Use cases of the RTPS are also given in the appendix.\r\n"
+  content: "Recommendation ITU-T Y.4232 presents common and specific requirements
+    and capabilities for IoT infrastructures. The roadside traffic perception system
+    (RTPS), is a system composed of Internet of things (IoT) infrastructures, including
+    sensing devices, cloud facilities, intelligent traffic lights and smart traffic
+    signs. By utilizing IoT technologies, the roadside traffic perception system can
+    enhance traffic safety and efficiency with the capabilities of its components.
+    \ \r\nTo enhance traffic safety and efficiency, IoT infrastructures in the RTPS
+    need to collaborate using IoT technologies. Use cases of the RTPS are also given
+    in the appendix.\r\n"
 status:
   stage:
     content: Published
@@ -203,7 +211,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

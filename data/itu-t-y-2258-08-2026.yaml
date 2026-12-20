@@ -57,7 +57,14 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "The intelligent device management service based on augmented reality (AR) in future networks is critical for enhancing the efficiency and accuracy of device operation and maintenance. Recommendation ITU-T Y.2258 specifies a service model that enables device operators to perform inspection, configuration, and troubleshooting, as well as other management tasks with the support of AR and artificial intelligence (AI). This Recommendation includes the overall concept of the service model, service requirements, a reference model, network requirements for supporting the service model, and service workflow.\r\n"
+  content: "The intelligent device management service based on augmented reality (AR)
+    in future networks is critical for enhancing the efficiency and accuracy of device
+    operation and maintenance. Recommendation ITU-T Y.2258 specifies a service model
+    that enables device operators to perform inspection, configuration, and troubleshooting,
+    as well as other management tasks with the support of AR and artificial intelligence
+    (AI). This Recommendation includes the overall concept of the service model, service
+    requirements, a reference model, network requirements for supporting the service
+    model, and service workflow.\r\n"
 status:
   stage:
     content: Published
@@ -291,7 +298,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

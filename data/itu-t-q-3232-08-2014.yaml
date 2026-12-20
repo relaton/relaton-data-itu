@@ -58,7 +58,14 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Q.3232 specifies the protocol for the interface between the transport location management physical entity (TLM-PE) and the transport authentication and authorization physical entity (TAA-PE) of the network attachment control entity (NACE). The Nc interface allows the TLM\x1ePE to register the association between a subscriber and the corresponding preferences regarding the privacy of location information provided by the TAA-PE. Reference point Nc is also used to register transport resource subscription information. The TLM-PE may retrieve the transport resource subscription information from the TAA-PE."
+  content: "Recommendation ITU-T Q.3232 specifies the protocol for the interface between
+    the transport location management physical entity (TLM-PE) and the transport authentication
+    and authorization physical entity (TAA-PE) of the network attachment control entity
+    (NACE). The Nc interface allows the TLM\x1EPE to register the association between
+    a subscriber and the corresponding preferences regarding the privacy of location
+    information provided by the TAA-PE. Reference point Nc is also used to register
+    transport resource subscription information. The TLM-PE may retrieve the transport
+    resource subscription information from the TAA-PE."
 status:
   stage:
     content: Published

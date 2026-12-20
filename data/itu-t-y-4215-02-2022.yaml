@@ -57,7 +57,13 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.4215 describes the use cases, requirements and capabilities of unmanned aircraft systems (UASs) for the Internet of things (IoT).\r\nAccording to different wireless communication scenarios, the use cases are classified into four categories: UAS-aided offloading, UAS-aided emergency response, UAS-aided relaying and UAS aided information dissemination and data collection.\r\nCommon and specific requirements and capabilities of UASs for IoT support of the different use cases are described in this Recommendation.\r\n"
+  content: "Recommendation ITU-T Y.4215 describes the use cases, requirements and
+    capabilities of unmanned aircraft systems (UASs) for the Internet of things (IoT).\r\nAccording
+    to different wireless communication scenarios, the use cases are classified into
+    four categories: UAS-aided offloading, UAS-aided emergency response, UAS-aided
+    relaying and UAS aided information dissemination and data collection.\r\nCommon
+    and specific requirements and capabilities of UASs for IoT support of the different
+    use cases are described in this Recommendation.\r\n"
 status:
   stage:
     content: Published
@@ -203,7 +209,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

@@ -57,7 +57,16 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Blockchain is an emerging technology, its most important characteristics are traceable, un-erasable, immutable, and time-stamped. It is able to efficiently ensure integrity, authenticity, and auditability for all transactions. Blockchain has important impacts and benefits for data exchange and sharing in support of Internet of things (IoT) and smart cities and communities (SC&C). In most of the IoT and SC&C scenarios, it is necessary to ensure data processing, circulation, sharing and management for all trust operations. Blockchain technologies can meet these needs.\r\nRecommendation ITU-T Y.4560 specifies the requirements, functional models, a platform, and deployment modes of blockchain-based data exchange and sharing for supporting IoT and SC&C."
+  content: "Blockchain is an emerging technology, its most important characteristics
+    are traceable, un-erasable, immutable, and time-stamped. It is able to efficiently
+    ensure integrity, authenticity, and auditability for all transactions. Blockchain
+    has important impacts and benefits for data exchange and sharing in support of
+    Internet of things (IoT) and smart cities and communities (SC&C). In most of the
+    IoT and SC&C scenarios, it is necessary to ensure data processing, circulation,
+    sharing and management for all trust operations. Blockchain technologies can meet
+    these needs.\r\nRecommendation ITU-T Y.4560 specifies the requirements, functional
+    models, a platform, and deployment modes of blockchain-based data exchange and
+    sharing for supporting IoT and SC&C."
 status:
   stage:
     content: Withdrawal
@@ -224,7 +233,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

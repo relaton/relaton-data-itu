@@ -57,7 +57,16 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "The metaverse is a vast virtual space made up of many distinct virtual worlds, each with its own purpose and characteristics. Among them, there is a type of virtual world that incorporates digital twins acting as an interface bridging the virtual and physical worlds, enabling two-way interaction between virtual objects and their physical counterparts. This allows information from physical objects to synchronize with their virtual versions. Conversely, controlling virtual objects can affect the physical ones. By analysing service scenarios, key requirements can be identified, which serve as the basis for developing an integration reference model.\r\nRecommendation ITU-T Y.4239 defines a reference model for integrating virtual and physical worlds through digital twins in the metaverse.\r\n"
+  content: "The metaverse is a vast virtual space made up of many distinct virtual
+    worlds, each with its own purpose and characteristics. Among them, there is a
+    type of virtual world that incorporates digital twins acting as an interface bridging
+    the virtual and physical worlds, enabling two-way interaction between virtual
+    objects and their physical counterparts. This allows information from physical
+    objects to synchronize with their virtual versions. Conversely, controlling virtual
+    objects can affect the physical ones. By analysing service scenarios, key requirements
+    can be identified, which serve as the basis for developing an integration reference
+    model.\r\nRecommendation ITU-T Y.4239 defines a reference model for integrating
+    virtual and physical worlds through digital twins in the metaverse.\r\n"
 status:
   stage:
     content: Published
@@ -203,7 +212,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

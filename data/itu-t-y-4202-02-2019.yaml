@@ -56,7 +56,15 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.4202 defines a framework for wireless power transmission (WPT) application service by describing concept, functional model, requirements, basic service flows and use cases. Wireless power transmission is a technology to transmit electric power wirelessly.\r\nApplications using WPT technology are expanding to mobile and portable devices, home appliances and office equipment, and electric vehicles. In particular, WPT technology is useful in providing electric power to the Internet of things (IoT) devices in constrained environments. The WPT application service is an application service to realize various types of WPT charging for devices capable of receiving electric power wirelessly."
+  content: "Recommendation ITU-T Y.4202 defines a framework for wireless power transmission
+    (WPT) application service by describing concept, functional model, requirements,
+    basic service flows and use cases. Wireless power transmission is a technology
+    to transmit electric power wirelessly.\r\nApplications using WPT technology are
+    expanding to mobile and portable devices, home appliances and office equipment,
+    and electric vehicles. In particular, WPT technology is useful in providing electric
+    power to the Internet of things (IoT) devices in constrained environments. The
+    WPT application service is an application service to realize various types of
+    WPT charging for devices capable of receiving electric power wirelessly."
 status:
   stage:
     content: Published
@@ -202,7 +210,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

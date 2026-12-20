@@ -57,7 +57,14 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.2320 provides requirements for virtualization of control network entities (VCN) in next generation network (NGN) evolution. The support of virtualization capabilities in NGN evolution – i.e., the application of virtualization techniques to NGN – enables a virtualized running environment (for control network entities) in NGN evolution.\r\n\r\nThe requirements provided in this Recommendation include the requirements of virtual infrastructures, virtualized network entities, and VCN management systems.\r\n\r\nThese requirements are built upon the virtualization scenarios provided in the appendix."
+  content: "Recommendation ITU-T Y.2320 provides requirements for virtualization of
+    control network entities (VCN) in next generation network (NGN) evolution. The
+    support of virtualization capabilities in NGN evolution – i.e., the application
+    of virtualization techniques to NGN – enables a virtualized running environment
+    (for control network entities) in NGN evolution.\r\n\r\nThe requirements provided
+    in this Recommendation include the requirements of virtual infrastructures, virtualized
+    network entities, and VCN management systems.\r\n\r\nThese requirements are built
+    upon the virtualization scenarios provided in the appendix."
 status:
   stage:
     content: Published
@@ -237,7 +244,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

@@ -56,7 +56,14 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.4499 specifies a framework for urban infrastructure monitoring based on crowdsourcing, including requirements, functional architecture, common procedures, as well as security and privacy considerations.\r\nUrban infrastructure includes the physical facilities and systems that a city must have for its operation and development. It has the characteristics of large quantity, wide distribution and high management difficulty. Crowdsourcing is the practice of engaging a group of people for a common goal. It can provide a scalable and financially viable way to monitor urban infrastructure.\r\n"
+  content: "Recommendation ITU-T Y.4499 specifies a framework for urban infrastructure
+    monitoring based on crowdsourcing, including requirements, functional architecture,
+    common procedures, as well as security and privacy considerations.\r\nUrban infrastructure
+    includes the physical facilities and systems that a city must have for its operation
+    and development. It has the characteristics of large quantity, wide distribution
+    and high management difficulty. Crowdsourcing is the practice of engaging a group
+    of people for a common goal. It can provide a scalable and financially viable
+    way to monitor urban infrastructure.\r\n"
 status:
   stage:
     content: Published
@@ -224,7 +231,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

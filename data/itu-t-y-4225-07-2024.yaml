@@ -57,7 +57,17 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.4225 specifies the requirements and capability framework of digital twin for intelligent transport system.\r\nDigital twin (DT) for intelligent transport system (ITS) can provide a digital representation of the physical transportation world. With meaningful and full-scale understanding of historical, real-time, and statistical traffic related data in digital twin for intelligent transport system (DT-ITS), the awareness of physical transportation is significantly enhanced, problems of transportation system can be discovered in advance, various traffic situations can be simulated, different long term, medium, short term strategies can be properly decided, and a lot of applications supported by intelligent transport systems can be better provided and be more intelligent.\r\n"
+  content: "Recommendation ITU-T Y.4225 specifies the requirements and capability
+    framework of digital twin for intelligent transport system.\r\nDigital twin (DT)
+    for intelligent transport system (ITS) can provide a digital representation of
+    the physical transportation world. With meaningful and full-scale understanding
+    of historical, real-time, and statistical traffic related data in digital twin
+    for intelligent transport system (DT-ITS), the awareness of physical transportation
+    is significantly enhanced, problems of transportation system can be discovered
+    in advance, various traffic situations can be simulated, different long term,
+    medium, short term strategies can be properly decided, and a lot of applications
+    supported by intelligent transport systems can be better provided and be more
+    intelligent.\r\n"
 status:
   stage:
     content: Published
@@ -203,7 +213,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

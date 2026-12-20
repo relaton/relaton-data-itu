@@ -57,7 +57,14 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.3328 specifies the requirements and the functional framework of information-centric networking (ICN) enabled user plane in networks beyond IMT-2020. It specifies the detailed requirements from both service and functional perspectives. \r\nThe proposed framework, which is built upon the IMT-2020 framework defined in Recommendation ITU-T Y.3102, introduces enhanced functionalities in both user plane and control plane. These enhancements enable the user plane to leverage ICN networking capabilities and to improve the forwarding performance of user plane.\r\n"
+  content: "Recommendation ITU-T Y.3328 specifies the requirements and the functional
+    framework of information-centric networking (ICN) enabled user plane in networks
+    beyond IMT-2020. It specifies the detailed requirements from both service and
+    functional perspectives. \r\nThe proposed framework, which is built upon the IMT-2020
+    framework defined in Recommendation ITU-T Y.3102, introduces enhanced functionalities
+    in both user plane and control plane. These enhancements enable the user plane
+    to leverage ICN networking capabilities and to improve the forwarding performance
+    of user plane.\r\n"
 status:
   stage:
     content: Published
@@ -108,7 +115,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

@@ -57,7 +57,15 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Q.4047 specifies the interoperability testing between software-defined networking (SDN) and hypervisor-based computing virtualization. This Recommendation introduces the framework for interoperability between SDN and hypervisor-based computing virtualization, which includes the target areas, components and interoperability in different scenarios. The corresponding requirements and the data model framework which should be considered during the interoperability testing between SDN and hypervisor-based computing virtualization are then presented. Test cases of interoperability testing between SDN and hypervisor-based computing virtualization are provided in Appendix I, which describe the involved test procedures.\r\n"
+  content: "Recommendation ITU-T Q.4047 specifies the interoperability testing between
+    software-defined networking (SDN) and hypervisor-based computing virtualization.
+    This Recommendation introduces the framework for interoperability between SDN
+    and hypervisor-based computing virtualization, which includes the target areas,
+    components and interoperability in different scenarios. The corresponding requirements
+    and the data model framework which should be considered during the interoperability
+    testing between SDN and hypervisor-based computing virtualization are then presented.
+    Test cases of interoperability testing between SDN and hypervisor-based computing
+    virtualization are provided in Appendix I, which describe the involved test procedures.\r\n"
 status:
   stage:
     content: Published

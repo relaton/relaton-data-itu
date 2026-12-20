@@ -57,7 +57,13 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.4236 presents an overview, and specifies the requirements, of a real-time event monitoring and integrated management (EMM) platform. The EMM platform is a smart city platform (SCP) (see Recommendation ITU-T Y.4201). The platform is particularly designed to allow internal and external city authorities to make informed decisions and respond promptly to events that may arise in a city through real-time monitoring, ultimately improving the efficiency of providing city services to citizens. \r\n"
+  content: "Recommendation ITU-T Y.4236 presents an overview, and specifies the requirements,
+    of a real-time event monitoring and integrated management (EMM) platform. The
+    EMM platform is a smart city platform (SCP) (see Recommendation ITU-T Y.4201).
+    The platform is particularly designed to allow internal and external city authorities
+    to make informed decisions and respond promptly to events that may arise in a
+    city through real-time monitoring, ultimately improving the efficiency of providing
+    city services to citizens. \r\n"
 status:
   stage:
     content: Published
@@ -203,7 +209,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

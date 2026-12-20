@@ -57,7 +57,14 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "There is a need to propose a warning system for power supply facilities (PSF). The early warning system of power supply facilities based on Internet of things (IoT) technology can obtain the real-time status parameters of power equipment and realize equipment status prediction and fault early warning through the status assessment and early warning model. It can improve the operational economy of assets and ensure the reliability of power supply. \r\nRecommendation ITU-T Y.4507 provides the functional architecture of a power supply facility warning system (PSFWS), use cases and data flows.\r\n"
+  content: "There is a need to propose a warning system for power supply facilities
+    (PSF). The early warning system of power supply facilities based on Internet of
+    things (IoT) technology can obtain the real-time status parameters of power equipment
+    and realize equipment status prediction and fault early warning through the status
+    assessment and early warning model. It can improve the operational economy of
+    assets and ensure the reliability of power supply. \r\nRecommendation ITU-T Y.4507
+    provides the functional architecture of a power supply facility warning system
+    (PSFWS), use cases and data flows.\r\n"
 status:
   stage:
     content: Published
@@ -203,7 +210,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

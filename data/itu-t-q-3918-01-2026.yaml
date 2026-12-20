@@ -57,7 +57,17 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Current network monitoring relies on numerous parameters configured based on the experience of administrators. It suffers from redundant information, overlooked intrinsic relationships between parameters and fragmentation caused by open system interconnection (OSI) layer divisions, leading to inefficiencies. In multi-modality communication networks, this approach faces further challenges, including unique service characteristics, rapid emergence of new services and poor adaptability of existing parameter schemes. Generating a minimum monitoring parameter set with precise non-redundant information is thus necessary to maximize manpower savings and operational efficiency. \r\nRecommendation ITU-T Q.3918 provides the requirements and reference model of minimum monitoring parameter set generation for multi-modality communication services.\r\n"
+  content: "Current network monitoring relies on numerous parameters configured based
+    on the experience of administrators. It suffers from redundant information, overlooked
+    intrinsic relationships between parameters and fragmentation caused by open system
+    interconnection (OSI) layer divisions, leading to inefficiencies. In multi-modality
+    communication networks, this approach faces further challenges, including unique
+    service characteristics, rapid emergence of new services and poor adaptability
+    of existing parameter schemes. Generating a minimum monitoring parameter set with
+    precise non-redundant information is thus necessary to maximize manpower savings
+    and operational efficiency. \r\nRecommendation ITU-T Q.3918 provides the requirements
+    and reference model of minimum monitoring parameter set generation for multi-modality
+    communication services.\r\n"
 status:
   stage:
     content: Published

@@ -57,7 +57,15 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Data analysis technologies can develop Internet of things-based smart greenhouse services more intelligently. To enable these services, a huge size of data related to environmental condition as well as farm configuration is required to be analysed; to enable the data to be well analysed, a well-defined data management system that has the functionalities of data collection, data storage, data disposal, data process and data use is required.\r\nRecommendation ITU-T Y.4606 defines requirements and functional model of a data management system from the perspective of a smart greenhouse service. The general requirements and functional model of the data management system are not under the scope of this Recommendation.\r\n"
+  content: "Data analysis technologies can develop Internet of things-based smart
+    greenhouse services more intelligently. To enable these services, a huge size
+    of data related to environmental condition as well as farm configuration is required
+    to be analysed; to enable the data to be well analysed, a well-defined data management
+    system that has the functionalities of data collection, data storage, data disposal,
+    data process and data use is required.\r\nRecommendation ITU-T Y.4606 defines
+    requirements and functional model of a data management system from the perspective
+    of a smart greenhouse service. The general requirements and functional model of
+    the data management system are not under the scope of this Recommendation.\r\n"
 status:
   stage:
     content: Published
@@ -213,7 +221,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

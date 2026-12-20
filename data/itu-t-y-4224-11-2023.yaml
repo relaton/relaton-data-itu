@@ -56,7 +56,25 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "A digital twin is the digital representation of an object of interest with data connections that enable convergence between the physical and digital states at an appropriate rate of synchronization. Also, a digital twin has the capabilities of connection, integration, analysis, simulation, visualization, optimization and provides an integrated view throughout the life-cycle of the objects of interest. The digital twin can provide real-time monitoring and proactive control, predictive maintenance by data analytics, cost and downtime reduction, and so on. Due to these benefits, various industries have adopted the digital twin technology. \r\nThe smart cities and communities may have many kinds of cross domain problems, such as manufacturing, transportation, energy and safety, and it is difficult to resolve these problems by individual digital twins. To solve them, the digital twins in various domains can be federated. \r\nThe federated digital twins collect and analyse the information from various domains, provide the solution for the problems, and simulate the effects. For this, some components and functions are needed to support for digital twin federation. First, registration of information for each digital twin is performed. And the discovery, connection, and utilization for the adequate digital twins are carried out for digital twin federation. \r\nRecommendation ITU-T Y.4224 defines the requirements for digital twin federation.\r\n"
+  content: "A digital twin is the digital representation of an object of interest
+    with data connections that enable convergence between the physical and digital
+    states at an appropriate rate of synchronization. Also, a digital twin has the
+    capabilities of connection, integration, analysis, simulation, visualization,
+    optimization and provides an integrated view throughout the life-cycle of the
+    objects of interest. The digital twin can provide real-time monitoring and proactive
+    control, predictive maintenance by data analytics, cost and downtime reduction,
+    and so on. Due to these benefits, various industries have adopted the digital
+    twin technology. \r\nThe smart cities and communities may have many kinds of cross
+    domain problems, such as manufacturing, transportation, energy and safety, and
+    it is difficult to resolve these problems by individual digital twins. To solve
+    them, the digital twins in various domains can be federated. \r\nThe federated
+    digital twins collect and analyse the information from various domains, provide
+    the solution for the problems, and simulate the effects. For this, some components
+    and functions are needed to support for digital twin federation. First, registration
+    of information for each digital twin is performed. And the discovery, connection,
+    and utilization for the adequate digital twins are carried out for digital twin
+    federation. \r\nRecommendation ITU-T Y.4224 defines the requirements for digital
+    twin federation.\r\n"
 status:
   stage:
     content: Published
@@ -202,7 +220,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

@@ -56,7 +56,12 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "The objective of Recommendation ITU-T Y.2028 is to describe intelligent access selection mechanisms in multi-connection. Scenarios, requirements, considerations and solutions on security, as well as pricing aspects are also covered.\r\nIn a multi-connection environment, intelligent access selection is a mechanism for the network and/or mobile device to select the preferred network access based on a set of selection criteria (e.g., service type, bandwidth).\r\n"
+  content: "The objective of Recommendation ITU-T Y.2028 is to describe intelligent
+    access selection mechanisms in multi-connection. Scenarios, requirements, considerations
+    and solutions on security, as well as pricing aspects are also covered.\r\nIn
+    a multi-connection environment, intelligent access selection is a mechanism for
+    the network and/or mobile device to select the preferred network access based
+    on a set of selection criteria (e.g., service type, bandwidth).\r\n"
 status:
   stage:
     content: Published
@@ -236,7 +241,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

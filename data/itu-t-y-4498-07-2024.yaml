@@ -56,7 +56,19 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.4498 specifies requirements and architectural models for city-level energy management that facilitates data exchange, sharing and analytics among buildings in smart cities. Recommendation ITU-T Y.4498 also provides use cases to support energy planning, management and energy data sharing through city energy services for smart sustainable cities.\r\nAs the sector accounts for a significant portion of total energy consumption, efforts are being made to increase energy efficiency in the built environment through smart solutions in homes, office and commercial premises, and factories. To effectively support energy efficiency in smart cities, it is crucial to have city-level data sharing and analytics for services and intelligent applications. This allows information to be shared among buildings with different consumption patterns or renewable production to increase energy efficiency. To enable city-level data sharing and analytics, standardized specifications for energy data types and exchange methods are essential.\r\n"
+  content: "Recommendation ITU-T Y.4498 specifies requirements and architectural models
+    for city-level energy management that facilitates data exchange, sharing and analytics
+    among buildings in smart cities. Recommendation ITU-T Y.4498 also provides use
+    cases to support energy planning, management and energy data sharing through city
+    energy services for smart sustainable cities.\r\nAs the sector accounts for a
+    significant portion of total energy consumption, efforts are being made to increase
+    energy efficiency in the built environment through smart solutions in homes, office
+    and commercial premises, and factories. To effectively support energy efficiency
+    in smart cities, it is crucial to have city-level data sharing and analytics for
+    services and intelligent applications. This allows information to be shared among
+    buildings with different consumption patterns or renewable production to increase
+    energy efficiency. To enable city-level data sharing and analytics, standardized
+    specifications for energy data types and exchange methods are essential.\r\n"
 status:
   stage:
     content: Published
@@ -224,7 +236,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

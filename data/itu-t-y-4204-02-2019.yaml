@@ -57,7 +57,15 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.4204 provides accessibility requirements specific to Internet of things (IoT) applications and services.\r\nBenefits of accessible IoT applications and services are addressed, and accessibility requirements for IoT applications and services for persons with disabilities, persons with age‑related disabilities and those with specific needs to utilize IoT applications and services, are specified. Some use cases are also provided in Appendix I to illustrate the need for IoT accessibility.\r\nThis Recommendation complements existing Recommendations specifically defined for certain platforms in case such platforms are applied in the IoT context."
+  content: "Recommendation ITU-T Y.4204 provides accessibility requirements specific
+    to Internet of things (IoT) applications and services.\r\nBenefits of accessible
+    IoT applications and services are addressed, and accessibility requirements for
+    IoT applications and services for persons with disabilities, persons with age‑related
+    disabilities and those with specific needs to utilize IoT applications and services,
+    are specified. Some use cases are also provided in Appendix I to illustrate the
+    need for IoT accessibility.\r\nThis Recommendation complements existing Recommendations
+    specifically defined for certain platforms in case such platforms are applied
+    in the IoT context."
 status:
   stage:
     content: Published
@@ -203,7 +211,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

@@ -57,7 +57,15 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "As a novel technology of IMT-2020 network and beyond, network slicing allows the creation of multiple virtual networks on top of a shared physical infrastructure and meets diverse needs of users and applications. Meanwhile, artificial intelligence (AI) makes it intelligent especially by empowering network slice management and orchestration.\r\nRecommendation ITU-T Y.3162 aims to evaluate the intelligence level for network slice management and orchestration in IMT-2020 network and beyond and mainly covers the following aspects: overview, intelligence level definition, evaluation methods, framework and procedures of intelligent network slice management and orchestration.\r\n"
+  content: "As a novel technology of IMT-2020 network and beyond, network slicing
+    allows the creation of multiple virtual networks on top of a shared physical infrastructure
+    and meets diverse needs of users and applications. Meanwhile, artificial intelligence
+    (AI) makes it intelligent especially by empowering network slice management and
+    orchestration.\r\nRecommendation ITU-T Y.3162 aims to evaluate the intelligence
+    level for network slice management and orchestration in IMT-2020 network and beyond
+    and mainly covers the following aspects: overview, intelligence level definition,
+    evaluation methods, framework and procedures of intelligent network slice management
+    and orchestration.\r\n"
 status:
   stage:
     content: Published
@@ -138,7 +146,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

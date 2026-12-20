@@ -57,7 +57,13 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.4235 specifies the requirements of the Internet of things (IoT)-based power grid communication network. The IoT-based power grid communication network provides bidirectional data interaction in all phases of power grid operations, including electric power generation, transmission, distribution and consumption. It is an effective means to achieve comprehensive awareness of power grid status and to enable human-computer interaction and ubiquitous access to the IoT devices of the power grid.\r\n"
+  content: "Recommendation ITU-T Y.4235 specifies the requirements of the Internet
+    of things (IoT)-based power grid communication network. The IoT-based power grid
+    communication network provides bidirectional data interaction in all phases of
+    power grid operations, including electric power generation, transmission, distribution
+    and consumption. It is an effective means to achieve comprehensive awareness of
+    power grid status and to enable human-computer interaction and ubiquitous access
+    to the IoT devices of the power grid.\r\n"
 status:
   stage:
     content: Published
@@ -203,7 +209,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

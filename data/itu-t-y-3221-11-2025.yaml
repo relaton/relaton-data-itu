@@ -57,7 +57,13 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.3221 specifies the requirements, architecture, information flows and security considerations of local data switching for fixed, mobile and satellite convergence (FMSC) in the context of IMT-2020 networks and beyond. Local data switching is a capability that enables the routing and processing of user data traffic locally for users accessing the network. FMSC is the capability that provides services and applications to end users regardless of the fixed, mobile or satellite access technologies being used. \r\n"
+  content: "Recommendation ITU-T Y.3221 specifies the requirements, architecture,
+    information flows and security considerations of local data switching for fixed,
+    mobile and satellite convergence (FMSC) in the context of IMT-2020 networks and
+    beyond. Local data switching is a capability that enables the routing and processing
+    of user data traffic locally for users accessing the network. FMSC is the capability
+    that provides services and applications to end users regardless of the fixed,
+    mobile or satellite access technologies being used. \r\n"
 status:
   stage:
     content: Published
@@ -108,7 +114,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

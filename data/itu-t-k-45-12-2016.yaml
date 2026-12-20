@@ -57,7 +57,16 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T K.45 specifies resistibility requirements and test procedures for telecommunication equipment installed between telecommunication centres and between a telecommunication centre and the customer's premises.\r\nOvervoltages or overcurrents covered by this Recommendation include surges due to lightning on or near the line plant, short-term induction from adjacent a.c. power lines or railway systems, earth potential rise due to power faults, direct contact between telecommunication lines and power lines and electrostatic discharges.\r\nMajor changes compared with the 2013 version of this Recommendation include:\r\n•\tadding test requirements for UTPE Ethernet;\r\n•\tadding test requirements for STPE Ethernet;\r\n•\tadding test requirements for PoE;\r\n•\tadding STPE shield testing."
+  content: "Recommendation ITU-T K.45 specifies resistibility requirements and test
+    procedures for telecommunication equipment installed between telecommunication
+    centres and between a telecommunication centre and the customer's premises.\r\nOvervoltages
+    or overcurrents covered by this Recommendation include surges due to lightning
+    on or near the line plant, short-term induction from adjacent a.c. power lines
+    or railway systems, earth potential rise due to power faults, direct contact between
+    telecommunication lines and power lines and electrostatic discharges.\r\nMajor
+    changes compared with the 2013 version of this Recommendation include:\r\n•\tadding
+    test requirements for UTPE Ethernet;\r\n•\tadding test requirements for STPE Ethernet;\r\n•\tadding
+    test requirements for PoE;\r\n•\tadding STPE shield testing."
 status:
   stage:
     content: Withdrawal

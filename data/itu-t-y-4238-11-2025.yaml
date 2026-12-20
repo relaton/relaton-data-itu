@@ -57,7 +57,17 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "The metaverse is a vast virtual environment composed of numerous distinct virtual worlds, each designed for specific purposes and characterized by unique features. Among these virtual worlds, there are certain virtual worlds that incorporate digital twins, virtual representations of physical entities that act as interfaces between the physical and virtual domains. These digital twins enable bidirectional interactions, allowing information from physical objects to be transmitted to their virtual counterparts, thereby achieving synchronization. Conversely, actions performed on virtual objects can influence or control the corresponding physical objects.\r\nRecommendation ITU-T Y.4238 explores service scenarios and defines the requirements for integrating virtual and physical worlds through digital twins in the metaverse.\r\n"
+  content: "The metaverse is a vast virtual environment composed of numerous distinct
+    virtual worlds, each designed for specific purposes and characterized by unique
+    features. Among these virtual worlds, there are certain virtual worlds that incorporate
+    digital twins, virtual representations of physical entities that act as interfaces
+    between the physical and virtual domains. These digital twins enable bidirectional
+    interactions, allowing information from physical objects to be transmitted to
+    their virtual counterparts, thereby achieving synchronization. Conversely, actions
+    performed on virtual objects can influence or control the corresponding physical
+    objects.\r\nRecommendation ITU-T Y.4238 explores service scenarios and defines
+    the requirements for integrating virtual and physical worlds through digital twins
+    in the metaverse.\r\n"
 status:
   stage:
     content: Published
@@ -203,7 +213,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

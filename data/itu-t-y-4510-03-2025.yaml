@@ -56,7 +56,18 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.4510 introduces the smart power bank rental (SPBR) service and specifies its functional requirements and functional architecture framework to provide guidance for device manufacturers and service providers when developing SPBR equipment and services.\r\nWith the adoption of Internet of things (IoT) technology, a smart power bank rental (SPBR) service can satisfy the on-the-go charging needs for people, improve service efficiency, and provide real-time service monitoring and management for service providers.\r\nRelevant products of an SPBR service have emerged and developed on a certain scale in several countries and regions. Lack of standards might cause deviating capabilities and uneven performance of the service, which can lead to inconsistent service experience and limit vendors' ability to meet rising demands across the globe, thus affecting the market acceptance of this service.\r\n\r\n"
+  content: "Recommendation ITU-T Y.4510 introduces the smart power bank rental (SPBR)
+    service and specifies its functional requirements and functional architecture
+    framework to provide guidance for device manufacturers and service providers when
+    developing SPBR equipment and services.\r\nWith the adoption of Internet of things
+    (IoT) technology, a smart power bank rental (SPBR) service can satisfy the on-the-go
+    charging needs for people, improve service efficiency, and provide real-time service
+    monitoring and management for service providers.\r\nRelevant products of an SPBR
+    service have emerged and developed on a certain scale in several countries and
+    regions. Lack of standards might cause deviating capabilities and uneven performance
+    of the service, which can lead to inconsistent service experience and limit vendors'
+    ability to meet rising demands across the globe, thus affecting the market acceptance
+    of this service.\r\n\r\n"
 status:
   stage:
     content: Published
@@ -202,7 +213,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

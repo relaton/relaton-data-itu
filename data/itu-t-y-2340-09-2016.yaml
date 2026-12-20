@@ -56,7 +56,14 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "This Recommendation provides an overview of Next Generation Network (NGN) evolution phase 1. \r\n\r\nNGN evolution phase 1 supports enhanced capabilities based on NGN capability set 2 per [ITU-T Y.2007]. The key objective of NGN evolution phase 1 is to satisfy the service and capabilities requirements for the support of network intelligence, virtualization and programmability for services and applications for humans and things. \r\n\r\nThis Recommendation summarizes the enhancements of NGN evolution phase 1 according to the relevant Recommendations related to these different enhancements.\r\n"
+  content: "This Recommendation provides an overview of Next Generation Network (NGN)
+    evolution phase 1. \r\n\r\nNGN evolution phase 1 supports enhanced capabilities
+    based on NGN capability set 2 per [ITU-T Y.2007]. The key objective of NGN evolution
+    phase 1 is to satisfy the service and capabilities requirements for the support
+    of network intelligence, virtualization and programmability for services and applications
+    for humans and things. \r\n\r\nThis Recommendation summarizes the enhancements
+    of NGN evolution phase 1 according to the relevant Recommendations related to
+    these different enhancements.\r\n"
 status:
   stage:
     content: Published
@@ -236,7 +243,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

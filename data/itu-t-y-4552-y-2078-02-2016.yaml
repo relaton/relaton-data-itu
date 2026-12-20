@@ -56,7 +56,25 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.2078 provides application support models of Internet of Things (IoT). It includes basis of IoT application support models, the configurable application support model, the adaptable application support model and the reliable application support model. The three application support models are described in functional view, implementation view and deployment view, in order to identify, respectively, the configurable capabilities, the adaptable capabilities and the reliable capabilities for support of IoT applications having some characteristic requirements. \r\n\r\nThis Recommendation describes the IoT configurable capabilities that extend the IoT basic capabilities specified in [ITU-T Y.2068] in order to enable the IoT applications to configure the IoT capabilities based on their characteristic requirements. \r\n\r\nThis Recommendation describes the IoT adaptable capabilities that extend the IoT basic capabilities specified in [ITU-T Y.2068] in order to enable the IoT applications to adapt to the IoT capabilities based on their characteristic requirements. \r\n\r\nThis Recommendation describes the IoT reliable capabilities that extend the IoT basic capabilities specified in [ITU-T Y.2068] in order to support the IoT applications by the IoT capabilities with required degrees of reliability for fulfilling their characteristic requirements. \r\n\r\nUse cases from the smart home environment give examples about the usage of the IoT application support models. "
+  content: "Recommendation ITU-T Y.2078 provides application support models of Internet
+    of Things (IoT). It includes basis of IoT application support models, the configurable
+    application support model, the adaptable application support model and the reliable
+    application support model. The three application support models are described
+    in functional view, implementation view and deployment view, in order to identify,
+    respectively, the configurable capabilities, the adaptable capabilities and the
+    reliable capabilities for support of IoT applications having some characteristic
+    requirements. \r\n\r\nThis Recommendation describes the IoT configurable capabilities
+    that extend the IoT basic capabilities specified in [ITU-T Y.2068] in order to
+    enable the IoT applications to configure the IoT capabilities based on their characteristic
+    requirements. \r\n\r\nThis Recommendation describes the IoT adaptable capabilities
+    that extend the IoT basic capabilities specified in [ITU-T Y.2068] in order to
+    enable the IoT applications to adapt to the IoT capabilities based on their characteristic
+    requirements. \r\n\r\nThis Recommendation describes the IoT reliable capabilities
+    that extend the IoT basic capabilities specified in [ITU-T Y.2068] in order to
+    support the IoT applications by the IoT capabilities with required degrees of
+    reliability for fulfilling their characteristic requirements. \r\n\r\nUse cases
+    from the smart home environment give examples about the usage of the IoT application
+    support models. "
 status:
   stage:
     content: Published
@@ -233,7 +251,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

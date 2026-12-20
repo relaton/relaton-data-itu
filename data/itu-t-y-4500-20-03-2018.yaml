@@ -56,7 +56,11 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.4500.20 specifies the binding of Mca and Mcc primitives on to the WebSocket binding.\r\nRecommendation ITU-T Y.4500.20 specifies:\r\n• procedures and message formats for operating and closing of WebSocket connections;\r\n• how request and response primitives are mapped into the payload of the WebSocket protocol."
+  content: "Recommendation ITU-T Y.4500.20 specifies the binding of Mca and Mcc primitives
+    on to the WebSocket binding.\r\nRecommendation ITU-T Y.4500.20 specifies:\r\n•
+    procedures and message formats for operating and closing of WebSocket connections;\r\n•
+    how request and response primitives are mapped into the payload of the WebSocket
+    protocol."
 status:
   stage:
     content: Published
@@ -202,7 +206,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

@@ -56,7 +56,17 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "This Recommendation specifies the AAL type 2 signalling transport converter on SSCOP. This AAL type 2 signalling transport converter on SSCOP utilizes the Service Specific Connection Oriented Protocol for assured data transfer. This AAL type 2 signalling transport converter can be deployed on any protocol stack that supports SSCOP (e.g. AAL type 2 or AAL type 5). The sublayer structure, the PDU structures of the signalling transport converter sublayer, and the mechanisms for the provision of the AAL type 2 generic signalling transport service are defined in depth.\r\nThe intent of this Recommendation is to provide a new protocol specification that can be used primarily in the B-ISDN ATM environment for the provision of a signalling transport service. In particular, this protocol provides a Generic Signalling Transport Service that is used by the AAL type 2 signalling protocol."
+  content: "This Recommendation specifies the AAL type 2 signalling transport converter
+    on SSCOP. This AAL type 2 signalling transport converter on SSCOP utilizes the
+    Service Specific Connection Oriented Protocol for assured data transfer. This
+    AAL type 2 signalling transport converter can be deployed on any protocol stack
+    that supports SSCOP (e.g. AAL type 2 or AAL type 5). The sublayer structure, the
+    PDU structures of the signalling transport converter sublayer, and the mechanisms
+    for the provision of the AAL type 2 generic signalling transport service are defined
+    in depth.\r\nThe intent of this Recommendation is to provide a new protocol specification
+    that can be used primarily in the B-ISDN ATM environment for the provision of
+    a signalling transport service. In particular, this protocol provides a Generic
+    Signalling Transport Service that is used by the AAL type 2 signalling protocol."
 status:
   stage:
     content: Withdrawal

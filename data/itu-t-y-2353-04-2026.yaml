@@ -57,7 +57,14 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "The distributed S-NICE enhancements represent an evolved version of S-NICE which has already been standardized by Recommendations ITU-T Y.3321 and ITU-T Y.3322. This Recommendation specifies the functional architecture of distributed S-NICE based on distributed ledger technology (DLT) and defines related functional entities and reference points.\r\nRecommendation ITU-T Y.2353 builds on published S-NICE-related Recommendations including ITUT Y.3321 and ITU-T Y.3322, and the content of this Recommendation is aligned with ITU-T Y.3326 which specifies the requirements and framework of distributed S-NICE based on DLT.\r\n"
+  content: "The distributed S-NICE enhancements represent an evolved version of S-NICE
+    which has already been standardized by Recommendations ITU-T Y.3321 and ITU-T
+    Y.3322. This Recommendation specifies the functional architecture of distributed
+    S-NICE based on distributed ledger technology (DLT) and defines related functional
+    entities and reference points.\r\nRecommendation ITU-T Y.2353 builds on published
+    S-NICE-related Recommendations including ITUT Y.3321 and ITU-T Y.3322, and the
+    content of this Recommendation is aligned with ITU-T Y.3326 which specifies the
+    requirements and framework of distributed S-NICE based on DLT.\r\n"
 status:
   stage:
     content: Published
@@ -237,7 +244,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

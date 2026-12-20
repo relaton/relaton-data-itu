@@ -56,7 +56,17 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Q.3932.3 provides the third part of a multi-part deliverable covering the IMS/NGN performance benchmark, as identified below:\r\n\r\nPart 1:   Core concepts;\r\n\r\nPart 2:   Subsystem configurations and benchmarks;\r\n\r\nPart 3:  Traffic sets and traffic profiles;\r\n\r\nPart 4:   Reference load network quality parameters.\r\n\r\nThe metrics measured and reported are for the performance of this subsystem under a communications application load. \r\n\r\nThe benchmark is defined for the IMS network as a whole, as well as for several subsystems of an IMS network. The benchmark is designed so that nodes composing a subsystem can also be benchmarked alone.\r\n\r\nThe initial benchmark test data defined in the present document include:\r\n\r\n•            traffic set;\r\n\r\n•            traffic-time profile;\r\n\r\n•            benchmark test procedure.\r\n"
+  content: "Recommendation ITU-T Q.3932.3 provides the third part of a multi-part
+    deliverable covering the IMS/NGN performance benchmark, as identified below:\r\n\r\nPart
+    1:   Core concepts;\r\n\r\nPart 2:   Subsystem configurations and benchmarks;\r\n\r\nPart
+    3:  Traffic sets and traffic profiles;\r\n\r\nPart 4:   Reference load network
+    quality parameters.\r\n\r\nThe metrics measured and reported are for the performance
+    of this subsystem under a communications application load. \r\n\r\nThe benchmark
+    is defined for the IMS network as a whole, as well as for several subsystems of
+    an IMS network. The benchmark is designed so that nodes composing a subsystem
+    can also be benchmarked alone.\r\n\r\nThe initial benchmark test data defined
+    in the present document include:\r\n\r\n•            traffic set;\r\n\r\n•            traffic-time
+    profile;\r\n\r\n•            benchmark test procedure.\r\n"
 status:
   stage:
     content: Published

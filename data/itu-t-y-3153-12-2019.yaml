@@ -57,7 +57,14 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "The IMT-2020 network comprises an embedded capability exposure functionality that enables a third party (3rd party) to directly use a customised network slice under certain restrictions in order to efficiently provide optimized solutions for different market scenarios which have their own diverse requirements. Automated processes for orchestration and management are also important from the perspective of efficiency. \r\n\r\nRecommendation ITU-T Y.3153 describes the requirements, architecture, key functionalities and typical procedures of network slice orchestration and management for providing network services to a 3rd party in the IMT-2020 network.\r\n"
+  content: "The IMT-2020 network comprises an embedded capability exposure functionality
+    that enables a third party (3rd party) to directly use a customised network slice
+    under certain restrictions in order to efficiently provide optimized solutions
+    for different market scenarios which have their own diverse requirements. Automated
+    processes for orchestration and management are also important from the perspective
+    of efficiency. \r\n\r\nRecommendation ITU-T Y.3153 describes the requirements,
+    architecture, key functionalities and typical procedures of network slice orchestration
+    and management for providing network services to a 3rd party in the IMT-2020 network.\r\n"
 status:
   stage:
     content: Published
@@ -130,7 +137,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

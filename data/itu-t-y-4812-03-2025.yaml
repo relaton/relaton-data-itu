@@ -57,7 +57,18 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.4812 describes identity interoperability for IoT devices across metaverse platforms and provides relevant technical features and reference framework.\r\nWith regard to the Internet of things (IoT) (Recommendation ITU-T Y.4000), each IoT device may have a single or multiple unique identities in multiple IoT systems. Similarly, each IoT device also may have a single or multiple identities in multiple metaverses. The identity of an IoT device usually includes a unique identifier and a corresponding identity object (Recommendation ITU-T Y.4811). \r\nAlthough it may take advantage of one IoT device having one unique identity in multiple metaverses, there are challenges; how those metaverses identify, authenticate, and authorize the IoT devices when they are roaming across metaverse platforms, and how the trustworthy shared storages interact with each other to support identity interoperability across storages.\r\n\r\n"
+  content: "Recommendation ITU-T Y.4812 describes identity interoperability for IoT
+    devices across metaverse platforms and provides relevant technical features and
+    reference framework.\r\nWith regard to the Internet of things (IoT) (Recommendation
+    ITU-T Y.4000), each IoT device may have a single or multiple unique identities
+    in multiple IoT systems. Similarly, each IoT device also may have a single or
+    multiple identities in multiple metaverses. The identity of an IoT device usually
+    includes a unique identifier and a corresponding identity object (Recommendation
+    ITU-T Y.4811). \r\nAlthough it may take advantage of one IoT device having one
+    unique identity in multiple metaverses, there are challenges; how those metaverses
+    identify, authenticate, and authorize the IoT devices when they are roaming across
+    metaverse platforms, and how the trustworthy shared storages interact with each
+    other to support identity interoperability across storages.\r\n\r\n"
 status:
   stage:
     content: Published
@@ -203,7 +214,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

@@ -57,7 +57,15 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "As the number and diversity of devices and other resources that make up the individual quantum key distribution networks (QKDNs) continues to grow, automating QKDN control and management tasks becomes ever-more important to avoid untimely actions and improve the quality of service (QoS). To cope with the challenges of QKDN control and management, while minimizing human intervention towards full automation of QKDN services, Recommendation ITU-T Y.3819 specifies requirements and a possible architectural model for autonomic management and control (AMC) enabled QKDN (QKDNamc) including an overview, requirements, considerations for the cognition process, an architectural model, and example procedures.\r\n"
+  content: "As the number and diversity of devices and other resources that make up
+    the individual quantum key distribution networks (QKDNs) continues to grow, automating
+    QKDN control and management tasks becomes ever-more important to avoid untimely
+    actions and improve the quality of service (QoS). To cope with the challenges
+    of QKDN control and management, while minimizing human intervention towards full
+    automation of QKDN services, Recommendation ITU-T Y.3819 specifies requirements
+    and a possible architectural model for autonomic management and control (AMC)
+    enabled QKDN (QKDNamc) including an overview, requirements, considerations for
+    the cognition process, an architectural model, and example procedures.\r\n"
 status:
   stage:
     content: Published
@@ -108,7 +116,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

@@ -56,7 +56,13 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "By deploying Internet of things (IoT) devices, smart shopping malls make use of IoT technologies to collect data, control devices remotely, monitor the environment, etc. These IoT technologies can enable intelligent services such as intelligent device collaboration, indoor navigation, asset tracking etc., which can help to improve management efficiency, resulting in enhanced consumer experience and more businesses opportunities.\r\nRecommendation ITU-T Y.4123 specifies the requirements and capability framework of smart shopping mall system.\r\n"
+  content: "By deploying Internet of things (IoT) devices, smart shopping malls make
+    use of IoT technologies to collect data, control devices remotely, monitor the
+    environment, etc. These IoT technologies can enable intelligent services such
+    as intelligent device collaboration, indoor navigation, asset tracking etc., which
+    can help to improve management efficiency, resulting in enhanced consumer experience
+    and more businesses opportunities.\r\nRecommendation ITU-T Y.4123 specifies the
+    requirements and capability framework of smart shopping mall system.\r\n"
 status:
   stage:
     content: Published
@@ -212,7 +218,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

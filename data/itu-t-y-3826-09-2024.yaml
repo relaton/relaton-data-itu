@@ -57,7 +57,11 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "It is challenging to integrate a quantum key distribution network (QKDN) and a user network to support end-to-end (E2E) modern cryptography services to users including mobile objects (i.e., autonomous cars, mobile phones, etc.). Recommendation ITU-T Y.3826 addresses this issue and specifies architectural reference models, high-level and functional requirements.\r\n"
+  content: "It is challenging to integrate a quantum key distribution network (QKDN)
+    and a user network to support end-to-end (E2E) modern cryptography services to
+    users including mobile objects (i.e., autonomous cars, mobile phones, etc.). Recommendation
+    ITU-T Y.3826 addresses this issue and specifies architectural reference models,
+    high-level and functional requirements.\r\n"
 status:
   stage:
     content: Published
@@ -108,7 +112,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

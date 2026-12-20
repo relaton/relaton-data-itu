@@ -57,7 +57,14 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "An automotive emergency response system (AERS) for aftermarket devices defined in Recommendation ITU-T Y.4119 is designed to bring rapid assistance to driver and passengers involved in accidents.\r\n\r\nFor a normal operation purpose of the AERS, an accident related data (so-called minimum set of data, MSD) needs to be sent from an automotive emergency detection device (AEDD) to an automotive emergency response centre (AERC).\r\n\r\nRecommendation ITU-T Y.4468 specifies an MSD transfer protocol to provide the rules of MSD transfer operations between an AEDD and an AERC in an AERS.\r\n"
+  content: "An automotive emergency response system (AERS) for aftermarket devices
+    defined in Recommendation ITU-T Y.4119 is designed to bring rapid assistance to
+    driver and passengers involved in accidents.\r\n\r\nFor a normal operation purpose
+    of the AERS, an accident related data (so-called minimum set of data, MSD) needs
+    to be sent from an automotive emergency detection device (AEDD) to an automotive
+    emergency response centre (AERC).\r\n\r\nRecommendation ITU-T Y.4468 specifies
+    an MSD transfer protocol to provide the rules of MSD transfer operations between
+    an AEDD and an AERC in an AERS.\r\n"
 status:
   stage:
     content: Published
@@ -225,7 +232,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

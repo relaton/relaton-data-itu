@@ -57,7 +57,13 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.4477 provides a framework for achieving interoperability among diverse and autonomous Internet of things (IoT) services from different providers by detailing a process for device transition, discovery and management of information that includes data models, protocols and interfaces. It further emphasizes the need for cross-platform functionality to enable seamless interaction across various IoT service platforms, and integrates functional requirements, architectures and procedures to support this interworking.\r\n"
+  content: "Recommendation ITU-T Y.4477 provides a framework for achieving interoperability
+    among diverse and autonomous Internet of things (IoT) services from different
+    providers by detailing a process for device transition, discovery and management
+    of information that includes data models, protocols and interfaces. It further
+    emphasizes the need for cross-platform functionality to enable seamless interaction
+    across various IoT service platforms, and integrates functional requirements,
+    architectures and procedures to support this interworking.\r\n"
 status:
   stage:
     content: Published
@@ -236,7 +242,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

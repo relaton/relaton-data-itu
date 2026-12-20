@@ -56,7 +56,13 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "This Recommendation provides a classification of the security issues for the Internet of Things and examines how the security threats may affect safety, in order to determine which security capabilities specified in Recommendation ITU-T Y.4401/Y.2068 support safe execution of the Internet of Things.\r\n\r\nThe Appendixes of this Recommendation consider how the joint analysis of threats and security capabilities mentioned herein may be used to establish security requirements for the different applications of the Internet of Things. \r\n"
+  content: "This Recommendation provides a classification of the security issues for
+    the Internet of Things and examines how the security threats may affect safety,
+    in order to determine which security capabilities specified in Recommendation
+    ITU-T Y.4401/Y.2068 support safe execution of the Internet of Things.\r\n\r\nThe
+    Appendixes of this Recommendation consider how the joint analysis of threats and
+    security capabilities mentioned herein may be used to establish security requirements
+    for the different applications of the Internet of Things. \r\n"
 status:
   stage:
     content: Published
@@ -202,7 +208,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

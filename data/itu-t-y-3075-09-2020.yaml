@@ -57,7 +57,12 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.3075 specifies service requirements and functional requirements of information-centric networking (ICN) routing and forwarding based on control and user plane separation (CUPS) in IMT-2020. In addition, the capabilities of ICN routing and forwarding in control plane and data plane are described with consideration of various scenarios. Finally, the security consideration is discussed. \r\n"
+  content: "Recommendation ITU-T Y.3075 specifies service requirements and functional
+    requirements of information-centric networking (ICN) routing and forwarding based
+    on control and user plane separation (CUPS) in IMT-2020. In addition, the capabilities
+    of ICN routing and forwarding in control plane and data plane are described with
+    consideration of various scenarios. Finally, the security consideration is discussed.
+    \r\n"
 status:
   stage:
     content: Published
@@ -152,7 +157,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

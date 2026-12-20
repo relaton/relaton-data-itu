@@ -56,7 +56,16 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.2723 specifies the mechanisms and procedures for employing \"The OAuth 2.0 Authorization Framework (OAuth)\", defined by the Internet Engineering Task Force, for the scenarios where the role of the OAuth authorization server is performed by a next generation network (NGN) provider. \r\nThe companion document, Recommendation ITU-T Y.2724, \"Framework for supporting OAuth and OpenID in next generation networks\", provides the context, architectural considerations and high-level framework for employing OAuth in NGNs. \r\nThis Recommendation specifies the requirements pertinent to the restriction of OAuth option selections, as well as additional requirements that make the use of OAuth consistent with NGN security and identity management requirements.\r\n"
+  content: "Recommendation ITU-T Y.2723 specifies the mechanisms and procedures for
+    employing \"The OAuth 2.0 Authorization Framework (OAuth)\", defined by the Internet
+    Engineering Task Force, for the scenarios where the role of the OAuth authorization
+    server is performed by a next generation network (NGN) provider. \r\nThe companion
+    document, Recommendation ITU-T Y.2724, \"Framework for supporting OAuth and OpenID
+    in next generation networks\", provides the context, architectural considerations
+    and high-level framework for employing OAuth in NGNs. \r\nThis Recommendation
+    specifies the requirements pertinent to the restriction of OAuth option selections,
+    as well as additional requirements that make the use of OAuth consistent with
+    NGN security and identity management requirements.\r\n"
 status:
   stage:
     content: Published
@@ -247,7 +256,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

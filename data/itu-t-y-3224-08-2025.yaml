@@ -58,7 +58,14 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Fixed, mobile and satellite convergence (FMSC) is the capability that provides services and applications to end users regardless of the fixed, mobile or satellite access technologies being used. This Recommendation specifies the requirements and framework for in-network aggregated federated learning (FL) to enable artificial intelligence (AI) in FMSC networks. In-network aggregated FL will enhance network capability in FMSC to reduce outgoing data traffic from the lower network entities, consume less bandwidth and enable more efficient model aggregation over multihop networks under limited communication resources.\r\n"
+  content: "Fixed, mobile and satellite convergence (FMSC) is the capability that
+    provides services and applications to end users regardless of the fixed, mobile
+    or satellite access technologies being used. This Recommendation specifies the
+    requirements and framework for in-network aggregated federated learning (FL) to
+    enable artificial intelligence (AI) in FMSC networks. In-network aggregated FL
+    will enhance network capability in FMSC to reduce outgoing data traffic from the
+    lower network entities, consume less bandwidth and enable more efficient model
+    aggregation over multihop networks under limited communication resources.\r\n"
 status:
   stage:
     content: Published
@@ -109,7 +116,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

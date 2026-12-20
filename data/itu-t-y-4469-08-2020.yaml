@@ -57,7 +57,16 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.4469 introduces spare computational capability exposure (SCCE) of Internet of things (IoT) devices for smart home and provides the characteristics and reference architecture of SCCE. In addition, it provides common procedures and several use cases to illustrate the concepts and the reference architecture of SCCE.\r\nSCCE is a functional entity in the smart home that facilitates IoT applications to make full use of spare computational capabilities of IoT devices in smart home scenarios. SCCE collects the spare computational capabilities exposed by IoT devices and provides them to IoT applications. Using SCCE, the spare computational capabilities of IoT devices can be used by IoT applications instead of the cloud to reduce the requirements of cloud computing and network resources."
+  content: "Recommendation ITU-T Y.4469 introduces spare computational capability
+    exposure (SCCE) of Internet of things (IoT) devices for smart home and provides
+    the characteristics and reference architecture of SCCE. In addition, it provides
+    common procedures and several use cases to illustrate the concepts and the reference
+    architecture of SCCE.\r\nSCCE is a functional entity in the smart home that facilitates
+    IoT applications to make full use of spare computational capabilities of IoT devices
+    in smart home scenarios. SCCE collects the spare computational capabilities exposed
+    by IoT devices and provides them to IoT applications. Using SCCE, the spare computational
+    capabilities of IoT devices can be used by IoT applications instead of the cloud
+    to reduce the requirements of cloud computing and network resources."
 status:
   stage:
     content: Published
@@ -225,7 +234,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

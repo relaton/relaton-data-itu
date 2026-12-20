@@ -56,7 +56,13 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Q.4142 provides the signalling architecture for service orchestration in computing power networks (CPNs) based on Recommendations ITU-T Y.2501, ITU-T Y.2502 and ITUT Q.4140. This Recommendation provides overall signalling architecture, functional entities and interfaces for service orchestration, and signalling procedures of computing resource collection, service orchestration within one operator, shareable service publishing among multiple operators, and cross-operator service orchestration.\r\n"
+  content: "Recommendation ITU-T Q.4142 provides the signalling architecture for service
+    orchestration in computing power networks (CPNs) based on Recommendations ITU-T
+    Y.2501, ITU-T Y.2502 and ITUT Q.4140. This Recommendation provides overall signalling
+    architecture, functional entities and interfaces for service orchestration, and
+    signalling procedures of computing resource collection, service orchestration
+    within one operator, shareable service publishing among multiple operators, and
+    cross-operator service orchestration.\r\n"
 status:
   stage:
     content: Published

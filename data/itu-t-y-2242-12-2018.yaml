@@ -56,7 +56,14 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Y.2242 specifies a method of coordinating existing and ongoing works on service function chaining in mobile networks (specified in [IETF RFC 7665], [IETF RFC 8300] and [b‑ONF TS-027]) by introducing a chain orchestrator as a new entity. \r\n\r\nNOTE – [b-3GPP TS 23.203] is another well-known specification on service function chaining.\r\n\r\nRecommendation ITU-T Y.2242 also covers the case when relevant network functions are virtualized.\r\n\r\nRecommendation ITU-T Y.2242 aims to describe the requirements, architecture, functional entities, reference points and information flows of service function chaining in mobile networks.\r\n"
+  content: "Recommendation ITU-T Y.2242 specifies a method of coordinating existing
+    and ongoing works on service function chaining in mobile networks (specified in
+    [IETF RFC 7665], [IETF RFC 8300] and [b‑ONF TS-027]) by introducing a chain orchestrator
+    as a new entity. \r\n\r\nNOTE – [b-3GPP TS 23.203] is another well-known specification
+    on service function chaining.\r\n\r\nRecommendation ITU-T Y.2242 also covers the
+    case when relevant network functions are virtualized.\r\n\r\nRecommendation ITU-T
+    Y.2242 aims to describe the requirements, architecture, functional entities, reference
+    points and information flows of service function chaining in mobile networks.\r\n"
 status:
   stage:
     content: Published
@@ -290,7 +297,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

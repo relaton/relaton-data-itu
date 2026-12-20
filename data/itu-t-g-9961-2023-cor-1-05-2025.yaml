@@ -51,7 +51,9 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Corrigendum 1 updates clause 8.3.7 on \"Bidirectional transmissions\", modifying the example of hierarchical bidirectional transmission by using a tree topology, which represents a more extensive use case for this feature.\r\n"
+  content: "Corrigendum 1 updates clause 8.3.7 on \"Bidirectional transmissions\",
+    modifying the example of hierarchical bidirectional transmission by using a tree
+    topology, which represents a more extensive use case for this feature.\r\n"
 status:
   stage:
     content: Published

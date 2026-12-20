@@ -56,7 +56,12 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "This Recommendation specifies requirements, mechanisms, security considerations for unified management of multiple Content Delivery Networks (CDNs), in order to support simple and optimized interconnection between different CDNs.\r\n\r\nThis Recommendation provides a technical solution of ‘CDN manager’ with capabilities of content synchronization, user’s request routing, and other related unified management functionalities, to build up a global content delivery network.\r\n"
+  content: "This Recommendation specifies requirements, mechanisms, security considerations
+    for unified management of multiple Content Delivery Networks (CDNs), in order
+    to support simple and optimized interconnection between different CDNs.\r\n\r\nThis
+    Recommendation provides a technical solution of ‘CDN manager’ with capabilities
+    of content synchronization, user’s request routing, and other related unified
+    management functionalities, to build up a global content delivery network.\r\n"
 status:
   stage:
     content: Published
@@ -236,7 +241,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

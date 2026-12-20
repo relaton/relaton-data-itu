@@ -57,7 +57,15 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Q.4104 describes the signalling requirements for data streaming services over hybrid peer-to-peer networks. The hybrid overlay network may have multiple data sources which send different types of data. Thus, source peers and peers conduct the several specific operations for data streaming over hybrid peer-to-peer communications, and those operations define the requirements for the relevant protocols such as overlay management protocol and peer protocol. This Recommendation includes service architecture for data streaming services over hybrid peer-to-peer networks, high-level procedures and signalling requirements for the relevant protocols.\r\n"
+  content: "Recommendation ITU-T Q.4104 describes the signalling requirements for
+    data streaming services over hybrid peer-to-peer networks. The hybrid overlay
+    network may have multiple data sources which send different types of data. Thus,
+    source peers and peers conduct the several specific operations for data streaming
+    over hybrid peer-to-peer communications, and those operations define the requirements
+    for the relevant protocols such as overlay management protocol and peer protocol.
+    This Recommendation includes service architecture for data streaming services
+    over hybrid peer-to-peer networks, high-level procedures and signalling requirements
+    for the relevant protocols.\r\n"
 status:
   stage:
     content: Published

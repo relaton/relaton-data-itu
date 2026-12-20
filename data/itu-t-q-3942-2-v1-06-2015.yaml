@@ -58,7 +58,15 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "Recommendation ITU-T Q.3942.2v1 specifies part 2 of the test suite structure (TSS) and test purposes (TP) for the terminating identification restriction (TIR) using IP multimedia core network subsystem; conformance test specification, applicable for the network side.\r\n\r\nThe version number, v1, indicates that this is version one of Recommendation ITU-T Q.3942.2 and that it relates to release 10 of the relevant 3GPP/ETSI standard.\r\n\r\nThis Recommendation contains the test specifications against requirements which are represented in Recommendation ITU-T Q.3617v1, \"Terminating identification presentation and terminating identification restriction using IP multimedia core network subsystem. Protocol specification\".\r\n"
+  content: "Recommendation ITU-T Q.3942.2v1 specifies part 2 of the test suite structure
+    (TSS) and test purposes (TP) for the terminating identification restriction (TIR)
+    using IP multimedia core network subsystem; conformance test specification, applicable
+    for the network side.\r\n\r\nThe version number, v1, indicates that this is version
+    one of Recommendation ITU-T Q.3942.2 and that it relates to release 10 of the
+    relevant 3GPP/ETSI standard.\r\n\r\nThis Recommendation contains the test specifications
+    against requirements which are represented in Recommendation ITU-T Q.3617v1, \"Terminating
+    identification presentation and terminating identification restriction using IP
+    multimedia core network subsystem. Protocol specification\".\r\n"
 status:
   stage:
     content: Published

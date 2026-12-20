@@ -57,7 +57,12 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "The distributed core network is a core network which builds on network functional units collaborating in a distributed manner to provide the network functions of control plane, user plane and data plane. Recommendation ITU-T Y.3144 specifies the enabling features, requirements, functional architecture, network function enhancements and procedures of the distributed core network, in the context of future networks including IMT-2020.\r\n"
+  content: "The distributed core network is a core network which builds on network
+    functional units collaborating in a distributed manner to provide the network
+    functions of control plane, user plane and data plane. Recommendation ITU-T Y.3144
+    specifies the enabling features, requirements, functional architecture, network
+    function enhancements and procedures of the distributed core network, in the context
+    of future networks including IMT-2020.\r\n"
 status:
   stage:
     content: Published
@@ -130,7 +135,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

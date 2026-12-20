@@ -57,7 +57,16 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "This Recommendation introduces IoT network capability exposure (IoT NCE). The IoT NCE is a functional entity in network domain, and facilitates the Internet of things (IoT) applications and services to make full use of capabilities of their underlying networks. The IoT NCE can optimize user experience, improve network efficiency and expose network capability in order to optimize IoT applications and services.\r\n\r\nThis Recommendation clarifies the concept of the IoT NCE, identifies its general characteristics and common requirements, and provides the reference architecture and relevant capabilities for the IoT NCE. Additionally, it provides several use cases and common procedures to illustrate the concept and the architecture of the IoT NCE.\r\n"
+  content: "This Recommendation introduces IoT network capability exposure (IoT NCE).
+    The IoT NCE is a functional entity in network domain, and facilitates the Internet
+    of things (IoT) applications and services to make full use of capabilities of
+    their underlying networks. The IoT NCE can optimize user experience, improve network
+    efficiency and expose network capability in order to optimize IoT applications
+    and services.\r\n\r\nThis Recommendation clarifies the concept of the IoT NCE,
+    identifies its general characteristics and common requirements, and provides the
+    reference architecture and relevant capabilities for the IoT NCE. Additionally,
+    it provides several use cases and common procedures to illustrate the concept
+    and the architecture of the IoT NCE.\r\n"
 status:
   stage:
     content: Published
@@ -225,7 +234,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU

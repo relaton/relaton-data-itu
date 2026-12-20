@@ -57,7 +57,18 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "A computing power network (CPN) transaction platform (described in Recommendation ITU-T Y.2501) enables CPN resource providers and CPN resource consumers to conduct transactions for CPN resource consumption, in alignment with enterprise service requirements. CPN resources typically include network resources for data communication, as well as cloud resources for data computing and storage. The CPN transaction platform is responsible for ensuring transaction quality and reliability. As a core component of CPN, the transaction platform facilitates the circulation of CPN resources. It leverages the advantages of CPN to promote resource consumption, delivering mutual benefits to both CPN resource providers and CPN resource consumers.\r\nRecommendation ITU-T Y.2504 specifies the CPN transaction platform for the consumption of CPN resources, including its characteristics, general requirements, functional architecture, common capabilities and relevant procedures.\r\n"
+  content: "A computing power network (CPN) transaction platform (described in Recommendation
+    ITU-T Y.2501) enables CPN resource providers and CPN resource consumers to conduct
+    transactions for CPN resource consumption, in alignment with enterprise service
+    requirements. CPN resources typically include network resources for data communication,
+    as well as cloud resources for data computing and storage. The CPN transaction
+    platform is responsible for ensuring transaction quality and reliability. As a
+    core component of CPN, the transaction platform facilitates the circulation of
+    CPN resources. It leverages the advantages of CPN to promote resource consumption,
+    delivering mutual benefits to both CPN resource providers and CPN resource consumers.\r\nRecommendation
+    ITU-T Y.2504 specifies the CPN transaction platform for the consumption of CPN
+    resources, including its characteristics, general requirements, functional architecture,
+    common capabilities and relevant procedures.\r\n"
 status:
   stage:
     content: Published
@@ -237,7 +248,8 @@ relation:
     title:
     - language: en
       script: Latn
-      content: " Web-based data model for Internet of things and smart city systems and services"
+      content: " Web-based data model for Internet of things and smart city systems
+        and services"
     docidentifier:
     - content: Y Suppl. 69 (05/2021)
       type: ITU
