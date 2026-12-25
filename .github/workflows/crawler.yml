@@ -45,6 +45,11 @@ on:
         options:
         - full
         - top_up
+      dry_run:
+        description: Report what the crawl would do; write nothing (passes --dry-run)
+        required: false
+        default: false
+        type: boolean
 
 jobs:
   crawl:
@@ -77,4 +82,6 @@ jobs:
       # The fallback is 'top_up', so an unmatched cron runs cheap rather than
       # expensive — but note the corollary: edit the Sunday string here without
       # editing it above and the only run that prunes silently stops happening.
-      args: ${{ inputs.args || (github.event.schedule == '0 14 * * 0' && 'full' || 'top_up') }}
+      # `dry_run` takes precedence and passes `--dry-run`: relaton-fetch
+      # reports what the crawl would do and writes nothing.
+      args: ${{ inputs.dry_run && '--dry-run' || inputs.args || (github.event.schedule == '0 14 * * 0' && 'full' || 'top_up') }}
