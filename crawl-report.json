@@ -1,0 +1,66 @@
+{
+  "counts": {
+    "records_seen": 1,
+    "records_enumerated": 1,
+    "records_skipped": 0,
+    "records_fetched": 0,
+    "records_unchanged": 0,
+    "records_written": 0,
+    "records_failed": 0,
+    "records_unindexed": 0,
+    "records_pruned": 0,
+    "prune_refused": 0,
+    "collisions": 0,
+    "sources_fetched": 1,
+    "files_written": 1
+  },
+  "timings": {},
+  "upstream_errors": {},
+  "lists": {
+    "failed": [],
+    "unindexed": [],
+    "pruned": [],
+    "collisions": []
+  },
+  "lists_truncated": [],
+  "started_at": "2026-12-25T19:37:15+00:00",
+  "finished_at": "2026-12-25T20:44:44+00:00",
+  "duration_seconds": 4048.695,
+  "version": 1,
+  "dataset": "itu",
+  "repository": "relaton/relaton-data-itu",
+  "run_id": "51837269257",
+  "source_revision": "51776a69c2a36fe9e5bfc518b00e77a03944d169",
+  "options": {
+    "output": ".",
+    "limit": null,
+    "resume": false,
+    "skip_existing": false,
+    "force": false,
+    "prune": false,
+    "workers": 4,
+    "delay": 0.5,
+    "rows_file": null,
+    "since": null,
+    "index_name": null,
+    "no_index": false,
+    "dry_run": false,
+    "extra": {},
+    "positionals": [
+      "MODE"
+    ]
+  },
+  "http": {
+    "requests": 0,
+    "retries": 0,
+    "throttled": 0
+  },
+  "pacing": {
+    "gap": 0.5,
+    "requests": 0,
+    "slept": 0.0,
+    "throttle_rounds": 0,
+    "throttled": 0,
+    "gave_up": false
+  }
+}

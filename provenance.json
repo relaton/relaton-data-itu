@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-itu",
   "workflow": "Crawler",
-  "run_id": "51422808478",
+  "run_id": "51837269257",
   "run_attempt": "1",
-  "source_revision": "ab84c81c0ce1af6b7665c6bee5ab54ec508d2515",
-  "crawler": "bundle exec ruby crawler.rb",
-  "crawled_at": "2026-12-23T20:44:14Z"
+  "source_revision": "51776a69c2a36fe9e5bfc518b00e77a03944d169",
+  "crawler": "bundle exec relaton-fetch itu",
+  "crawled_at": "2026-12-25T20:44:44Z"
 }

@@ -16534,20 +16534,20 @@
   :file: data/itu-r-bs-1196-8.yaml
 - :id:
     _type: pubid:itu:recommendation
-    sector: T
-    series: X
-    number: '1196'
-    year: '2012'
-    month: '10'
-  :file: data/itu-t-x-1196-10-2012.yaml
-- :id:
-    _type: pubid:itu:recommendation
     sector: R
     series: BS
     number: '1196'
     parts:
     - '9'
   :file: data/itu-r-bs-1196-9.yaml
+- :id:
+    _type: pubid:itu:recommendation
+    sector: T
+    series: X
+    number: '1196'
+    year: '2012'
+    month: '10'
+  :file: data/itu-t-x-1196-10-2012.yaml
 - :id:
     _type: pubid:itu:recommendation
     sector: R
@@ -17995,6 +17995,14 @@
     - '3'
   :file: data/itu-r-bt-1203-3.yaml
 - :id:
+    _type: pubid:itu:recommendation
+    sector: R
+    series: BT
+    number: '1203'
+    parts:
+    - '4'
+  :file: data/itu-r-bt-1203-4.yaml
+- :id:
     _type: pubid:itu:report
     sector: R
     series: BS
@@ -18160,14 +18168,6 @@
       subseries: '3'
       year: '2019'
   :file: data/itu-t-p-1203-3-2019-cor-1-06-2021.yaml
-- :id:
-    _type: pubid:itu:recommendation
-    sector: R
-    series: BT
-    number: '1203'
-    parts:
-    - '4'
-  :file: data/itu-r-bt-1203-4.yaml
 - :id:
     _type: pubid:itu:recommendation
     sector: R
@@ -18489,6 +18489,14 @@
     - '1'
   :file: data/itu-r-bt-1207-1.yaml
 - :id:
+    _type: pubid:itu:recommendation
+    sector: R
+    series: BT
+    number: '1207'
+    parts:
+    - '2'
+  :file: data/itu-r-bt-1207-2.yaml
+- :id:
     _type: pubid:itu:report
     sector: R
     series: BT
@@ -18520,14 +18528,6 @@
     year: '2008'
     month: '04'
   :file: data/itu-t-x-1207-04-2008.yaml
-- :id:
-    _type: pubid:itu:recommendation
-    sector: R
-    series: BT
-    number: '1207'
-    parts:
-    - '2'
-  :file: data/itu-r-bt-1207-2.yaml
 - :id:
     _type: pubid:itu:recommendation
     sector: R
@@ -18593,6 +18593,14 @@
     - '1'
   :file: data/itu-r-bt-1209-1.yaml
 - :id:
+    _type: pubid:itu:recommendation
+    sector: R
+    series: BT
+    number: '1209'
+    parts:
+    - '2'
+  :file: data/itu-r-bt-1209-2.yaml
+- :id:
     _type: pubid:itu:report
     sector: R
     series: BT
@@ -18608,14 +18616,6 @@
     year: '2010'
     month: '12'
   :file: data/itu-t-x-1209-12-2010.yaml
-- :id:
-    _type: pubid:itu:recommendation
-    sector: R
-    series: BT
-    number: '1209'
-    parts:
-    - '2'
-  :file: data/itu-r-bt-1209-2.yaml
 - :id:
     _type: pubid:itu:question
     sector: R
@@ -23579,6 +23579,14 @@
   :file: data/itu-r-bt-1300-3.yaml
 - :id:
     _type: pubid:itu:recommendation
+    sector: R
+    series: BT
+    number: '1300'
+    parts:
+    - '4'
+  :file: data/itu-r-bt-1300-4.yaml
+- :id:
+    _type: pubid:itu:recommendation
     sector: T
     series: L
     number: '1300'
@@ -23633,14 +23641,6 @@
     year: '1995'
     month: '10'
   :file: data/itu-t-q-1300-10-1995.yaml
-- :id:
-    _type: pubid:itu:recommendation
-    sector: R
-    series: BT
-    number: '1300'
-    parts:
-    - '4'
-  :file: data/itu-r-bt-1300-4.yaml
 - :id:
     _type: pubid:itu:recommendation
     sector: R
@@ -45202,6 +45202,14 @@
     _type: pubid:itu:recommendation
     sector: R
     series: BS
+    number: '1770'
+    parts:
+    - '6'
+  :file: data/itu-r-bs-1770-6.yaml
+- :id:
+    _type: pubid:itu:recommendation
+    sector: R
+    series: BS
     number: '1771'
     parts:
     - '0'
@@ -56034,6 +56042,14 @@
     - '2'
   :file: data/itu-r-bt-2073-2.yaml
 - :id:
+    _type: pubid:itu:recommendation
+    sector: R
+    series: BT
+    number: '2073'
+    parts:
+    - '3'
+  :file: data/itu-r-bt-2073-3.yaml
+- :id:
     _type: pubid:itu:report
     sector: R
     series: M
@@ -56049,14 +56065,6 @@
     year: '2023'
     month: '05'
   :file: data/itu-t-y-2073-05-2023.yaml
-- :id:
-    _type: pubid:itu:recommendation
-    sector: R
-    series: BT
-    number: '2073'
-    parts:
-    - '3'
-  :file: data/itu-r-bt-2073-3.yaml
 - :id:
     _type: pubid:itu:recommendation
     sector: R
