@@ -45192,20 +45192,20 @@
   :file: data/itu-r-bs-1770-5.yaml
 - :id:
     _type: pubid:itu:recommendation
-    sector: T
-    series: X
-    number: '1770'
-    year: '2021'
-    month: '10'
-  :file: data/itu-t-x-1770-10-2021.yaml
-- :id:
-    _type: pubid:itu:recommendation
     sector: R
     series: BS
     number: '1770'
     parts:
     - '6'
   :file: data/itu-r-bs-1770-6.yaml
+- :id:
+    _type: pubid:itu:recommendation
+    sector: T
+    series: X
+    number: '1770'
+    year: '2021'
+    month: '10'
+  :file: data/itu-t-x-1770-10-2021.yaml
 - :id:
     _type: pubid:itu:recommendation
     sector: R
